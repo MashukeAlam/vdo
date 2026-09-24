@@ -1,153 +1,150 @@
 {
-  "title": "Kubernetes vs Docker Swarm: The Simple Truth",
+  "title": "Why Postgres Killed Dedicated Vector Databases",
   "aspectRatio": "9:16",
+  "theme": "terminal-matrix",
+  "bgm": true,
   "engine": "kokoro",
   "voice": "am_adam",
-  "comment": "\ud83d\udcac Do you run Kubernetes in production, or is Docker Swarm (or Nomad) enough for your workloads?\n\nLet's settle the debate in the comments! \ud83d\udc47\n\n\ud83d\udd14 Like & Subscribe for daily software engineering & DevOps deep dives!\n\ud83d\udc26 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)\n\ud83d\udcbb Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)",
+  "comment": "\ud83d\udcac Do you use Postgres pgvector in production, or do you prefer a dedicated vector database like Pinecone or Qdrant?\n\nLet's hear your architecture setup below! \ud83d\udc47\n\n\ud83d\udd14 Like & Subscribe for daily software engineering & AI deep dives!\n\ud83d\udc26 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)\n\ud83d\udcbb Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)",
   "scenes": [
     {
       "id": "scene_1",
       "type": "TitleCard",
-      "narration": "Is Kubernetes complete overkill for your startup? Before you burn months wrestling with complicated cluster manifests, here is why Docker Swarm might be your superpower.",
+      "narration": "Are you burning thousands of dollars every month on specialized vector databases? Here is why smart engineering teams are ditching Pinecone for Postgres pgvector.",
       "props": {
-        "title": "Kubernetes vs Swarm",
-        "subtitle": "Enterprise hyperscale power vs single-command simplicity",
-        "badge": "ORCHESTRATION SHOWDOWN",
+        "title": "Why Postgres Won",
+        "subtitle": "How pgvector crushed over-engineered AI vector infrastructure",
+        "badge": "DATABASE ARCHITECTURE",
         "tags": [
-          "Kubernetes",
-          "Docker",
-          "DevOps",
-          "CloudNative"
+          "PostgreSQL",
+          "pgvector",
+          "AI",
+          "VectorSearch"
         ]
       },
       "audioFile": "audio/scene_1.mp3",
-      "durationSec": 9.85,
-      "durationInFrames": 296,
+      "durationSec": 9.74,
+      "durationInFrames": 292,
       "words": [
         {
-          "word": "Is",
+          "word": "Are",
           "start": 0.05,
-          "end": 0.18
-        },
-        {
-          "word": "Kubernetes",
-          "start": 0.18,
-          "end": 0.832
-        },
-        {
-          "word": "complete",
-          "start": 0.832,
-          "end": 1.354
-        },
-        {
-          "word": "overkill",
-          "start": 1.354,
-          "end": 1.875
-        },
-        {
-          "word": "for",
-          "start": 1.875,
-          "end": 2.07
-        },
-        {
-          "word": "your",
-          "start": 2.07,
-          "end": 2.331
-        },
-        {
-          "word": "startup?",
-          "start": 2.331,
-          "end": 2.853
-        },
-        {
-          "word": "Before",
-          "start": 2.853,
-          "end": 3.244
+          "end": 0.252
         },
         {
           "word": "you",
-          "start": 3.244,
-          "end": 3.439
+          "start": 0.252,
+          "end": 0.453
         },
         {
-          "word": "burn",
-          "start": 3.439,
-          "end": 3.7
+          "word": "burning",
+          "start": 0.453,
+          "end": 0.924
         },
         {
-          "word": "months",
-          "start": 3.7,
-          "end": 4.091
+          "word": "thousands",
+          "start": 0.924,
+          "end": 1.529
         },
         {
-          "word": "wrestling",
-          "start": 4.091,
-          "end": 4.678
+          "word": "of",
+          "start": 1.529,
+          "end": 1.663
         },
         {
-          "word": "with",
-          "start": 4.678,
-          "end": 4.938
+          "word": "dollars",
+          "start": 1.663,
+          "end": 2.134
         },
         {
-          "word": "complicated",
-          "start": 4.938,
-          "end": 5.655
+          "word": "every",
+          "start": 2.134,
+          "end": 2.47
         },
         {
-          "word": "cluster",
-          "start": 5.655,
-          "end": 6.111
+          "word": "month",
+          "start": 2.47,
+          "end": 2.806
         },
         {
-          "word": "manifests,",
-          "start": 6.111,
-          "end": 6.763
+          "word": "on",
+          "start": 2.806,
+          "end": 2.941
         },
         {
-          "word": "here",
-          "start": 6.763,
-          "end": 7.024
+          "word": "specialized",
+          "start": 2.941,
+          "end": 3.68
+        },
+        {
+          "word": "vector",
+          "start": 3.68,
+          "end": 4.083
+        },
+        {
+          "word": "databases?",
+          "start": 4.083,
+          "end": 4.756
+        },
+        {
+          "word": "Here",
+          "start": 4.756,
+          "end": 5.025
         },
         {
           "word": "is",
-          "start": 7.024,
-          "end": 7.154
+          "start": 5.025,
+          "end": 5.159
         },
         {
           "word": "why",
-          "start": 7.154,
-          "end": 7.35
+          "start": 5.159,
+          "end": 5.361
         },
         {
-          "word": "Docker",
-          "start": 7.35,
-          "end": 7.741
+          "word": "smart",
+          "start": 5.361,
+          "end": 5.697
         },
         {
-          "word": "Swarm",
-          "start": 7.741,
-          "end": 8.067
+          "word": "engineering",
+          "start": 5.697,
+          "end": 6.436
         },
         {
-          "word": "might",
-          "start": 8.067,
-          "end": 8.393
+          "word": "teams",
+          "start": 6.436,
+          "end": 6.772
         },
         {
-          "word": "be",
-          "start": 8.393,
-          "end": 8.523
+          "word": "are",
+          "start": 6.772,
+          "end": 6.974
         },
         {
-          "word": "your",
-          "start": 8.523,
-          "end": 8.784
+          "word": "ditching",
+          "start": 6.974,
+          "end": 7.512
         },
         {
-          "word": "superpower.",
-          "start": 8.784,
-          "end": 9.501
+          "word": "Pinecone",
+          "start": 7.512,
+          "end": 8.05
+        },
+        {
+          "word": "for",
+          "start": 8.05,
+          "end": 8.251
+        },
+        {
+          "word": "Postgres",
+          "start": 8.251,
+          "end": 8.789
+        },
+        {
+          "word": "pgvector.",
+          "start": 8.789,
+          "end": 9.394
         }
       ],
       "startFrame": 0
@@ -155,639 +152,599 @@
     {
       "id": "scene_2",
       "type": "ComparisonCard",
-      "narration": "Kubernetes demands managing etcd databases, API servers, ingress controllers, and mountains of verbose YAML. In contrast, Docker Swarm is built directly into Docker and initializes in literally five seconds.",
+      "narration": "Dedicated vector databases force you to manage brittle sync pipelines, tolerate eventual consistency, and pay exorbitant SaaS fees. Postgres gives you bulletproof ACID compliance and relational joins in the exact same query.",
       "props": {
-        "title": "Orchestration Architecture",
-        "leftTitle": "Kubernetes",
+        "title": "Vector DB vs Postgres",
+        "leftTitle": "Dedicated Vector DB",
         "leftPoints": [
-          "10+ Control Plane Services",
-          "Steep learning curve & complex YAML",
-          "Heavy resource footprint",
-          "Requires dedicated platform engineers"
+          "Fragile sync pipelines & duplicate data",
+          "No relational joins or foreign keys",
+          "$500 to $5,000+ monthly cloud bill",
+          "Network latency between two databases"
         ],
-        "rightTitle": "Docker Swarm",
+        "rightTitle": "Postgres + pgvector",
         "rightPoints": [
-          "Zero extra daemons (built into Docker)",
-          "Uses existing docker-compose.yml",
-          "Near-zero memory overhead",
-          "1-command setup: 'docker swarm init'"
+          "Zero sync pipelines: data stays unified",
+          "Full ACID transactions & relational joins",
+          "Runs on your existing Postgres cluster",
+          "HNSW indexing with sub-5ms latency"
         ]
       },
       "audioFile": "audio/scene_2.mp3",
-      "durationSec": 13.86,
-      "durationInFrames": 416,
+      "durationSec": 14.86,
+      "durationInFrames": 446,
       "words": [
         {
-          "word": "Kubernetes",
+          "word": "Dedicated",
           "start": 0.05,
-          "end": 0.802
+          "end": 0.724
         },
         {
-          "word": "demands",
-          "start": 0.802,
-          "end": 1.328
+          "word": "vector",
+          "start": 0.724,
+          "end": 1.174
         },
         {
-          "word": "managing",
-          "start": 1.328,
-          "end": 1.93
+          "word": "databases",
+          "start": 1.174,
+          "end": 1.849
         },
         {
-          "word": "etcd",
-          "start": 1.93,
-          "end": 2.231
+          "word": "force",
+          "start": 1.849,
+          "end": 2.223
         },
         {
-          "word": "databases,",
-          "start": 2.231,
-          "end": 2.983
+          "word": "you",
+          "start": 2.223,
+          "end": 2.448
         },
         {
-          "word": "API",
-          "start": 2.983,
-          "end": 3.209
+          "word": "to",
+          "start": 2.448,
+          "end": 2.598
         },
         {
-          "word": "servers,",
-          "start": 3.209,
-          "end": 3.81
+          "word": "manage",
+          "start": 2.598,
+          "end": 3.048
         },
         {
-          "word": "ingress",
-          "start": 3.81,
-          "end": 4.337
+          "word": "brittle",
+          "start": 3.048,
+          "end": 3.572
         },
         {
-          "word": "controllers,",
-          "start": 4.337,
-          "end": 5.239
+          "word": "sync",
+          "start": 3.572,
+          "end": 3.872
         },
         {
-          "word": "and",
-          "start": 5.239,
-          "end": 5.465
+          "word": "pipelines,",
+          "start": 3.872,
+          "end": 4.622
         },
         {
-          "word": "mountains",
-          "start": 5.465,
-          "end": 6.141
+          "word": "tolerate",
+          "start": 4.622,
+          "end": 5.221
         },
         {
-          "word": "of",
-          "start": 6.141,
-          "end": 6.292
+          "word": "eventual",
+          "start": 5.221,
+          "end": 5.821
         },
         {
-          "word": "verbose",
-          "start": 6.292,
-          "end": 6.818
-        },
-        {
-          "word": "YAML.",
-          "start": 6.818,
-          "end": 7.194
-        },
-        {
-          "word": "In",
-          "start": 7.194,
-          "end": 7.345
-        },
-        {
-          "word": "contrast,",
-          "start": 7.345,
-          "end": 8.022
-        },
-        {
-          "word": "Docker",
-          "start": 8.022,
-          "end": 8.473
-        },
-        {
-          "word": "Swarm",
-          "start": 8.473,
-          "end": 8.849
-        },
-        {
-          "word": "is",
-          "start": 8.849,
-          "end": 8.999
-        },
-        {
-          "word": "built",
-          "start": 8.999,
-          "end": 9.375
-        },
-        {
-          "word": "directly",
-          "start": 9.375,
-          "end": 9.977
-        },
-        {
-          "word": "into",
-          "start": 9.977,
-          "end": 10.278
-        },
-        {
-          "word": "Docker",
-          "start": 10.278,
-          "end": 10.729
+          "word": "consistency,",
+          "start": 5.821,
+          "end": 6.72
         },
         {
           "word": "and",
-          "start": 10.729,
-          "end": 10.954
+          "start": 6.72,
+          "end": 6.945
         },
         {
-          "word": "initializes",
-          "start": 10.954,
-          "end": 11.782
+          "word": "pay",
+          "start": 6.945,
+          "end": 7.17
+        },
+        {
+          "word": "exorbitant",
+          "start": 7.17,
+          "end": 7.919
+        },
+        {
+          "word": "SaaS",
+          "start": 7.919,
+          "end": 8.219
+        },
+        {
+          "word": "fees.",
+          "start": 8.219,
+          "end": 8.594
+        },
+        {
+          "word": "Postgres",
+          "start": 8.594,
+          "end": 9.193
+        },
+        {
+          "word": "gives",
+          "start": 9.193,
+          "end": 9.568
+        },
+        {
+          "word": "you",
+          "start": 9.568,
+          "end": 9.793
+        },
+        {
+          "word": "bulletproof",
+          "start": 9.793,
+          "end": 10.617
+        },
+        {
+          "word": "ACID",
+          "start": 10.617,
+          "end": 10.917
+        },
+        {
+          "word": "compliance",
+          "start": 10.917,
+          "end": 11.666
+        },
+        {
+          "word": "and",
+          "start": 11.666,
+          "end": 11.891
+        },
+        {
+          "word": "relational",
+          "start": 11.891,
+          "end": 12.64
+        },
+        {
+          "word": "joins",
+          "start": 12.64,
+          "end": 13.015
         },
         {
           "word": "in",
-          "start": 11.782,
-          "end": 11.932
+          "start": 13.015,
+          "end": 13.165
         },
         {
-          "word": "literally",
-          "start": 11.932,
-          "end": 12.609
+          "word": "the",
+          "start": 13.165,
+          "end": 13.39
         },
         {
-          "word": "five",
-          "start": 12.609,
-          "end": 12.91
+          "word": "exact",
+          "start": 13.39,
+          "end": 13.765
         },
         {
-          "word": "seconds.",
-          "start": 12.91,
-          "end": 13.511
+          "word": "same",
+          "start": 13.765,
+          "end": 14.064
+        },
+        {
+          "word": "query.",
+          "start": 14.064,
+          "end": 14.514
         }
       ],
-      "startFrame": 296
+      "startFrame": 292
     },
     {
       "id": "scene_3",
-      "type": "ClusterGrid",
-      "narration": "However, Kubernetes dominates at massive enterprise scale, coordinating thousands of container pods across multiple clouds with automated autoscaling, service mesh traffic routing, and resilient self-healing.",
+      "type": "CodeExplainer",
+      "narration": "With the pgvector extension, you store embeddings right next to your user tables, querying cosine distance directly with blazing-fast HNSW index scans under five milliseconds.",
       "props": {
-        "title": "K8S CONTROL PLANE",
-        "badge": "ENTERPRISE TOPOLOGY",
-        "highlightWord": "CONTROL PLANE",
-        "underlineColor": "#06b6d4",
-        "mode": "layers",
-        "controlPlane": {
-          "title": "CONTROL PLANE",
-          "subtitle": "\u2014 THE BRAIN (etcd + API Server)",
-          "components": [
-            {
-              "name": "API SERVER",
-              "iconLabel": "API"
-            },
-            {
-              "name": "ETCD CLUSTER",
-              "iconLabel": "DB"
-            },
-            {
-              "name": "CONTROLLER",
-              "iconLabel": "CTRL"
-            },
-            {
-              "name": "SCHEDULER",
-              "iconLabel": "SCHD"
-            }
-          ]
-        },
-        "workerNodes": {
-          "title": "WORKER NODES",
-          "subtitle": "\u2014 THE MUSCLE (Kubelet + Pods)",
-          "racks": [
-            {
-              "rackName": "NODE 1",
-              "pods": [
-                {
-                  "name": "p1",
-                  "color": "#06b6d4"
-                },
-                {
-                  "name": "p2",
-                  "color": "#06b6d4"
-                }
-              ]
-            },
-            {
-              "rackName": "NODE 2",
-              "pods": [
-                {
-                  "name": "p3",
-                  "color": "#10b981"
-                },
-                {
-                  "name": "p4",
-                  "color": "#10b981"
-                }
-              ]
-            },
-            {
-              "rackName": "NODE 3",
-              "pods": [
-                {
-                  "name": "p5",
-                  "color": "#8b5cf6"
-                },
-                {
-                  "name": "p6",
-                  "color": "#8b5cf6"
-                }
-              ]
-            }
-          ]
-        }
+        "language": "sql",
+        "filename": "vector_search.sql",
+        "code": "CREATE EXTENSION IF NOT EXISTS vector;\n\nSELECT id, title, content,\n  1 - (embedding <=> $query) AS similarity\nFROM knowledge_base\nWHERE tenant_id = $tenant_id\n  AND is_published = true\nORDER BY embedding <=> $query\nLIMIT 5;",
+        "highlightLines": [
+          1,
+          4,
+          7
+        ],
+        "lineNotes": [
+          {
+            "line": 1,
+            "note": "Native Postgres extension"
+          },
+          {
+            "line": 4,
+            "note": "Cosine distance operator <=>"
+          },
+          {
+            "line": 7,
+            "note": "Sub-5ms HNSW index scan"
+          }
+        ]
       },
       "audioFile": "audio/scene_3.mp3",
-      "durationSec": 12.82,
-      "durationInFrames": 384,
+      "durationSec": 11.79,
+      "durationInFrames": 354,
       "words": [
         {
-          "word": "However,",
+          "word": "With",
           "start": 0.05,
-          "end": 0.59
+          "end": 0.352
         },
         {
-          "word": "Kubernetes",
-          "start": 0.59,
-          "end": 1.265
+          "word": "the",
+          "start": 0.352,
+          "end": 0.578
         },
         {
-          "word": "dominates",
-          "start": 1.265,
-          "end": 1.872
+          "word": "pgvector",
+          "start": 0.578,
+          "end": 1.182
         },
         {
-          "word": "at",
-          "start": 1.872,
-          "end": 2.007
+          "word": "extension,",
+          "start": 1.182,
+          "end": 1.936
         },
         {
-          "word": "massive",
-          "start": 2.007,
-          "end": 2.479
+          "word": "you",
+          "start": 1.936,
+          "end": 2.162
         },
         {
-          "word": "enterprise",
-          "start": 2.479,
-          "end": 3.154
+          "word": "store",
+          "start": 2.162,
+          "end": 2.54
         },
         {
-          "word": "scale,",
-          "start": 3.154,
-          "end": 3.559
+          "word": "embeddings",
+          "start": 2.54,
+          "end": 3.294
         },
         {
-          "word": "coordinating",
-          "start": 3.559,
-          "end": 4.369
+          "word": "right",
+          "start": 3.294,
+          "end": 3.671
         },
         {
-          "word": "thousands",
-          "start": 4.369,
-          "end": 4.976
+          "word": "next",
+          "start": 3.671,
+          "end": 3.973
         },
         {
-          "word": "of",
-          "start": 4.976,
-          "end": 5.111
+          "word": "to",
+          "start": 3.973,
+          "end": 4.124
         },
         {
-          "word": "container",
-          "start": 5.111,
-          "end": 5.718
+          "word": "your",
+          "start": 4.124,
+          "end": 4.426
         },
         {
-          "word": "pods",
-          "start": 5.718,
-          "end": 5.988
+          "word": "user",
+          "start": 4.426,
+          "end": 4.728
         },
         {
-          "word": "across",
-          "start": 5.988,
-          "end": 6.393
+          "word": "tables,",
+          "start": 4.728,
+          "end": 5.256
         },
         {
-          "word": "multiple",
-          "start": 6.393,
-          "end": 6.933
+          "word": "querying",
+          "start": 5.256,
+          "end": 5.859
         },
         {
-          "word": "clouds",
-          "start": 6.933,
-          "end": 7.338
+          "word": "cosine",
+          "start": 5.859,
+          "end": 6.312
+        },
+        {
+          "word": "distance",
+          "start": 6.312,
+          "end": 6.915
+        },
+        {
+          "word": "directly",
+          "start": 6.915,
+          "end": 7.519
         },
         {
           "word": "with",
-          "start": 7.338,
-          "end": 7.608
+          "start": 7.519,
+          "end": 7.821
         },
         {
-          "word": "automated",
-          "start": 7.608,
-          "end": 8.215
+          "word": "blazing-fast",
+          "start": 7.821,
+          "end": 8.726
         },
         {
-          "word": "autoscaling,",
-          "start": 8.215,
-          "end": 9.025
+          "word": "HNSW",
+          "start": 8.726,
+          "end": 9.028
         },
         {
-          "word": "service",
-          "start": 9.025,
-          "end": 9.497
+          "word": "index",
+          "start": 9.028,
+          "end": 9.405
         },
         {
-          "word": "mesh",
-          "start": 9.497,
-          "end": 9.767
+          "word": "scans",
+          "start": 9.405,
+          "end": 9.782
         },
         {
-          "word": "traffic",
-          "start": 9.767,
-          "end": 10.239
+          "word": "under",
+          "start": 9.782,
+          "end": 10.159
         },
         {
-          "word": "routing,",
-          "start": 10.239,
-          "end": 10.779
+          "word": "five",
+          "start": 10.159,
+          "end": 10.461
         },
         {
-          "word": "and",
-          "start": 10.779,
-          "end": 10.981
-        },
-        {
-          "word": "resilient",
-          "start": 10.981,
-          "end": 11.589
-        },
-        {
-          "word": "self-healing.",
-          "start": 11.589,
-          "end": 12.466
+          "word": "milliseconds.",
+          "start": 10.461,
+          "end": 11.442
         }
       ],
-      "startFrame": 712
+      "startFrame": 738
     },
     {
       "id": "scene_4",
       "type": "SummaryList",
-      "narration": "If you run fewer than twenty nodes and want zero platform headaches, Docker Swarm is unmatched. When you expand to multi-region hyperscale and custom operators, upgrade to Kubernetes.",
+      "narration": "Unless you are indexing hundreds of millions of embeddings at hyperscale, never add a separate vector database. Operational simplicity, unified backups, and relational safety win every time.",
       "props": {
-        "title": "The Engineering Verdict",
+        "title": "The Production Rules",
         "items": [
-          "Swarm: Small teams & under 20 nodes",
-          "Swarm: Reuses docker-compose syntax",
-          "Kubernetes: 100+ nodes & multi-cloud",
-          "Kubernetes: Advanced operators & service mesh"
+          "pgvector easily handles 99% of RAG use cases",
+          "Zero dual-write bugs or out-of-sync embeddings",
+          "Combine semantic similarity with SQL WHERE filters",
+          "Only buy dedicated vector DBs at 100M+ vectors"
         ]
       },
       "audioFile": "audio/scene_4.mp3",
-      "durationSec": 11.41,
-      "durationInFrames": 342,
+      "durationSec": 11.81,
+      "durationInFrames": 354,
       "words": [
         {
-          "word": "If",
+          "word": "Unless",
           "start": 0.05,
-          "end": 0.191
+          "end": 0.468
         },
         {
           "word": "you",
-          "start": 0.191,
-          "end": 0.403
+          "start": 0.468,
+          "end": 0.676
         },
         {
-          "word": "run",
-          "start": 0.403,
-          "end": 0.615
+          "word": "are",
+          "start": 0.676,
+          "end": 0.885
         },
         {
-          "word": "fewer",
-          "start": 0.615,
-          "end": 0.967
+          "word": "indexing",
+          "start": 0.885,
+          "end": 1.442
         },
         {
-          "word": "than",
-          "start": 0.967,
-          "end": 1.25
+          "word": "hundreds",
+          "start": 1.442,
+          "end": 1.999
         },
         {
-          "word": "twenty",
-          "start": 1.25,
-          "end": 1.673
+          "word": "of",
+          "start": 1.999,
+          "end": 2.138
         },
         {
-          "word": "nodes",
-          "start": 1.673,
-          "end": 2.026
+          "word": "millions",
+          "start": 2.138,
+          "end": 2.695
         },
         {
-          "word": "and",
-          "start": 2.026,
-          "end": 2.237
+          "word": "of",
+          "start": 2.695,
+          "end": 2.834
         },
         {
-          "word": "want",
-          "start": 2.237,
-          "end": 2.52
+          "word": "embeddings",
+          "start": 2.834,
+          "end": 3.53
         },
         {
-          "word": "zero",
-          "start": 2.52,
-          "end": 2.802
+          "word": "at",
+          "start": 3.53,
+          "end": 3.669
         },
         {
-          "word": "platform",
-          "start": 2.802,
-          "end": 3.367
+          "word": "hyperscale,",
+          "start": 3.669,
+          "end": 4.434
         },
         {
-          "word": "headaches,",
-          "start": 3.367,
-          "end": 4.072
+          "word": "never",
+          "start": 4.434,
+          "end": 4.782
         },
         {
-          "word": "Docker",
-          "start": 4.072,
-          "end": 4.496
+          "word": "add",
+          "start": 4.782,
+          "end": 4.991
         },
         {
-          "word": "Swarm",
-          "start": 4.496,
-          "end": 4.848
+          "word": "a",
+          "start": 4.991,
+          "end": 5.061
         },
         {
-          "word": "is",
-          "start": 4.848,
-          "end": 4.989
+          "word": "separate",
+          "start": 5.061,
+          "end": 5.617
         },
         {
-          "word": "unmatched.",
-          "start": 4.989,
-          "end": 5.695
+          "word": "vector",
+          "start": 5.617,
+          "end": 6.035
         },
         {
-          "word": "When",
-          "start": 5.695,
-          "end": 5.977
+          "word": "database.",
+          "start": 6.035,
+          "end": 6.661
         },
         {
-          "word": "you",
-          "start": 5.977,
-          "end": 6.189
+          "word": "Operational",
+          "start": 6.661,
+          "end": 7.427
         },
         {
-          "word": "expand",
-          "start": 6.189,
-          "end": 6.612
+          "word": "simplicity,",
+          "start": 7.427,
+          "end": 8.192
         },
         {
-          "word": "to",
-          "start": 6.612,
-          "end": 6.754
+          "word": "unified",
+          "start": 8.192,
+          "end": 8.68
         },
         {
-          "word": "multi-region",
-          "start": 6.754,
-          "end": 7.6
-        },
-        {
-          "word": "hyperscale",
-          "start": 7.6,
-          "end": 8.306
+          "word": "backups,",
+          "start": 8.68,
+          "end": 9.236
         },
         {
           "word": "and",
-          "start": 8.306,
-          "end": 8.518
+          "start": 9.236,
+          "end": 9.445
         },
         {
-          "word": "custom",
-          "start": 8.518,
-          "end": 8.941
-        },
-        {
-          "word": "operators,",
-          "start": 8.941,
-          "end": 9.647
-        },
-        {
-          "word": "upgrade",
-          "start": 9.647,
+          "word": "relational",
+          "start": 9.445,
           "end": 10.141
         },
         {
-          "word": "to",
+          "word": "safety",
           "start": 10.141,
-          "end": 10.282
+          "end": 10.559
         },
         {
-          "word": "Kubernetes.",
-          "start": 10.282,
-          "end": 11.058
+          "word": "win",
+          "start": 10.559,
+          "end": 10.767
+        },
+        {
+          "word": "every",
+          "start": 10.767,
+          "end": 11.115
+        },
+        {
+          "word": "time.",
+          "start": 11.115,
+          "end": 11.463
         }
       ],
-      "startFrame": 1096
+      "startFrame": 1092
     },
     {
       "id": "scene_5",
       "type": "OutroCard",
-      "narration": "Drop a like, subscribe for daily DevOps breakthroughs, and follow me on Twitter at mashukjim!",
+      "narration": "Drop a like, subscribe for daily AI breakthroughs, and follow me on Twitter at mashukjim!",
       "props": {
-        "title": "Which Do You Choose?",
-        "subtitle": "Subscribe for daily DevOps deep dives & follow on Twitter",
+        "title": "Keep Your Stack Simple!",
+        "subtitle": "Subscribe for daily AI & database deep dives",
         "twitterHandle": "@mashukjim",
         "youtubePrompt": "Like & Subscribe"
       },
       "audioFile": "audio/scene_5.mp3",
-      "durationSec": 5.56,
-      "durationInFrames": 167,
+      "durationSec": 5.46,
+      "durationInFrames": 164,
       "words": [
         {
           "word": "Drop",
           "start": 0.05,
-          "end": 0.311
+          "end": 0.32
         },
         {
           "word": "a",
-          "start": 0.311,
-          "end": 0.377
+          "start": 0.32,
+          "end": 0.387
         },
         {
           "word": "like,",
-          "start": 0.377,
-          "end": 0.704
+          "start": 0.387,
+          "end": 0.724
         },
         {
           "word": "subscribe",
-          "start": 0.704,
-          "end": 1.292
+          "start": 0.724,
+          "end": 1.331
         },
         {
           "word": "for",
-          "start": 1.292,
-          "end": 1.488
+          "start": 1.331,
+          "end": 1.533
         },
         {
           "word": "daily",
-          "start": 1.488,
-          "end": 1.814
+          "start": 1.533,
+          "end": 1.87
         },
         {
-          "word": "DevOps",
-          "start": 1.814,
-          "end": 2.207
+          "word": "AI",
+          "start": 1.87,
+          "end": 2.005
         },
         {
           "word": "breakthroughs,",
-          "start": 2.207,
-          "end": 3.121
+          "start": 2.005,
+          "end": 2.949
         },
         {
           "word": "and",
-          "start": 3.121,
-          "end": 3.318
+          "start": 2.949,
+          "end": 3.151
         },
         {
           "word": "follow",
-          "start": 3.318,
-          "end": 3.71
+          "start": 3.151,
+          "end": 3.555
         },
         {
           "word": "me",
-          "start": 3.71,
-          "end": 3.84
+          "start": 3.555,
+          "end": 3.69
         },
         {
           "word": "on",
-          "start": 3.84,
-          "end": 3.971
+          "start": 3.69,
+          "end": 3.825
         },
         {
           "word": "Twitter",
-          "start": 3.971,
-          "end": 4.428
+          "start": 3.825,
+          "end": 4.297
         },
         {
           "word": "at",
-          "start": 4.428,
-          "end": 4.559
+          "start": 4.297,
+          "end": 4.432
         },
         {
           "word": "mashukjim!",
-          "start": 4.559,
-          "end": 5.213
+          "start": 4.432,
+          "end": 5.106
         }
       ],
-      "startFrame": 1438
+      "startFrame": 1446
     }
   ],
-  "totalDurationFrames": 1605,
-  "totalDurationSec": 53.5
+  "totalDurationFrames": 1610,
+  "totalDurationSec": 53.67
 }

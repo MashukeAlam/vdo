@@ -1,0 +1,85 @@
+{
+  "title": "Why Postgres Killed Dedicated Vector Databases",
+  "aspectRatio": "9:16",
+  "theme": "terminal-matrix",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "comment": "💬 Do you use Postgres pgvector in production, or do you prefer a dedicated vector database like Pinecone or Qdrant?\n\nLet's hear your architecture setup below! 👇\n\n🔔 Like & Subscribe for daily software engineering & AI deep dives!\n🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)\n💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Are you burning thousands of dollars every month on specialized vector databases? Here is why smart engineering teams are ditching Pinecone for Postgres pgvector.",
+      "props": {
+        "title": "Why Postgres Won",
+        "subtitle": "How pgvector crushed over-engineered AI vector infrastructure",
+        "badge": "DATABASE ARCHITECTURE",
+        "tags": ["PostgreSQL", "pgvector", "AI", "VectorSearch"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "Dedicated vector databases force you to manage brittle sync pipelines, tolerate eventual consistency, and pay exorbitant SaaS fees. Postgres gives you bulletproof ACID compliance and relational joins in the exact same query.",
+      "props": {
+        "title": "Vector DB vs Postgres",
+        "leftTitle": "Dedicated Vector DB",
+        "leftPoints": [
+          "Fragile sync pipelines & duplicate data",
+          "No relational joins or foreign keys",
+          "$500 to $5,000+ monthly cloud bill",
+          "Network latency between two databases"
+        ],
+        "rightTitle": "Postgres + pgvector",
+        "rightPoints": [
+          "Zero sync pipelines: data stays unified",
+          "Full ACID transactions & relational joins",
+          "Runs on your existing Postgres cluster",
+          "HNSW indexing with sub-5ms latency"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "CodeExplainer",
+      "narration": "With the pgvector extension, you store embeddings right next to your user tables, querying cosine distance directly with blazing-fast HNSW index scans under five milliseconds.",
+      "props": {
+        "language": "sql",
+        "filename": "vector_search.sql",
+        "code": "CREATE EXTENSION IF NOT EXISTS vector;\n\nSELECT id, title, content,\n  1 - (embedding <=> $query) AS similarity\nFROM knowledge_base\nWHERE tenant_id = $tenant_id\n  AND is_published = true\nORDER BY embedding <=> $query\nLIMIT 5;",
+        "highlightLines": [1, 4, 7],
+        "lineNotes": [
+          { "line": 1, "note": "Native Postgres extension" },
+          { "line": 4, "note": "Cosine distance operator <=>" },
+          { "line": 7, "note": "Sub-5ms HNSW index scan" }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "Unless you are indexing hundreds of millions of embeddings at hyperscale, never add a separate vector database. Operational simplicity, unified backups, and relational safety win every time.",
+      "props": {
+        "title": "The Production Rules",
+        "items": [
+          "pgvector easily handles 99% of RAG use cases",
+          "Zero dual-write bugs or out-of-sync embeddings",
+          "Combine semantic similarity with SQL WHERE filters",
+          "Only buy dedicated vector DBs at 100M+ vectors"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily AI breakthroughs, and follow me on Twitter at mashukjim!",
+      "props": {
+        "title": "Keep Your Stack Simple!",
+        "subtitle": "Subscribe for daily AI & database deep dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}
