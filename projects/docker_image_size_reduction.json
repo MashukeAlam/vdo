@@ -1,0 +1,102 @@
+{
+  "title": "How to Shrink Docker Images from 1.2GB to 48MB",
+  "aspectRatio": "9:16",
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "comment": "💬 What is the average size of your production Docker images? Have you switched to Distroless or Alpine yet?\n\nDrop your container optimization tips below! 👇\n\n🔔 Like & Subscribe for daily software engineering & DevOps deep dives!\n🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)\n💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Is your Docker image taking gigabytes of disk space? Here is the exact blueprint senior DevOps engineers use to shrink images by ninety-five percent.",
+      "props": {
+        "title": "Shrink Docker by 95%",
+        "subtitle": "Turn bloated 1.2GB containers into lean 48MB production artifacts",
+        "badge": "DOCKER OPTIMIZATION",
+        "tags": ["Docker", "DevOps", "Containers", "Cloud"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "TerminalSplit",
+      "narration": "Default Dockerfiles bundle full Linux distributions, package managers, and compiler caches directly into production. That inflates image size to over one gigabyte, causing slow deploys and dozens of critical security vulnerabilities.",
+      "props": {
+        "title": "IMAGE BLOAT",
+        "badge": "CONTAINER AUDIT",
+        "highlightWord": "BLOAT",
+        "underlineColor": "#f43f5e",
+        "leftPane": {
+          "title": "Standard Build (1.2GB)",
+          "lines": [
+            { "lineNum": "1", "text": "FROM golang:1.22", "type": "normal" },
+            { "lineNum": "2", "text": "RUN apt-get update && apt-get install", "type": "remove" },
+            { "lineNum": "3", "text": "RUN go build -o server .", "type": "normal" },
+            { "lineNum": "!", "text": "SIZE: 1.24 GB (42 CVEs)", "type": "drift" }
+          ],
+          "caption": "Bloated Monolithic Image",
+          "stickFigure": {
+            "pose": "confused",
+            "label": "Slow CI/CD & Security Flags"
+          }
+        },
+        "rightPane": {
+          "title": "Multi-Stage Build (48MB)",
+          "lines": [
+            { "lineNum": "1", "text": "FROM golang:1.22 AS builder", "type": "add" },
+            { "lineNum": "2", "text": "FROM gcr.io/distroless/static-debian12", "type": "add" },
+            { "lineNum": "3", "text": "COPY --from=builder /server .", "type": "add" },
+            { "lineNum": "✓", "text": "SIZE: 48 MB (0 CVEs)", "type": "command" }
+          ],
+          "caption": "Optimized Distroless Image",
+          "stickFigure": {
+            "pose": "standing",
+            "label": "Sub-Second Deployment"
+          }
+        },
+        "bottomText": "SMALLER IMAGES = FASTER DEPLOYS",
+        "bottomSubtext": "Zero package managers, zero shell exploits in prod."
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "CodeExplainer",
+      "narration": "The industry standard solution is multi-stage builds. You compile your application inside a heavy builder environment, then copy only the final stripped binary into a lightweight distroless runtime container.",
+      "props": {
+        "language": "dockerfile",
+        "filename": "Dockerfile",
+        "code": "FROM golang:1.22-alpine AS builder\nWORKDIR /app\nCOPY go.* ./\nRUN go mod download\nCOPY . .\nRUN CGO_ENABLED=0 GOOS=linux go build -ldflags=\"-s -w\" -o api\n\nFROM gcr.io/distroless/static-debian12\nCOPY --from=builder /app/api /api\nUSER nonroot:nonroot\nENTRYPOINT [\"/api\"]",
+        "highlightLines": [1, 8, 9],
+        "lineNotes": [
+          { "line": 1, "note": "Build stage with compilers" },
+          { "line": 8, "note": "Zero shell, minimal attack surface" },
+          { "line": 9, "note": "Copy only stripped binary" }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "Always enforce a strict dot dockerignore, isolate dependency installation for layer caching, and strip binary symbols to eliminate attack vectors while speeding up continuous delivery pipelines.",
+      "props": {
+        "title": "The 4 Golden Docker Rules",
+        "items": [
+          "Multi-Stage Builds (Strip Compilers)",
+          "Distroless or Alpine Base Images",
+          "Strict .dockerignore (No .git or cache)",
+          "Strip Binary Symbols (-ldflags='-s -w')"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily DevOps breakthroughs, and follow me on Twitter at mashukjim!",
+      "props": {
+        "title": "Shrink Your Containers!",
+        "subtitle": "Subscribe for daily DevOps deep dives & follow on Twitter",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

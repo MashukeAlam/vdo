@@ -68,6 +68,16 @@ Save all project definitions in `projects/<name>.json`.
   * Male: `"am_adam"` (natural, clear conversational pace, recommended), `"am_michael"`, `"bm_george"`
   * Female: `"af_bella"`, `"af_nicole"`, `"af_heart"`, `"bf_emma"`
 
+### 🎨 Thematic Palettes & Audio
+* `"theme"`: (Optional, auto-detected from tags/title if omitted):
+  * `"cyberpunk-ai"`: Neon magenta / electric purple (AI models, LLMs, neural networks)
+  * `"cloud-cyan"`: Electric cyan / cobalt blue (Docker, Kubernetes, Cloud, DevOps)
+  * `"terminal-matrix"`: Emerald green / mint cyan (Databases, SQL, Rust, Linux)
+  * `"incident-amber"`: Crimson red / flame amber (Production outages, drift, CVEs, alerts)
+  * `"titanium-minimal"`: Silver slate / ice blue (Software craft, design, career)
+* `"bgm"`: (Optional, default `true`): Plays ducked ambient Lo-Fi synth in background. Pass `false` to disable.
+
+
 ---
 
 ## 🎨 Supported Scene Components & Props

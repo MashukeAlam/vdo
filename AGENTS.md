@@ -56,6 +56,8 @@ Schema interface:
 interface ProjectData {
   title: string;
   aspectRatio: "9:16" | "16:9";
+  theme?: "cloud-cyan" | "cyberpunk-ai" | "terminal-matrix" | "incident-amber" | "titanium-minimal"; // auto-detected if omitted
+  bgm?: boolean | string;     // default: true (ambient lo-fi synth with audio ducking)
   engine?: "kokoro" | "edge"; // default: kokoro
   voice?: string;             // default: am_adam
   scenes: SceneData[];

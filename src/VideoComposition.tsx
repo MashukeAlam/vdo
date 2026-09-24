@@ -1,7 +1,8 @@
 import React from 'react';
-import { Audio, Series, staticFile } from 'remotion';
+import { Audio, Series, interpolate, staticFile, useCurrentFrame } from 'remotion';
 import { ProjectData, SceneData } from './types';
 import { Background } from './components/Background';
+import { ProgressBar } from './components/ProgressBar';
 import { TitleCard } from './components/TitleCard';
 import { CodeExplainer } from './components/CodeExplainer';
 import { ArchitectureFlow } from './components/ArchitectureFlow';
@@ -13,9 +14,39 @@ import { TerminalSplit } from './components/TerminalSplit';
 import { ClassifierCard } from './components/ClassifierCard';
 import { ClusterGrid } from './components/ClusterGrid';
 import { SubtitleOverlay } from './components/SubtitleOverlay';
+import { resolveTheme } from './themes';
+
+const SceneMotionWrapper: React.FC<{
+  durationInFrames: number;
+  children: React.ReactNode;
+}> = ({ durationInFrames, children }) => {
+  const frame = useCurrentFrame();
+
+  // Subtle continuous camera drift / Ken Burns micro-zoom (1.0 -> 1.035)
+  const scale = interpolate(frame, [0, durationInFrames], [1.0, 1.035], {
+    extrapolateRight: 'clamp',
+  });
+
+  return (
+    <div
+      className="w-full h-full relative z-10"
+      style={{
+        transform: `scale(${scale})`,
+        transformOrigin: 'center center',
+      }}
+    >
+      {children}
+    </div>
+  );
+};
 
 export const VideoComposition: React.FC<{ project: ProjectData }> = ({ project }) => {
   const { scenes, aspectRatio } = project;
+
+  // Resolve dynamic theme palette based on explicit theme, title, or tags
+  const titleCardScene = scenes.find((s) => s.type === 'TitleCard');
+  const tags: string[] = (titleCardScene?.props as any)?.tags || [];
+  const themeConfig = resolveTheme(project.theme, project.title, tags);
 
   const renderSceneContent = (scene: SceneData) => {
     switch (scene.type) {
@@ -45,27 +76,50 @@ export const VideoComposition: React.FC<{ project: ProjectData }> = ({ project }
   };
 
   return (
-    <div className="w-full h-full relative overflow-hidden bg-[#090d16] font-sans select-none">
-      {/* Dynamic Background */}
-      <Background aspectRatio={aspectRatio} />
+    <div
+      className="w-full h-full relative overflow-hidden font-sans select-none"
+      style={{ backgroundColor: themeConfig.baseBg }}
+    >
+      {/* 1. Dynamic Thematic Ambient Background */}
+      <Background aspectRatio={aspectRatio} theme={themeConfig} />
 
-      {/* Sequential Scenes */}
+      {/* 2. Top-edge Animated Retention Progress Bar */}
+      <ProgressBar
+        aspectRatio={aspectRatio}
+        gradient={themeConfig.progressGradient}
+        glowColor={themeConfig.accent}
+        totalDurationFrames={project.totalDurationFrames}
+      />
+
+      {/* 3. Ambient Lo-Fi Background Music (Ducked) */}
+      {project.bgm !== false && (
+        <Audio
+          src={staticFile(
+            typeof project.bgm === 'string' ? project.bgm : 'audio/bgm_ambient.mp3'
+          )}
+          volume={0.06}
+          loop
+        />
+      )}
+
+      {/* 4. Sequential Scenes with Camera Motion & Subtitles */}
       <Series>
         {scenes.map((scene) => {
           const duration = scene.durationInFrames || 90;
 
           return (
             <Series.Sequence key={scene.id} durationInFrames={duration}>
-              {/* Scene Visual */}
-              <div className="w-full h-full relative z-10">
+              {/* Scene Visual with Smooth Micro-Scale */}
+              <SceneMotionWrapper durationInFrames={duration}>
                 {renderSceneContent(scene)}
-              </div>
+              </SceneMotionWrapper>
 
-              {/* Subtitles Overlay */}
+              {/* High-Retention Kinetic Subtitles */}
               <SubtitleOverlay
                 words={scene.words}
                 aspectRatio={aspectRatio}
                 narrationFallback={scene.narration}
+                accentColor={themeConfig.accent}
               />
 
               {/* Scene Voiceover Audio */}

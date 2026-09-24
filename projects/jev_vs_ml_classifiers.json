@@ -1,0 +1,114 @@
+{
+  "title": "Jev vs Traditional ML Classifiers",
+  "aspectRatio": "9:16",
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "comment": "💬 Have you tried Jev AI yet, or do you still rely on Random Forests and XGBoost for classification?\n\nDrop your thoughts below! 👇\n\n🔔 Like & Subscribe for daily software engineering & AI deep dives!\n🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)\n💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Are traditional machine learning classifiers becoming obsolete? Meet Jev, the ultra-fast System One foundation model revolutionizing decision making.",
+      "props": {
+        "title": "Jev vs ML Classifiers",
+        "subtitle": "Why teams are replacing heavy feature pipelines with typed AI primitives",
+        "badge": "AI ARCHITECTURE BATTLE",
+        "tags": ["JevAI", "MachineLearning", "DataScience", "TypeScript"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ClassifierCard",
+      "narration": "Traditional classifiers like Random Forests require feature engineering and model maintenance. Jev evaluates typed decisions in eighty milliseconds with perfectly calibrated probabilities.",
+      "props": {
+        "title": "INFERENCE COMPARISON",
+        "badge": "LATENCY & PROBABILITY BENCHMARK",
+        "highlightWord": "COMPARISON",
+        "underlineColor": "#ec4899",
+        "mode": "comparison",
+        "leftModel": {
+          "name": "Random Forest / XGBoost",
+          "iconType": "tree",
+          "accentColor": "#8b5cf6",
+          "bars": [
+            { "label": "LATENCY", "value": 0.85, "color": "#f43f5e" },
+            { "label": "CALIBRATION", "value": 0.62, "color": "#eab308" }
+          ]
+        },
+        "rightModel": {
+          "name": "Jev (TypeSafe AI)",
+          "iconType": "cube",
+          "accentColor": "#ec4899",
+          "bars": [
+            { "label": "LATENCY", "value": 0.15, "color": "#10b981" },
+            { "label": "CALIBRATION", "value": 0.96, "color": "#38bdf8" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "Instead of managing offline pipelines, vectorizers, and custom training datasets, Jev consumes raw application state and computes parallel questions in a single pass.",
+      "props": {
+        "title": "The Jev Paradigm Shift",
+        "activeStepIndex": 1,
+        "steps": [
+          {
+            "title": "Raw State",
+            "desc": "No vectorizers or TF-IDF needed"
+          },
+          {
+            "title": "Parallel Primitives",
+            "desc": "Single-pass Choice & Noul scoring"
+          },
+          {
+            "title": "Typed Decision",
+            "desc": "Sub-100ms deterministic output"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "CodeExplainer",
+      "narration": "In TypeScript, declare Choice or Noul primitives directly. You receive fully typed classifications without parsing messy markdown or waiting on slow conversational LLMs.",
+      "props": {
+        "language": "typescript",
+        "filename": "ticket_router.ts",
+        "code": "import { JevClient, Choice, Noul } from '@typesafe-ai/sdk';\n\nconst decision = await client.evaluate({\n  state: { ticket: \"System down! Critical refund requested.\" },\n  questions: {\n    category: Choice([\"billing\", \"outage\", \"inquiry\"]),\n    priority: Noul() // Calibrated probability\n  }\n});\n\nif (decision.category === \"outage\" && decision.priority > 0.9) {\n  await escalateToPagerDuty();\n}",
+        "highlightLines": [5, 6, 10],
+        "lineNotes": [
+          { "line": 5, "note": "Zero feature engineering" },
+          { "line": 6, "note": "Calibrated 0-1 confidence" },
+          { "line": 10, "note": "Direct typed branching" }
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "SummaryList",
+      "narration": "From instant support ticket triage to agent tool gating and semantic security, Jev delivers speed, reliability, and precision at fractions of a cent.",
+      "props": {
+        "title": "Why Jev Wins",
+        "items": [
+          "Sub-100ms Parallel Inference",
+          "No Training Data or Feature Pipelines",
+          "Calibrated Probabilities & Guaranteed Types",
+          "Replaces Fragile Autoregressive Prompts"
+        ]
+      }
+    },
+    {
+      "id": "scene_6",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily AI breakthroughs, and follow me on Twitter at mashukjim!",
+      "props": {
+        "title": "Upgrade Your Classifiers!",
+        "subtitle": "Subscribe for daily AI breakthroughs & follow on Twitter",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

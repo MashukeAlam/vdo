@@ -137,12 +137,24 @@ export interface SceneData {
   props: SceneProps;
 }
 
+export type ThemePalette =
+  | 'cloud-cyan'
+  | 'cyberpunk-ai'
+  | 'terminal-matrix'
+  | 'incident-amber'
+  | 'titanium-minimal'
+  | 'dark-cyan'
+  | 'cyberpunk'
+  | 'minimal-dark';
+
 export interface ProjectData {
   title: string;
   aspectRatio: AspectRatio;
   voice?: string;
-  theme?: 'dark-cyan' | 'cyberpunk' | 'minimal-dark';
+  theme?: ThemePalette;
+  bgm?: boolean | string;
   totalDurationFrames?: number;
   totalDurationSec?: number;
   scenes: SceneData[];
 }
+

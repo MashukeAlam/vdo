@@ -1,7 +1,16 @@
 import React from 'react';
 import { interpolate, useCurrentFrame } from 'remotion';
+import { ThemeConfig, THEME_CONFIGS } from '../themes';
 
-export const Background: React.FC<{ aspectRatio: '9:16' | '16:9' }> = ({ aspectRatio }) => {
+interface BackgroundProps {
+  aspectRatio: '9:16' | '16:9';
+  theme?: ThemeConfig;
+}
+
+export const Background: React.FC<BackgroundProps> = ({
+  aspectRatio,
+  theme = THEME_CONFIGS['cloud-cyan'],
+}) => {
   const frame = useCurrentFrame();
 
   // Subtle floating ambient motion
@@ -13,43 +22,49 @@ export const Background: React.FC<{ aspectRatio: '9:16' | '16:9' }> = ({ aspectR
   });
 
   return (
-    <div className="absolute inset-0 w-full h-full bg-[#080c14] overflow-hidden">
-      {/* Background Grid */}
+    <div
+      className="absolute inset-0 w-full h-full overflow-hidden transition-colors duration-700"
+      style={{ backgroundColor: theme.baseBg }}
+    >
+      {/* Dynamic Background Grid */}
       <div
-        className="absolute inset-0 opacity-[0.07]"
+        className="absolute inset-0 opacity-[0.08]"
         style={{
           backgroundImage: `
-            linear-gradient(to right, #38bdf8 1px, transparent 1px),
-            linear-gradient(to bottom, #38bdf8 1px, transparent 1px)
+            linear-gradient(to right, ${theme.gridColor} 1px, transparent 1px),
+            linear-gradient(to bottom, ${theme.gridColor} 1px, transparent 1px)
           `,
           backgroundSize: aspectRatio === '9:16' ? '40px 40px' : '60px 60px',
         }}
       />
 
-      {/* Top-Right Cyan Radial Glow */}
+      {/* Top-Right Thematic Radial Glow */}
       <div
-        className="absolute w-[600px] h-[600px] rounded-full blur-[140px] pointer-events-none opacity-20"
+        className="absolute w-[650px] h-[650px] rounded-full blur-[140px] pointer-events-none opacity-25"
         style={{
-          background: 'radial-gradient(circle, #38bdf8 0%, rgba(56, 189, 248, 0) 70%)',
+          background: `radial-gradient(circle, ${theme.glowTop} 0%, rgba(0, 0, 0, 0) 70%)`,
           top: `-100px`,
           right: `-100px`,
           transform: `translate(${glowX}px, ${glowY}px)`,
         }}
       />
 
-      {/* Bottom-Left Violet Radial Glow */}
+      {/* Bottom-Left Thematic Radial Glow */}
       <div
-        className="absolute w-[600px] h-[600px] rounded-full blur-[150px] pointer-events-none opacity-25"
+        className="absolute w-[650px] h-[650px] rounded-full blur-[150px] pointer-events-none opacity-25"
         style={{
-          background: 'radial-gradient(circle, #818cf8 0%, rgba(129, 140, 248, 0) 70%)',
+          background: `radial-gradient(circle, ${theme.glowBottom} 0%, rgba(0, 0, 0, 0) 70%)`,
           bottom: `-100px`,
           left: `-100px`,
           transform: `translate(${-glowX}px, ${-glowY}px)`,
         }}
       />
 
-      {/* Subtle vignette border */}
-      <div className="absolute inset-0 bg-radial-vignette pointer-events-none border border-cyan-900/30" />
+      {/* Subtle vignette border matching theme */}
+      <div
+        className="absolute inset-0 pointer-events-none border"
+        style={{ borderColor: theme.borderColor }}
+      />
     </div>
   );
 };

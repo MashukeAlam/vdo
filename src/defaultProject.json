@@ -1,859 +1,793 @@
 {
-  "title": "Why SQLite in Production Is Actually Genius",
+  "title": "Kubernetes vs Docker Swarm: The Simple Truth",
   "aspectRatio": "9:16",
   "engine": "kokoro",
   "voice": "am_adam",
+  "comment": "\ud83d\udcac Do you run Kubernetes in production, or is Docker Swarm (or Nomad) enough for your workloads?\n\nLet's settle the debate in the comments! \ud83d\udc47\n\n\ud83d\udd14 Like & Subscribe for daily software engineering & DevOps deep dives!\n\ud83d\udc26 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)\n\ud83d\udcbb Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)",
   "scenes": [
     {
       "id": "scene_1",
       "type": "TitleCard",
-      "narration": "Are you still paying thousands for managed cloud databases when your entire dataset easily fits in memory? SQLite in production is making a massive comeback across modern engineering teams.",
+      "narration": "Is Kubernetes complete overkill for your startup? Before you burn months wrestling with complicated cluster manifests, here is why Docker Swarm might be your superpower.",
       "props": {
-        "title": "SQLite in Production",
-        "subtitle": "Why embedding your database inside your app is the ultimate 2026 architecture",
-        "badge": "DATABASE ARCHITECTURE",
+        "title": "Kubernetes vs Swarm",
+        "subtitle": "Enterprise hyperscale power vs single-command simplicity",
+        "badge": "ORCHESTRATION SHOWDOWN",
         "tags": [
-          "SQLite",
-          "Database",
-          "Architecture",
-          "Backend",
-          "Performance",
-          "WebDev"
+          "Kubernetes",
+          "Docker",
+          "DevOps",
+          "CloudNative"
         ]
       },
       "audioFile": "audio/scene_1.mp3",
-      "durationSec": 11.51,
-      "durationInFrames": 345,
+      "durationSec": 9.85,
+      "durationInFrames": 296,
       "words": [
         {
-          "word": "Are",
+          "word": "Is",
           "start": 0.05,
-          "end": 0.257
+          "end": 0.18
         },
         {
-          "word": "you",
-          "start": 0.257,
-          "end": 0.464
+          "word": "Kubernetes",
+          "start": 0.18,
+          "end": 0.832
         },
         {
-          "word": "still",
-          "start": 0.464,
-          "end": 0.809
+          "word": "complete",
+          "start": 0.832,
+          "end": 1.354
         },
         {
-          "word": "paying",
-          "start": 0.809,
-          "end": 1.224
-        },
-        {
-          "word": "thousands",
-          "start": 1.224,
-          "end": 1.845
+          "word": "overkill",
+          "start": 1.354,
+          "end": 1.875
         },
         {
           "word": "for",
-          "start": 1.845,
-          "end": 2.052
-        },
-        {
-          "word": "managed",
-          "start": 2.052,
-          "end": 2.535
-        },
-        {
-          "word": "cloud",
-          "start": 2.535,
-          "end": 2.88
-        },
-        {
-          "word": "databases",
-          "start": 2.88,
-          "end": 3.502
-        },
-        {
-          "word": "when",
-          "start": 3.502,
-          "end": 3.778
+          "start": 1.875,
+          "end": 2.07
         },
         {
           "word": "your",
-          "start": 3.778,
-          "end": 4.054
+          "start": 2.07,
+          "end": 2.331
         },
         {
-          "word": "entire",
-          "start": 4.054,
-          "end": 4.468
+          "word": "startup?",
+          "start": 2.331,
+          "end": 2.853
         },
         {
-          "word": "dataset",
-          "start": 4.468,
-          "end": 4.951
+          "word": "Before",
+          "start": 2.853,
+          "end": 3.244
         },
         {
-          "word": "easily",
-          "start": 4.951,
-          "end": 5.366
+          "word": "you",
+          "start": 3.244,
+          "end": 3.439
         },
         {
-          "word": "fits",
-          "start": 5.366,
-          "end": 5.642
+          "word": "burn",
+          "start": 3.439,
+          "end": 3.7
         },
         {
-          "word": "in",
-          "start": 5.642,
-          "end": 5.78
+          "word": "months",
+          "start": 3.7,
+          "end": 4.091
         },
         {
-          "word": "memory?",
-          "start": 5.78,
-          "end": 6.263
+          "word": "wrestling",
+          "start": 4.091,
+          "end": 4.678
         },
         {
-          "word": "SQLite",
-          "start": 6.263,
-          "end": 6.677
+          "word": "with",
+          "start": 4.678,
+          "end": 4.938
         },
         {
-          "word": "in",
-          "start": 6.677,
-          "end": 6.815
+          "word": "complicated",
+          "start": 4.938,
+          "end": 5.655
         },
         {
-          "word": "production",
-          "start": 6.815,
-          "end": 7.506
+          "word": "cluster",
+          "start": 5.655,
+          "end": 6.111
+        },
+        {
+          "word": "manifests,",
+          "start": 6.111,
+          "end": 6.763
+        },
+        {
+          "word": "here",
+          "start": 6.763,
+          "end": 7.024
         },
         {
           "word": "is",
-          "start": 7.506,
-          "end": 7.644
+          "start": 7.024,
+          "end": 7.154
         },
         {
-          "word": "making",
-          "start": 7.644,
-          "end": 8.058
+          "word": "why",
+          "start": 7.154,
+          "end": 7.35
         },
         {
-          "word": "a",
-          "start": 8.058,
-          "end": 8.127
+          "word": "Docker",
+          "start": 7.35,
+          "end": 7.741
         },
         {
-          "word": "massive",
-          "start": 8.127,
-          "end": 8.61
+          "word": "Swarm",
+          "start": 7.741,
+          "end": 8.067
         },
         {
-          "word": "comeback",
-          "start": 8.61,
-          "end": 9.163
+          "word": "might",
+          "start": 8.067,
+          "end": 8.393
         },
         {
-          "word": "across",
-          "start": 9.163,
-          "end": 9.577
+          "word": "be",
+          "start": 8.393,
+          "end": 8.523
         },
         {
-          "word": "modern",
-          "start": 9.577,
-          "end": 9.991
+          "word": "your",
+          "start": 8.523,
+          "end": 8.784
         },
         {
-          "word": "engineering",
-          "start": 9.991,
-          "end": 10.75
-        },
-        {
-          "word": "teams.",
-          "start": 10.75,
-          "end": 11.165
+          "word": "superpower.",
+          "start": 8.784,
+          "end": 9.501
         }
       ],
       "startFrame": 0
     },
     {
       "id": "scene_2",
-      "type": "TerminalSplit",
-      "narration": "Traditional client-server databases spend ninety percent of their query time on network hops, TLS handshakes, and connection pools. SQLite runs inside your process, executing queries in twenty microseconds flat.",
+      "type": "ComparisonCard",
+      "narration": "Kubernetes demands managing etcd databases, API servers, ingress controllers, and mountains of verbose YAML. In contrast, Docker Swarm is built directly into Docker and initializes in literally five seconds.",
       "props": {
-        "title": "NETWORK HOP TAX",
-        "badge": "LATENCY BREAKDOWN",
-        "highlightWord": "TAX",
-        "underlineColor": "#f43f5e",
-        "leftPane": {
-          "title": "Cloud RDS (Postgres / MySQL)",
-          "lines": [
-            {
-              "lineNum": "1",
-              "text": "App -> DNS & TLS Handshake: 4ms",
-              "type": "drift"
-            },
-            {
-              "lineNum": "2",
-              "text": "TCP Wire Serialization: 3ms",
-              "type": "drift"
-            },
-            {
-              "lineNum": "3",
-              "text": "Query Execution: 1ms"
-            },
-            {
-              "lineNum": "!",
-              "text": "TOTAL LATENCY = 8.0ms",
-              "type": "drift"
-            }
-          ],
-          "caption": "90% of time spent on network wire",
-          "stickFigure": {
-            "pose": "confused",
-            "label": "Waiting on Network Socket..."
-          }
-        },
-        "rightPane": {
-          "title": "Embedded SQLite (In-Process)",
-          "lines": [
-            {
-              "lineNum": "1",
-              "text": "App -> C Function Call: 0ms"
-            },
-            {
-              "lineNum": "2",
-              "text": "Direct Memory-Mapped Read: 20\u00b5s"
-            },
-            {
-              "lineNum": "3",
-              "text": "Zero Wire Serialization: 0ms"
-            },
-            {
-              "lineNum": "\u2605",
-              "text": "TOTAL LATENCY = 0.02ms (400x FASTER)"
-            }
-          ],
-          "caption": "Direct memory pointer access",
-          "stickFigure": {
-            "pose": "celebrating",
-            "label": "Instant 0.02ms Response!"
-          }
-        },
-        "bottomText": "400X FASTER: ZERO NETWORK LATENCY!",
-        "bottomSubtext": "Eliminating network roundtrips beats any query index optimization."
+        "title": "Orchestration Architecture",
+        "leftTitle": "Kubernetes",
+        "leftPoints": [
+          "10+ Control Plane Services",
+          "Steep learning curve & complex YAML",
+          "Heavy resource footprint",
+          "Requires dedicated platform engineers"
+        ],
+        "rightTitle": "Docker Swarm",
+        "rightPoints": [
+          "Zero extra daemons (built into Docker)",
+          "Uses existing docker-compose.yml",
+          "Near-zero memory overhead",
+          "1-command setup: 'docker swarm init'"
+        ]
       },
       "audioFile": "audio/scene_2.mp3",
-      "durationSec": 13.37,
-      "durationInFrames": 401,
+      "durationSec": 13.86,
+      "durationInFrames": 416,
       "words": [
         {
-          "word": "Traditional",
+          "word": "Kubernetes",
           "start": 0.05,
-          "end": 0.83
+          "end": 0.802
         },
         {
-          "word": "client-server",
-          "start": 0.83,
-          "end": 1.751
+          "word": "demands",
+          "start": 0.802,
+          "end": 1.328
         },
         {
-          "word": "databases",
-          "start": 1.751,
-          "end": 2.389
+          "word": "managing",
+          "start": 1.328,
+          "end": 1.93
         },
         {
-          "word": "spend",
-          "start": 2.389,
-          "end": 2.743
+          "word": "etcd",
+          "start": 1.93,
+          "end": 2.231
         },
         {
-          "word": "ninety",
-          "start": 2.743,
-          "end": 3.169
+          "word": "databases,",
+          "start": 2.231,
+          "end": 2.983
         },
         {
-          "word": "percent",
-          "start": 3.169,
-          "end": 3.665
+          "word": "API",
+          "start": 2.983,
+          "end": 3.209
         },
         {
-          "word": "of",
-          "start": 3.665,
-          "end": 3.807
+          "word": "servers,",
+          "start": 3.209,
+          "end": 3.81
         },
         {
-          "word": "their",
-          "start": 3.807,
-          "end": 4.161
+          "word": "ingress",
+          "start": 3.81,
+          "end": 4.337
         },
         {
-          "word": "query",
-          "start": 4.161,
-          "end": 4.515
-        },
-        {
-          "word": "time",
-          "start": 4.515,
-          "end": 4.799
-        },
-        {
-          "word": "on",
-          "start": 4.799,
-          "end": 4.941
-        },
-        {
-          "word": "network",
-          "start": 4.941,
-          "end": 5.437
-        },
-        {
-          "word": "hops,",
-          "start": 5.437,
-          "end": 5.791
-        },
-        {
-          "word": "TLS",
-          "start": 5.791,
-          "end": 6.004
-        },
-        {
-          "word": "handshakes,",
-          "start": 6.004,
-          "end": 6.783
+          "word": "controllers,",
+          "start": 4.337,
+          "end": 5.239
         },
         {
           "word": "and",
-          "start": 6.783,
-          "end": 6.996
+          "start": 5.239,
+          "end": 5.465
         },
         {
-          "word": "connection",
-          "start": 6.996,
-          "end": 7.705
+          "word": "mountains",
+          "start": 5.465,
+          "end": 6.141
         },
         {
-          "word": "pools.",
-          "start": 7.705,
-          "end": 8.13
+          "word": "of",
+          "start": 6.141,
+          "end": 6.292
         },
         {
-          "word": "SQLite",
-          "start": 8.13,
-          "end": 8.555
+          "word": "verbose",
+          "start": 6.292,
+          "end": 6.818
         },
         {
-          "word": "runs",
-          "start": 8.555,
-          "end": 8.839
+          "word": "YAML.",
+          "start": 6.818,
+          "end": 7.194
         },
         {
-          "word": "inside",
-          "start": 8.839,
-          "end": 9.264
+          "word": "In",
+          "start": 7.194,
+          "end": 7.345
         },
         {
-          "word": "your",
-          "start": 9.264,
-          "end": 9.548
+          "word": "contrast,",
+          "start": 7.345,
+          "end": 8.022
         },
         {
-          "word": "process,",
-          "start": 9.548,
-          "end": 10.115
+          "word": "Docker",
+          "start": 8.022,
+          "end": 8.473
         },
         {
-          "word": "executing",
-          "start": 10.115,
-          "end": 10.753
+          "word": "Swarm",
+          "start": 8.473,
+          "end": 8.849
         },
         {
-          "word": "queries",
-          "start": 10.753,
-          "end": 11.249
+          "word": "is",
+          "start": 8.849,
+          "end": 8.999
+        },
+        {
+          "word": "built",
+          "start": 8.999,
+          "end": 9.375
+        },
+        {
+          "word": "directly",
+          "start": 9.375,
+          "end": 9.977
+        },
+        {
+          "word": "into",
+          "start": 9.977,
+          "end": 10.278
+        },
+        {
+          "word": "Docker",
+          "start": 10.278,
+          "end": 10.729
+        },
+        {
+          "word": "and",
+          "start": 10.729,
+          "end": 10.954
+        },
+        {
+          "word": "initializes",
+          "start": 10.954,
+          "end": 11.782
         },
         {
           "word": "in",
-          "start": 11.249,
-          "end": 11.39
+          "start": 11.782,
+          "end": 11.932
         },
         {
-          "word": "twenty",
-          "start": 11.39,
-          "end": 11.816
+          "word": "literally",
+          "start": 11.932,
+          "end": 12.609
         },
         {
-          "word": "microseconds",
-          "start": 11.816,
-          "end": 12.666
+          "word": "five",
+          "start": 12.609,
+          "end": 12.91
         },
         {
-          "word": "flat.",
-          "start": 12.666,
-          "end": 13.021
+          "word": "seconds.",
+          "start": 12.91,
+          "end": 13.511
         }
       ],
-      "startFrame": 345
+      "startFrame": 296
     },
     {
       "id": "scene_3",
-      "type": "ArchitectureFlow",
-      "narration": "With modern distributed tools like LiteFS and Turso, write-ahead logs replicate continuously to worldwide edge instances. Your app reads locally with zero latency, while writes synchronize seamlessly.",
+      "type": "ClusterGrid",
+      "narration": "However, Kubernetes dominates at massive enterprise scale, coordinating thousands of container pods across multiple clouds with automated autoscaling, service mesh traffic routing, and resilient self-healing.",
       "props": {
-        "title": "Global Edge Replication Flow",
-        "steps": [
-          {
-            "title": "Edge HTTP Request",
-            "desc": "User hits Tokyo or London edge server",
-            "icon": "server"
-          },
-          {
-            "title": "In-Process Read",
-            "desc": "SQLite reads local replica in 20 microseconds",
-            "icon": "cpu"
-          },
-          {
-            "title": "LiteFS WAL Sync",
-            "desc": "Write-ahead logs stream async across cluster",
-            "icon": "cloud"
-          },
-          {
-            "title": "Instant Consensus",
-            "desc": "Primary node commits globally with zero lockup",
-            "icon": "check"
-          }
-        ],
-        "activeStepIndex": 1
+        "title": "K8S CONTROL PLANE",
+        "badge": "ENTERPRISE TOPOLOGY",
+        "highlightWord": "CONTROL PLANE",
+        "underlineColor": "#06b6d4",
+        "mode": "layers",
+        "controlPlane": {
+          "title": "CONTROL PLANE",
+          "subtitle": "\u2014 THE BRAIN (etcd + API Server)",
+          "components": [
+            {
+              "name": "API SERVER",
+              "iconLabel": "API"
+            },
+            {
+              "name": "ETCD CLUSTER",
+              "iconLabel": "DB"
+            },
+            {
+              "name": "CONTROLLER",
+              "iconLabel": "CTRL"
+            },
+            {
+              "name": "SCHEDULER",
+              "iconLabel": "SCHD"
+            }
+          ]
+        },
+        "workerNodes": {
+          "title": "WORKER NODES",
+          "subtitle": "\u2014 THE MUSCLE (Kubelet + Pods)",
+          "racks": [
+            {
+              "rackName": "NODE 1",
+              "pods": [
+                {
+                  "name": "p1",
+                  "color": "#06b6d4"
+                },
+                {
+                  "name": "p2",
+                  "color": "#06b6d4"
+                }
+              ]
+            },
+            {
+              "rackName": "NODE 2",
+              "pods": [
+                {
+                  "name": "p3",
+                  "color": "#10b981"
+                },
+                {
+                  "name": "p4",
+                  "color": "#10b981"
+                }
+              ]
+            },
+            {
+              "rackName": "NODE 3",
+              "pods": [
+                {
+                  "name": "p5",
+                  "color": "#8b5cf6"
+                },
+                {
+                  "name": "p6",
+                  "color": "#8b5cf6"
+                }
+              ]
+            }
+          ]
+        }
       },
       "audioFile": "audio/scene_3.mp3",
-      "durationSec": 12.99,
-      "durationInFrames": 390,
+      "durationSec": 12.82,
+      "durationInFrames": 384,
       "words": [
         {
-          "word": "With",
+          "word": "However,",
           "start": 0.05,
-          "end": 0.339
+          "end": 0.59
         },
         {
-          "word": "modern",
-          "start": 0.339,
-          "end": 0.773
+          "word": "Kubernetes",
+          "start": 0.59,
+          "end": 1.265
         },
         {
-          "word": "distributed",
-          "start": 0.773,
-          "end": 1.569
+          "word": "dominates",
+          "start": 1.265,
+          "end": 1.872
         },
         {
-          "word": "tools",
-          "start": 1.569,
-          "end": 1.931
+          "word": "at",
+          "start": 1.872,
+          "end": 2.007
         },
         {
-          "word": "like",
-          "start": 1.931,
-          "end": 2.22
+          "word": "massive",
+          "start": 2.007,
+          "end": 2.479
         },
         {
-          "word": "LiteFS",
-          "start": 2.22,
-          "end": 2.654
+          "word": "enterprise",
+          "start": 2.479,
+          "end": 3.154
         },
         {
-          "word": "and",
-          "start": 2.654,
-          "end": 2.871
+          "word": "scale,",
+          "start": 3.154,
+          "end": 3.559
         },
         {
-          "word": "Turso,",
-          "start": 2.871,
-          "end": 3.305
-        },
-        {
-          "word": "write-ahead",
-          "start": 3.305,
-          "end": 4.101
-        },
-        {
-          "word": "logs",
-          "start": 4.101,
-          "end": 4.39
-        },
-        {
-          "word": "replicate",
-          "start": 4.39,
-          "end": 5.041
-        },
-        {
-          "word": "continuously",
-          "start": 5.041,
-          "end": 5.909
-        },
-        {
-          "word": "to",
-          "start": 5.909,
-          "end": 6.054
-        },
-        {
-          "word": "worldwide",
-          "start": 6.054,
-          "end": 6.705
-        },
-        {
-          "word": "edge",
-          "start": 6.705,
-          "end": 6.994
-        },
-        {
-          "word": "instances.",
-          "start": 6.994,
-          "end": 7.718
-        },
-        {
-          "word": "Your",
-          "start": 7.718,
-          "end": 8.007
-        },
-        {
-          "word": "app",
-          "start": 8.007,
-          "end": 8.224
-        },
-        {
-          "word": "reads",
-          "start": 8.224,
-          "end": 8.586
-        },
-        {
-          "word": "locally",
-          "start": 8.586,
-          "end": 9.092
-        },
-        {
-          "word": "with",
-          "start": 9.092,
-          "end": 9.381
-        },
-        {
-          "word": "zero",
-          "start": 9.381,
-          "end": 9.671
-        },
-        {
-          "word": "latency,",
-          "start": 9.671,
-          "end": 10.25
-        },
-        {
-          "word": "while",
-          "start": 10.25,
-          "end": 10.611
-        },
-        {
-          "word": "writes",
-          "start": 10.611,
-          "end": 11.045
-        },
-        {
-          "word": "synchronize",
-          "start": 11.045,
-          "end": 11.841
-        },
-        {
-          "word": "seamlessly.",
-          "start": 11.841,
-          "end": 12.637
-        }
-      ],
-      "startFrame": 746
-    },
-    {
-      "id": "scene_4",
-      "type": "ClassifierCard",
-      "narration": "Unless you process hundreds of thousands of concurrent writes every second, embedded SQLite delivers blistering query throughput, microscopic memory usage, and zero cloud hosting bills.",
-      "props": {
-        "title": "PRODUCTION BENCHMARK",
-        "badge": "100,000 QUERIES / SEC",
-        "highlightWord": "BENCHMARK",
-        "underlineColor": "#10b981",
-        "mode": "comparison",
-        "leftModel": {
-          "name": "Cloud DB Cluster",
-          "iconType": "doc",
-          "accentColor": "#f43f5e",
-          "bars": [
-            {
-              "label": "Query Latency (ms)",
-              "value": 0.85,
-              "color": "#f43f5e"
-            },
-            {
-              "label": "Monthly Hosting ($)",
-              "value": 0.95,
-              "color": "#f43f5e"
-            },
-            {
-              "label": "Setup Complexity",
-              "value": 0.9,
-              "color": "#f43f5e"
-            }
-          ]
-        },
-        "rightModel": {
-          "name": "Embedded SQLite",
-          "iconType": "cube",
-          "accentColor": "#10b981",
-          "bars": [
-            {
-              "label": "Query Latency (ms)",
-              "value": 0.02,
-              "color": "#10b981"
-            },
-            {
-              "label": "Monthly Hosting ($)",
-              "value": 0.01,
-              "color": "#10b981"
-            },
-            {
-              "label": "Setup Complexity",
-              "value": 0.05,
-              "color": "#10b981"
-            }
-          ]
-        }
-      },
-      "audioFile": "audio/scene_4.mp3",
-      "durationSec": 11.51,
-      "durationInFrames": 345,
-      "words": [
-        {
-          "word": "Unless",
-          "start": 0.05,
-          "end": 0.464
-        },
-        {
-          "word": "you",
-          "start": 0.464,
-          "end": 0.671
-        },
-        {
-          "word": "process",
-          "start": 0.671,
-          "end": 1.155
-        },
-        {
-          "word": "hundreds",
-          "start": 1.155,
-          "end": 1.707
-        },
-        {
-          "word": "of",
-          "start": 1.707,
-          "end": 1.845
+          "word": "coordinating",
+          "start": 3.559,
+          "end": 4.369
         },
         {
           "word": "thousands",
-          "start": 1.845,
-          "end": 2.466
+          "start": 4.369,
+          "end": 4.976
         },
         {
           "word": "of",
-          "start": 2.466,
-          "end": 2.604
+          "start": 4.976,
+          "end": 5.111
         },
         {
-          "word": "concurrent",
-          "start": 2.604,
-          "end": 3.295
+          "word": "container",
+          "start": 5.111,
+          "end": 5.718
         },
         {
-          "word": "writes",
-          "start": 3.295,
-          "end": 3.709
+          "word": "pods",
+          "start": 5.718,
+          "end": 5.988
         },
         {
-          "word": "every",
-          "start": 3.709,
-          "end": 4.054
+          "word": "across",
+          "start": 5.988,
+          "end": 6.393
         },
         {
-          "word": "second,",
-          "start": 4.054,
-          "end": 4.537
+          "word": "multiple",
+          "start": 6.393,
+          "end": 6.933
         },
         {
-          "word": "embedded",
-          "start": 4.537,
-          "end": 5.09
+          "word": "clouds",
+          "start": 6.933,
+          "end": 7.338
         },
         {
-          "word": "SQLite",
-          "start": 5.09,
-          "end": 5.504
+          "word": "with",
+          "start": 7.338,
+          "end": 7.608
         },
         {
-          "word": "delivers",
-          "start": 5.504,
-          "end": 6.056
+          "word": "automated",
+          "start": 7.608,
+          "end": 8.215
         },
         {
-          "word": "blistering",
-          "start": 6.056,
-          "end": 6.746
-        },
-        {
-          "word": "query",
-          "start": 6.746,
-          "end": 7.092
-        },
-        {
-          "word": "throughput,",
-          "start": 7.092,
-          "end": 7.851
-        },
-        {
-          "word": "microscopic",
-          "start": 7.851,
-          "end": 8.61
-        },
-        {
-          "word": "memory",
-          "start": 8.61,
+          "word": "autoscaling,",
+          "start": 8.215,
           "end": 9.025
         },
         {
-          "word": "usage,",
+          "word": "service",
           "start": 9.025,
-          "end": 9.439
+          "end": 9.497
+        },
+        {
+          "word": "mesh",
+          "start": 9.497,
+          "end": 9.767
+        },
+        {
+          "word": "traffic",
+          "start": 9.767,
+          "end": 10.239
+        },
+        {
+          "word": "routing,",
+          "start": 10.239,
+          "end": 10.779
         },
         {
           "word": "and",
-          "start": 9.439,
-          "end": 9.646
+          "start": 10.779,
+          "end": 10.981
+        },
+        {
+          "word": "resilient",
+          "start": 10.981,
+          "end": 11.589
+        },
+        {
+          "word": "self-healing.",
+          "start": 11.589,
+          "end": 12.466
+        }
+      ],
+      "startFrame": 712
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "If you run fewer than twenty nodes and want zero platform headaches, Docker Swarm is unmatched. When you expand to multi-region hyperscale and custom operators, upgrade to Kubernetes.",
+      "props": {
+        "title": "The Engineering Verdict",
+        "items": [
+          "Swarm: Small teams & under 20 nodes",
+          "Swarm: Reuses docker-compose syntax",
+          "Kubernetes: 100+ nodes & multi-cloud",
+          "Kubernetes: Advanced operators & service mesh"
+        ]
+      },
+      "audioFile": "audio/scene_4.mp3",
+      "durationSec": 11.41,
+      "durationInFrames": 342,
+      "words": [
+        {
+          "word": "If",
+          "start": 0.05,
+          "end": 0.191
+        },
+        {
+          "word": "you",
+          "start": 0.191,
+          "end": 0.403
+        },
+        {
+          "word": "run",
+          "start": 0.403,
+          "end": 0.615
+        },
+        {
+          "word": "fewer",
+          "start": 0.615,
+          "end": 0.967
+        },
+        {
+          "word": "than",
+          "start": 0.967,
+          "end": 1.25
+        },
+        {
+          "word": "twenty",
+          "start": 1.25,
+          "end": 1.673
+        },
+        {
+          "word": "nodes",
+          "start": 1.673,
+          "end": 2.026
+        },
+        {
+          "word": "and",
+          "start": 2.026,
+          "end": 2.237
+        },
+        {
+          "word": "want",
+          "start": 2.237,
+          "end": 2.52
         },
         {
           "word": "zero",
-          "start": 9.646,
-          "end": 9.922
+          "start": 2.52,
+          "end": 2.802
         },
         {
-          "word": "cloud",
-          "start": 9.922,
-          "end": 10.267
+          "word": "platform",
+          "start": 2.802,
+          "end": 3.367
         },
         {
-          "word": "hosting",
-          "start": 10.267,
-          "end": 10.75
+          "word": "headaches,",
+          "start": 3.367,
+          "end": 4.072
         },
         {
-          "word": "bills.",
-          "start": 10.75,
-          "end": 11.165
+          "word": "Docker",
+          "start": 4.072,
+          "end": 4.496
+        },
+        {
+          "word": "Swarm",
+          "start": 4.496,
+          "end": 4.848
+        },
+        {
+          "word": "is",
+          "start": 4.848,
+          "end": 4.989
+        },
+        {
+          "word": "unmatched.",
+          "start": 4.989,
+          "end": 5.695
+        },
+        {
+          "word": "When",
+          "start": 5.695,
+          "end": 5.977
+        },
+        {
+          "word": "you",
+          "start": 5.977,
+          "end": 6.189
+        },
+        {
+          "word": "expand",
+          "start": 6.189,
+          "end": 6.612
+        },
+        {
+          "word": "to",
+          "start": 6.612,
+          "end": 6.754
+        },
+        {
+          "word": "multi-region",
+          "start": 6.754,
+          "end": 7.6
+        },
+        {
+          "word": "hyperscale",
+          "start": 7.6,
+          "end": 8.306
+        },
+        {
+          "word": "and",
+          "start": 8.306,
+          "end": 8.518
+        },
+        {
+          "word": "custom",
+          "start": 8.518,
+          "end": 8.941
+        },
+        {
+          "word": "operators,",
+          "start": 8.941,
+          "end": 9.647
+        },
+        {
+          "word": "upgrade",
+          "start": 9.647,
+          "end": 10.141
+        },
+        {
+          "word": "to",
+          "start": 10.141,
+          "end": 10.282
+        },
+        {
+          "word": "Kubernetes.",
+          "start": 10.282,
+          "end": 11.058
         }
       ],
-      "startFrame": 1136
+      "startFrame": 1096
     },
     {
       "id": "scene_5",
       "type": "OutroCard",
-      "narration": "Hit that like button, subscribe for daily backend architecture breakthroughs, and follow me on Twitter at mashukjim!",
+      "narration": "Drop a like, subscribe for daily DevOps breakthroughs, and follow me on Twitter at mashukjim!",
       "props": {
-        "title": "Simplify Your Stack!",
-        "subtitle": "Subscribe for daily database & backend engineering breakthroughs",
+        "title": "Which Do You Choose?",
+        "subtitle": "Subscribe for daily DevOps deep dives & follow on Twitter",
         "twitterHandle": "@mashukjim",
         "youtubePrompt": "Like & Subscribe"
       },
       "audioFile": "audio/scene_5.mp3",
-      "durationSec": 6.78,
-      "durationInFrames": 203,
+      "durationSec": 5.56,
+      "durationInFrames": 167,
       "words": [
         {
-          "word": "Hit",
+          "word": "Drop",
           "start": 0.05,
-          "end": 0.241
+          "end": 0.311
         },
         {
-          "word": "that",
-          "start": 0.241,
-          "end": 0.497
+          "word": "a",
+          "start": 0.311,
+          "end": 0.377
         },
         {
-          "word": "like",
-          "start": 0.497,
-          "end": 0.752
-        },
-        {
-          "word": "button,",
-          "start": 0.752,
-          "end": 1.198
+          "word": "like,",
+          "start": 0.377,
+          "end": 0.704
         },
         {
           "word": "subscribe",
-          "start": 1.198,
-          "end": 1.772
+          "start": 0.704,
+          "end": 1.292
         },
         {
           "word": "for",
-          "start": 1.772,
-          "end": 1.964
+          "start": 1.292,
+          "end": 1.488
         },
         {
           "word": "daily",
-          "start": 1.964,
-          "end": 2.283
+          "start": 1.488,
+          "end": 1.814
         },
         {
-          "word": "backend",
-          "start": 2.283,
-          "end": 2.729
-        },
-        {
-          "word": "architecture",
-          "start": 2.729,
-          "end": 3.494
+          "word": "DevOps",
+          "start": 1.814,
+          "end": 2.207
         },
         {
           "word": "breakthroughs,",
-          "start": 3.494,
-          "end": 4.387
+          "start": 2.207,
+          "end": 3.121
         },
         {
           "word": "and",
-          "start": 4.387,
-          "end": 4.579
+          "start": 3.121,
+          "end": 3.318
         },
         {
           "word": "follow",
-          "start": 4.579,
-          "end": 4.962
+          "start": 3.318,
+          "end": 3.71
         },
         {
           "word": "me",
-          "start": 4.962,
-          "end": 5.089
+          "start": 3.71,
+          "end": 3.84
         },
         {
           "word": "on",
-          "start": 5.089,
-          "end": 5.217
+          "start": 3.84,
+          "end": 3.971
         },
         {
           "word": "Twitter",
-          "start": 5.217,
-          "end": 5.663
+          "start": 3.971,
+          "end": 4.428
         },
         {
           "word": "at",
-          "start": 5.663,
-          "end": 5.791
+          "start": 4.428,
+          "end": 4.559
         },
         {
           "word": "mashukjim!",
-          "start": 5.791,
-          "end": 6.429
+          "start": 4.559,
+          "end": 5.213
         }
       ],
-      "startFrame": 1481
+      "startFrame": 1438
     }
   ],
-  "totalDurationFrames": 1684,
-  "totalDurationSec": 56.13
+  "totalDurationFrames": 1605,
+  "totalDurationSec": 53.5
 }

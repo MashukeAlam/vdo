@@ -1,0 +1,98 @@
+{
+  "title": "Kubernetes vs Docker Swarm: The Simple Truth",
+  "aspectRatio": "9:16",
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "comment": "💬 Do you run Kubernetes in production, or is Docker Swarm (or Nomad) enough for your workloads?\n\nLet's settle the debate in the comments! 👇\n\n🔔 Like & Subscribe for daily software engineering & DevOps deep dives!\n🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)\n💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Is Kubernetes complete overkill for your startup? Before you burn months wrestling with complicated cluster manifests, here is why Docker Swarm might be your superpower.",
+      "props": {
+        "title": "Kubernetes vs Swarm",
+        "subtitle": "Enterprise hyperscale power vs single-command simplicity",
+        "badge": "ORCHESTRATION SHOWDOWN",
+        "tags": ["Kubernetes", "Docker", "DevOps", "CloudNative"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "Kubernetes demands managing etcd databases, API servers, ingress controllers, and mountains of verbose YAML. In contrast, Docker Swarm is built directly into Docker and initializes in literally five seconds.",
+      "props": {
+        "title": "Orchestration Architecture",
+        "leftTitle": "Kubernetes",
+        "leftPoints": [
+          "10+ Control Plane Services",
+          "Steep learning curve & complex YAML",
+          "Heavy resource footprint",
+          "Requires dedicated platform engineers"
+        ],
+        "rightTitle": "Docker Swarm",
+        "rightPoints": [
+          "Zero extra daemons (built into Docker)",
+          "Uses existing docker-compose.yml",
+          "Near-zero memory overhead",
+          "1-command setup: 'docker swarm init'"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ClusterGrid",
+      "narration": "However, Kubernetes dominates at massive enterprise scale, coordinating thousands of container pods across multiple clouds with automated autoscaling, service mesh traffic routing, and resilient self-healing.",
+      "props": {
+        "title": "K8S CONTROL PLANE",
+        "badge": "ENTERPRISE TOPOLOGY",
+        "highlightWord": "CONTROL PLANE",
+        "underlineColor": "#06b6d4",
+        "mode": "layers",
+        "controlPlane": {
+          "title": "CONTROL PLANE",
+          "subtitle": "— THE BRAIN (etcd + API Server)",
+          "components": [
+            { "name": "API SERVER", "iconLabel": "API" },
+            { "name": "ETCD CLUSTER", "iconLabel": "DB" },
+            { "name": "CONTROLLER", "iconLabel": "CTRL" },
+            { "name": "SCHEDULER", "iconLabel": "SCHD" }
+          ]
+        },
+        "workerNodes": {
+          "title": "WORKER NODES",
+          "subtitle": "— THE MUSCLE (Kubelet + Pods)",
+          "racks": [
+            { "rackName": "NODE 1", "pods": [{ "name": "p1", "color": "#06b6d4" }, { "name": "p2", "color": "#06b6d4" }] },
+            { "rackName": "NODE 2", "pods": [{ "name": "p3", "color": "#10b981" }, { "name": "p4", "color": "#10b981" }] },
+            { "rackName": "NODE 3", "pods": [{ "name": "p5", "color": "#8b5cf6" }, { "name": "p6", "color": "#8b5cf6" }] }
+          ]
+        }
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "If you run fewer than twenty nodes and want zero platform headaches, Docker Swarm is unmatched. When you expand to multi-region hyperscale and custom operators, upgrade to Kubernetes.",
+      "props": {
+        "title": "The Engineering Verdict",
+        "items": [
+          "Swarm: Small teams & under 20 nodes",
+          "Swarm: Reuses docker-compose syntax",
+          "Kubernetes: 100+ nodes & multi-cloud",
+          "Kubernetes: Advanced operators & service mesh"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily DevOps breakthroughs, and follow me on Twitter at mashukjim!",
+      "props": {
+        "title": "Which Do You Choose?",
+        "subtitle": "Subscribe for daily DevOps deep dives & follow on Twitter",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}
