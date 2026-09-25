@@ -1,0 +1,92 @@
+{
+  "title": "Why Amazon Ditched Microservices for a Monolith",
+  "aspectRatio": "9:16",
+  "theme": "incident-amber",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "comment": "💬 Does your team use microservices or a monolithic architecture? Did Amazon Prime Video make the right move?\n\nDrop your thoughts in the comments! 👇\n\n🔔 Like & Subscribe for daily software engineering & system design deep dives!\n🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)\n💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Did microservices scam the entire software industry? Here is how Amazon Prime Video slashed cloud costs by ninety percent by switching back to a monolith.",
+      "props": {
+        "title": "The Microservices Trap",
+        "subtitle": "How Amazon Prime Video cut cloud costs by 90% with a monolith",
+        "badge": "CLOUD ARCHITECTURE",
+        "tags": ["AWS", "Microservices", "SystemDesign", "Cloud"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ArchitectureFlow",
+      "narration": "Prime Video originally split video analysis into distributed Lambdas passing raw video frames through S3 and Step Functions. Network serialization and orchestration state transitions exploded their AWS bill.",
+      "props": {
+        "title": "The Serverless Bottleneck",
+        "activeStepIndex": 1,
+        "steps": [
+          {
+            "title": "S3 Frame Buffers",
+            "desc": "Terabytes of video frames saved to S3"
+          },
+          {
+            "title": "Step Functions",
+            "desc": "Costly state orchestration transitions"
+          },
+          {
+            "title": "Lambda Concurrency",
+            "desc": "Hit account concurrency limits"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ComparisonCard",
+      "narration": "By consolidating video analysis into a single containerized monolith on EC2, video frames stayed in shared memory instead of writing to S3, slashing their infrastructure costs by ninety percent.",
+      "props": {
+        "title": "Serverless vs Monolith",
+        "leftTitle": "Serverless Microservices",
+        "leftPoints": [
+          "Massive S3 storage & data transfer fees",
+          "Expensive Step Function state transitions",
+          "Serialization overhead between steps",
+          "Hit hard AWS Lambda concurrency limits"
+        ],
+        "rightTitle": "Container Monolith",
+        "rightPoints": [
+          "90% infrastructure cost reduction",
+          "Video frames processed in shared memory",
+          "Runs efficiently on Amazon EC2 & ECS",
+          "Simplified debugging with zero sync lag"
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "The architecture lesson is clear: do not over-engineer with microservices until organizational scale demands it. Shared memory processing will always crush distributed network hops and cloud bills.",
+      "props": {
+        "title": "Key Architecture Lessons",
+        "items": [
+          "Don't build microservices before you need them",
+          "In-memory processing beats network hops",
+          "Monoliths are 10x easier to debug & maintain",
+          "Start monolithic, split only at scale boundaries"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily software architecture breakthroughs, and follow me on Twitter at mashukjim!",
+      "props": {
+        "title": "Monolith or Microservices?",
+        "subtitle": "Subscribe for daily software architecture deep dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

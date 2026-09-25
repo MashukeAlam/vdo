@@ -1,0 +1,104 @@
+{
+  "title": "Stop Using UUIDv4: Why UUIDv7 Is Taking Over",
+  "aspectRatio": "9:16",
+  "theme": "terminal-matrix",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "comment": "💬 Have you made the switch to UUIDv7 or ULID in your databases yet, or are you still using UUIDv4 or auto-incrementing integers?\n\nDrop your database schema preferences below! 👇\n\n🔔 Like & Subscribe for daily software engineering & database deep dives!\n🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)\n💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Are random UUIDs silently destroying your database write throughput? Here is why senior backend engineers are permanently abandoning UUIDv4 in favor of UUIDv7.",
+      "props": {
+        "title": "Stop Using UUIDv4",
+        "subtitle": "Why random UUIDs are silently destroying your database insert speed",
+        "badge": "DATABASE PERFORMANCE",
+        "tags": ["PostgreSQL", "Databases", "Performance", "Backend"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "TerminalSplit",
+      "narration": "Standard UUIDv4 is completely random. Every new record hits a random location in your B-Tree index, forcing catastrophic page splits, cache thrashing, and heavy disk I/O.",
+      "props": {
+        "title": "B-TREE FRAGMENTATION",
+        "badge": "INDEX HEALTH CHECK",
+        "highlightWord": "FRAGMENTATION",
+        "underlineColor": "#10b981",
+        "leftPane": {
+          "title": "UUIDv4 (Random Hash)",
+          "lines": [
+            { "lineNum": "1", "text": "b4a8f9d2-7c3e-4a1b...", "type": "drift" },
+            { "lineNum": "2", "text": "01c3e4a2-1b8f-4d92...", "type": "drift" },
+            { "lineNum": "!", "text": "B-Tree Page Split! Cache Miss", "type": "remove" },
+            { "lineNum": "!", "text": "Throughput: 1,200 inserts/sec", "type": "drift" }
+          ],
+          "caption": "Random Index Inserts",
+          "stickFigure": {
+            "pose": "confused",
+            "label": "Massive Disk I/O Thrashing"
+          }
+        },
+        "rightPane": {
+          "title": "UUIDv7 (Time-Ordered)",
+          "lines": [
+            { "lineNum": "1", "text": "018e3a24-1a9b-7f12...", "type": "add" },
+            { "lineNum": "2", "text": "018e3a24-1b3c-7a45...", "type": "add" },
+            { "lineNum": "✓", "text": "Sequential Append, Zero Page Split", "type": "command" },
+            { "lineNum": "✓", "text": "Throughput: 3,800 inserts/sec", "type": "command" }
+          ],
+          "caption": "Monotonic Index Inserts",
+          "stickFigure": {
+            "pose": "standing",
+            "label": "Fast Cache-Friendly Inserts"
+          }
+        },
+        "bottomText": "TIME-ORDERED = FASTER WRITES",
+        "bottomSubtext": "Preserve global uniqueness with zero B-tree fragmentation."
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "CodeExplainer",
+      "narration": "UUIDv7 solves this by packing a forty-eight-bit millisecond timestamp into the front of the identifier. Your database appends rows sequentially, while keeping the ID globally unique and distributed.",
+      "props": {
+        "language": "sql",
+        "filename": "users_table.sql",
+        "code": "CREATE TABLE users (\n  -- UUIDv7: 48-bit timestamp + 74 bits randomness\n  id UUID DEFAULT uuid_generate_v7() PRIMARY KEY,\n  email TEXT UNIQUE NOT NULL,\n  created_at TIMESTAMPTZ DEFAULT now()\n);\n\n-- Range scan by time using just the primary key!\nSELECT * FROM users\nWHERE id >= '018e3a24-0000-7000-8000-000000000000'\nLIMIT 50;",
+        "highlightLines": [3, 8, 9],
+        "lineNotes": [
+          { "line": 3, "note": "Sequential time-ordered primary key" },
+          { "line": 8, "note": "Primary key doubles as time index" },
+          { "line": 9, "note": "Zero secondary index needed" }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "You unlock up to three times faster write throughput, drastically smaller index sizes, and the superpower to sort by creation time without maintaining a secondary timestamp index.",
+      "props": {
+        "title": "Why Upgrade to UUIDv7?",
+        "items": [
+          "Eliminates B-Tree page splits & fragmentation",
+          "Up to 3x higher database insert throughput",
+          "Query by timestamp without a secondary index",
+          "Native support landing across all databases"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily database breakthroughs, and follow me on Twitter at mashukjim!",
+      "props": {
+        "title": "Upgrade to UUIDv7!",
+        "subtitle": "Subscribe for daily backend & database deep dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

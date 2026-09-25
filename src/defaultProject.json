@@ -1,150 +1,150 @@
 {
-  "title": "Why Postgres Killed Dedicated Vector Databases",
+  "title": "Why Redis Is Being Replaced: The Valkey Revolution",
   "aspectRatio": "9:16",
-  "theme": "terminal-matrix",
+  "theme": "cyberpunk-ai",
   "bgm": true,
   "engine": "kokoro",
   "voice": "am_adam",
-  "comment": "\ud83d\udcac Do you use Postgres pgvector in production, or do you prefer a dedicated vector database like Pinecone or Qdrant?\n\nLet's hear your architecture setup below! \ud83d\udc47\n\n\ud83d\udd14 Like & Subscribe for daily software engineering & AI deep dives!\n\ud83d\udc26 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)\n\ud83d\udcbb Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)",
+  "comment": "\ud83d\udcac Have you migrated from Redis to Valkey (or Dragonfly) yet, or are you staying on Redis?\n\nLet us know in the comments below! \ud83d\udc47\n\n\ud83d\udd14 Like & Subscribe for daily software engineering & open source deep dives!\n\ud83d\udc26 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)\n\ud83d\udcbb Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)",
   "scenes": [
     {
       "id": "scene_1",
       "type": "TitleCard",
-      "narration": "Are you burning thousands of dollars every month on specialized vector databases? Here is why smart engineering teams are ditching Pinecone for Postgres pgvector.",
+      "narration": "Did Redis commit open-source suicide? Here is why AWS, Google, and the Linux Foundation united to replace Redis with a brand new engine: Valkey.",
       "props": {
-        "title": "Why Postgres Won",
-        "subtitle": "How pgvector crushed over-engineered AI vector infrastructure",
-        "badge": "DATABASE ARCHITECTURE",
+        "title": "The Death of Redis?",
+        "subtitle": "Why the entire tech industry is migrating to Valkey",
+        "badge": "OPEN SOURCE REVOLUTION",
         "tags": [
-          "PostgreSQL",
-          "pgvector",
-          "AI",
-          "VectorSearch"
+          "Redis",
+          "Valkey",
+          "Linux",
+          "OpenSource"
         ]
       },
       "audioFile": "audio/scene_1.mp3",
-      "durationSec": 9.74,
-      "durationInFrames": 292,
+      "durationSec": 9.57,
+      "durationInFrames": 287,
       "words": [
         {
-          "word": "Are",
+          "word": "Did",
           "start": 0.05,
-          "end": 0.252
+          "end": 0.277
         },
         {
-          "word": "you",
-          "start": 0.252,
-          "end": 0.453
+          "word": "Redis",
+          "start": 0.277,
+          "end": 0.657
         },
         {
-          "word": "burning",
-          "start": 0.453,
-          "end": 0.924
+          "word": "commit",
+          "start": 0.657,
+          "end": 1.111
         },
         {
-          "word": "thousands",
-          "start": 0.924,
-          "end": 1.529
+          "word": "open-source",
+          "start": 1.111,
+          "end": 1.945
         },
         {
-          "word": "of",
-          "start": 1.529,
-          "end": 1.663
-        },
-        {
-          "word": "dollars",
-          "start": 1.663,
-          "end": 2.134
-        },
-        {
-          "word": "every",
-          "start": 2.134,
-          "end": 2.47
-        },
-        {
-          "word": "month",
-          "start": 2.47,
-          "end": 2.806
-        },
-        {
-          "word": "on",
-          "start": 2.806,
-          "end": 2.941
-        },
-        {
-          "word": "specialized",
-          "start": 2.941,
-          "end": 3.68
-        },
-        {
-          "word": "vector",
-          "start": 3.68,
-          "end": 4.083
-        },
-        {
-          "word": "databases?",
-          "start": 4.083,
-          "end": 4.756
+          "word": "suicide?",
+          "start": 1.945,
+          "end": 2.552
         },
         {
           "word": "Here",
-          "start": 4.756,
-          "end": 5.025
+          "start": 2.552,
+          "end": 2.855
         },
         {
           "word": "is",
-          "start": 5.025,
-          "end": 5.159
+          "start": 2.855,
+          "end": 3.007
         },
         {
           "word": "why",
-          "start": 5.159,
-          "end": 5.361
+          "start": 3.007,
+          "end": 3.234
         },
         {
-          "word": "smart",
-          "start": 5.361,
-          "end": 5.697
+          "word": "AWS,",
+          "start": 3.234,
+          "end": 3.537
         },
         {
-          "word": "engineering",
-          "start": 5.697,
-          "end": 6.436
+          "word": "Google,",
+          "start": 3.537,
+          "end": 4.068
         },
         {
-          "word": "teams",
-          "start": 6.436,
-          "end": 6.772
+          "word": "and",
+          "start": 4.068,
+          "end": 4.296
         },
         {
-          "word": "are",
-          "start": 6.772,
-          "end": 6.974
+          "word": "the",
+          "start": 4.296,
+          "end": 4.523
         },
         {
-          "word": "ditching",
-          "start": 6.974,
-          "end": 7.512
+          "word": "Linux",
+          "start": 4.523,
+          "end": 4.902
         },
         {
-          "word": "Pinecone",
-          "start": 7.512,
-          "end": 8.05
+          "word": "Foundation",
+          "start": 4.902,
+          "end": 5.66
         },
         {
-          "word": "for",
-          "start": 8.05,
-          "end": 8.251
+          "word": "united",
+          "start": 5.66,
+          "end": 6.115
         },
         {
-          "word": "Postgres",
-          "start": 8.251,
-          "end": 8.789
+          "word": "to",
+          "start": 6.115,
+          "end": 6.267
         },
         {
-          "word": "pgvector.",
-          "start": 8.789,
-          "end": 9.394
+          "word": "replace",
+          "start": 6.267,
+          "end": 6.797
+        },
+        {
+          "word": "Redis",
+          "start": 6.797,
+          "end": 7.176
+        },
+        {
+          "word": "with",
+          "start": 7.176,
+          "end": 7.48
+        },
+        {
+          "word": "a",
+          "start": 7.48,
+          "end": 7.555
+        },
+        {
+          "word": "brand",
+          "start": 7.555,
+          "end": 7.935
+        },
+        {
+          "word": "new",
+          "start": 7.935,
+          "end": 8.162
+        },
+        {
+          "word": "engine:",
+          "start": 8.162,
+          "end": 8.693
+        },
+        {
+          "word": "Valkey.",
+          "start": 8.693,
+          "end": 9.223
         }
       ],
       "startFrame": 0
@@ -152,599 +152,588 @@
     {
       "id": "scene_2",
       "type": "ComparisonCard",
-      "narration": "Dedicated vector databases force you to manage brittle sync pipelines, tolerate eventual consistency, and pay exorbitant SaaS fees. Postgres gives you bulletproof ACID compliance and relational joins in the exact same query.",
+      "narration": "When Redis abandoned its permissive open-source license, the tech industry rebelled. Valkey was launched under the Linux Foundation: one hundred percent open-source, community governed, and a true drop-in replacement.",
       "props": {
-        "title": "Vector DB vs Postgres",
-        "leftTitle": "Dedicated Vector DB",
+        "title": "Redis vs Valkey",
+        "leftTitle": "Redis (2024+)",
         "leftPoints": [
-          "Fragile sync pipelines & duplicate data",
-          "No relational joins or foreign keys",
-          "$500 to $5,000+ monthly cloud bill",
-          "Network latency between two databases"
+          "Restrictive non-OSI dual license",
+          "Vendor lock-in & cloud hosting limits",
+          "Single-threaded legacy CPU event loop",
+          "Community governance abandoned"
         ],
-        "rightTitle": "Postgres + pgvector",
+        "rightTitle": "Valkey (Linux Foundation)",
         "rightPoints": [
-          "Zero sync pipelines: data stays unified",
-          "Full ACID transactions & relational joins",
-          "Runs on your existing Postgres cluster",
-          "HNSW indexing with sub-5ms latency"
+          "100% free open-source (BSD-3-Clause)",
+          "Backed by AWS, Google, Oracle & Ericsson",
+          "Drop-in compatible: zero code changes",
+          "Enhanced multi-threaded throughput"
         ]
       },
       "audioFile": "audio/scene_2.mp3",
-      "durationSec": 14.86,
-      "durationInFrames": 446,
+      "durationSec": 12.37,
+      "durationInFrames": 371,
       "words": [
         {
-          "word": "Dedicated",
+          "word": "When",
           "start": 0.05,
-          "end": 0.724
+          "end": 0.303
         },
         {
-          "word": "vector",
-          "start": 0.724,
-          "end": 1.174
+          "word": "Redis",
+          "start": 0.303,
+          "end": 0.62
         },
         {
-          "word": "databases",
-          "start": 1.174,
-          "end": 1.849
+          "word": "abandoned",
+          "start": 0.62,
+          "end": 1.19
         },
         {
-          "word": "force",
-          "start": 1.849,
-          "end": 2.223
+          "word": "its",
+          "start": 1.19,
+          "end": 1.38
         },
         {
-          "word": "you",
-          "start": 2.223,
-          "end": 2.448
+          "word": "permissive",
+          "start": 1.38,
+          "end": 2.013
         },
         {
-          "word": "to",
-          "start": 2.448,
-          "end": 2.598
+          "word": "open-source",
+          "start": 2.013,
+          "end": 2.71
         },
         {
-          "word": "manage",
-          "start": 2.598,
-          "end": 3.048
-        },
-        {
-          "word": "brittle",
-          "start": 3.048,
-          "end": 3.572
-        },
-        {
-          "word": "sync",
-          "start": 3.572,
-          "end": 3.872
-        },
-        {
-          "word": "pipelines,",
-          "start": 3.872,
-          "end": 4.622
-        },
-        {
-          "word": "tolerate",
-          "start": 4.622,
-          "end": 5.221
-        },
-        {
-          "word": "eventual",
-          "start": 5.221,
-          "end": 5.821
-        },
-        {
-          "word": "consistency,",
-          "start": 5.821,
-          "end": 6.72
-        },
-        {
-          "word": "and",
-          "start": 6.72,
-          "end": 6.945
-        },
-        {
-          "word": "pay",
-          "start": 6.945,
-          "end": 7.17
-        },
-        {
-          "word": "exorbitant",
-          "start": 7.17,
-          "end": 7.919
-        },
-        {
-          "word": "SaaS",
-          "start": 7.919,
-          "end": 8.219
-        },
-        {
-          "word": "fees.",
-          "start": 8.219,
-          "end": 8.594
-        },
-        {
-          "word": "Postgres",
-          "start": 8.594,
-          "end": 9.193
-        },
-        {
-          "word": "gives",
-          "start": 9.193,
-          "end": 9.568
-        },
-        {
-          "word": "you",
-          "start": 9.568,
-          "end": 9.793
-        },
-        {
-          "word": "bulletproof",
-          "start": 9.793,
-          "end": 10.617
-        },
-        {
-          "word": "ACID",
-          "start": 10.617,
-          "end": 10.917
-        },
-        {
-          "word": "compliance",
-          "start": 10.917,
-          "end": 11.666
-        },
-        {
-          "word": "and",
-          "start": 11.666,
-          "end": 11.891
-        },
-        {
-          "word": "relational",
-          "start": 11.891,
-          "end": 12.64
-        },
-        {
-          "word": "joins",
-          "start": 12.64,
-          "end": 13.015
-        },
-        {
-          "word": "in",
-          "start": 13.015,
-          "end": 13.165
+          "word": "license,",
+          "start": 2.71,
+          "end": 3.216
         },
         {
           "word": "the",
-          "start": 13.165,
-          "end": 13.39
+          "start": 3.216,
+          "end": 3.406
         },
         {
-          "word": "exact",
-          "start": 13.39,
-          "end": 13.765
+          "word": "tech",
+          "start": 3.406,
+          "end": 3.659
         },
         {
-          "word": "same",
-          "start": 13.765,
-          "end": 14.064
+          "word": "industry",
+          "start": 3.659,
+          "end": 4.166
         },
         {
-          "word": "query.",
-          "start": 14.064,
-          "end": 14.514
+          "word": "rebelled.",
+          "start": 4.166,
+          "end": 4.736
+        },
+        {
+          "word": "Valkey",
+          "start": 4.736,
+          "end": 5.116
+        },
+        {
+          "word": "was",
+          "start": 5.116,
+          "end": 5.306
+        },
+        {
+          "word": "launched",
+          "start": 5.306,
+          "end": 5.812
+        },
+        {
+          "word": "under",
+          "start": 5.812,
+          "end": 6.129
+        },
+        {
+          "word": "the",
+          "start": 6.129,
+          "end": 6.319
+        },
+        {
+          "word": "Linux",
+          "start": 6.319,
+          "end": 6.636
+        },
+        {
+          "word": "Foundation:",
+          "start": 6.636,
+          "end": 7.332
+        },
+        {
+          "word": "one",
+          "start": 7.332,
+          "end": 7.522
+        },
+        {
+          "word": "hundred",
+          "start": 7.522,
+          "end": 7.965
+        },
+        {
+          "word": "percent",
+          "start": 7.965,
+          "end": 8.409
+        },
+        {
+          "word": "open-source,",
+          "start": 8.409,
+          "end": 9.168
+        },
+        {
+          "word": "community",
+          "start": 9.168,
+          "end": 9.738
+        },
+        {
+          "word": "governed,",
+          "start": 9.738,
+          "end": 10.308
+        },
+        {
+          "word": "and",
+          "start": 10.308,
+          "end": 10.498
+        },
+        {
+          "word": "a",
+          "start": 10.498,
+          "end": 10.562
+        },
+        {
+          "word": "true",
+          "start": 10.562,
+          "end": 10.815
+        },
+        {
+          "word": "drop-in",
+          "start": 10.815,
+          "end": 11.258
+        },
+        {
+          "word": "replacement.",
+          "start": 11.258,
+          "end": 12.018
         }
       ],
-      "startFrame": 292
+      "startFrame": 287
     },
     {
       "id": "scene_3",
-      "type": "CodeExplainer",
-      "narration": "With the pgvector extension, you store embeddings right next to your user tables, querying cosine distance directly with blazing-fast HNSW index scans under five milliseconds.",
+      "type": "ArchitectureFlow",
+      "narration": "Migrating requires zero application rewrites. You swap your container image, point your existing Redis drivers to Valkey, and immediately gain improved memory efficiency and multi-core throughput.",
       "props": {
-        "language": "sql",
-        "filename": "vector_search.sql",
-        "code": "CREATE EXTENSION IF NOT EXISTS vector;\n\nSELECT id, title, content,\n  1 - (embedding <=> $query) AS similarity\nFROM knowledge_base\nWHERE tenant_id = $tenant_id\n  AND is_published = true\nORDER BY embedding <=> $query\nLIMIT 5;",
-        "highlightLines": [
-          1,
-          4,
-          7
-        ],
-        "lineNotes": [
+        "title": "Seamless 1-Step Migration",
+        "activeStepIndex": 1,
+        "steps": [
           {
-            "line": 1,
-            "note": "Native Postgres extension"
+            "title": "Swap Container",
+            "desc": "FROM valkey/valkey:8"
           },
           {
-            "line": 4,
-            "note": "Cosine distance operator <=>"
+            "title": "Zero Code Changes",
+            "desc": "Reuses existing Redis SDKs"
           },
           {
-            "line": 7,
-            "note": "Sub-5ms HNSW index scan"
+            "title": "Boost Throughput",
+            "desc": "Lower latency & less memory"
           }
         ]
       },
       "audioFile": "audio/scene_3.mp3",
-      "durationSec": 11.79,
-      "durationInFrames": 354,
+      "durationSec": 11.83,
+      "durationInFrames": 355,
       "words": [
         {
-          "word": "With",
+          "word": "Migrating",
           "start": 0.05,
-          "end": 0.352
+          "end": 0.652
         },
         {
-          "word": "the",
-          "start": 0.352,
-          "end": 0.578
+          "word": "requires",
+          "start": 0.652,
+          "end": 1.187
         },
         {
-          "word": "pgvector",
-          "start": 0.578,
-          "end": 1.182
+          "word": "zero",
+          "start": 1.187,
+          "end": 1.454
         },
         {
-          "word": "extension,",
-          "start": 1.182,
-          "end": 1.936
+          "word": "application",
+          "start": 1.454,
+          "end": 2.19
         },
         {
-          "word": "you",
-          "start": 1.936,
-          "end": 2.162
+          "word": "rewrites.",
+          "start": 2.19,
+          "end": 2.792
         },
         {
-          "word": "store",
-          "start": 2.162,
-          "end": 2.54
+          "word": "You",
+          "start": 2.792,
+          "end": 2.992
         },
         {
-          "word": "embeddings",
-          "start": 2.54,
-          "end": 3.294
-        },
-        {
-          "word": "right",
-          "start": 3.294,
-          "end": 3.671
-        },
-        {
-          "word": "next",
-          "start": 3.671,
-          "end": 3.973
-        },
-        {
-          "word": "to",
-          "start": 3.973,
-          "end": 4.124
+          "word": "swap",
+          "start": 2.992,
+          "end": 3.26
         },
         {
           "word": "your",
-          "start": 4.124,
-          "end": 4.426
+          "start": 3.26,
+          "end": 3.527
         },
         {
-          "word": "user",
-          "start": 4.426,
-          "end": 4.728
+          "word": "container",
+          "start": 3.527,
+          "end": 4.129
         },
         {
-          "word": "tables,",
-          "start": 4.728,
-          "end": 5.256
+          "word": "image,",
+          "start": 4.129,
+          "end": 4.53
         },
         {
-          "word": "querying",
-          "start": 5.256,
-          "end": 5.859
+          "word": "point",
+          "start": 4.53,
+          "end": 4.865
         },
         {
-          "word": "cosine",
-          "start": 5.859,
-          "end": 6.312
+          "word": "your",
+          "start": 4.865,
+          "end": 5.132
         },
         {
-          "word": "distance",
-          "start": 6.312,
-          "end": 6.915
+          "word": "existing",
+          "start": 5.132,
+          "end": 5.667
         },
         {
-          "word": "directly",
-          "start": 6.915,
-          "end": 7.519
+          "word": "Redis",
+          "start": 5.667,
+          "end": 6.001
         },
         {
-          "word": "with",
-          "start": 7.519,
-          "end": 7.821
+          "word": "drivers",
+          "start": 6.001,
+          "end": 6.469
         },
         {
-          "word": "blazing-fast",
-          "start": 7.821,
-          "end": 8.726
+          "word": "to",
+          "start": 6.469,
+          "end": 6.603
         },
         {
-          "word": "HNSW",
-          "start": 8.726,
-          "end": 9.028
+          "word": "Valkey,",
+          "start": 6.603,
+          "end": 7.071
         },
         {
-          "word": "index",
-          "start": 9.028,
-          "end": 9.405
+          "word": "and",
+          "start": 7.071,
+          "end": 7.272
         },
         {
-          "word": "scans",
-          "start": 9.405,
-          "end": 9.782
+          "word": "immediately",
+          "start": 7.272,
+          "end": 8.007
         },
         {
-          "word": "under",
-          "start": 9.782,
-          "end": 10.159
+          "word": "gain",
+          "start": 8.007,
+          "end": 8.275
         },
         {
-          "word": "five",
-          "start": 10.159,
-          "end": 10.461
+          "word": "improved",
+          "start": 8.275,
+          "end": 8.81
         },
         {
-          "word": "milliseconds.",
-          "start": 10.461,
-          "end": 11.442
+          "word": "memory",
+          "start": 8.81,
+          "end": 9.211
+        },
+        {
+          "word": "efficiency",
+          "start": 9.211,
+          "end": 9.88
+        },
+        {
+          "word": "and",
+          "start": 9.88,
+          "end": 10.08
+        },
+        {
+          "word": "multi-core",
+          "start": 10.08,
+          "end": 10.749
+        },
+        {
+          "word": "throughput.",
+          "start": 10.749,
+          "end": 11.485
         }
       ],
-      "startFrame": 738
+      "startFrame": 658
     },
     {
       "id": "scene_4",
       "type": "SummaryList",
-      "narration": "Unless you are indexing hundreds of millions of embeddings at hyperscale, never add a separate vector database. Operational simplicity, unified backups, and relational safety win every time.",
+      "narration": "With engineering muscle from every major cloud provider, Valkey has become the new industry standard. You get blazing fast in-memory caching with zero risk of surprise enterprise licensing.",
       "props": {
-        "title": "The Production Rules",
+        "title": "Why Valkey Wins",
         "items": [
-          "pgvector easily handles 99% of RAG use cases",
-          "Zero dual-write bugs or out-of-sync embeddings",
-          "Combine semantic similarity with SQL WHERE filters",
-          "Only buy dedicated vector DBs at 100M+ vectors"
+          "Permanent open-source protection under Linux Foundation",
+          "100% protocol compatible with all Redis SDKs",
+          "Backed by AWS, Google, and major cloud providers",
+          "Zero risk of surprise restrictive licensing fees"
         ]
       },
       "audioFile": "audio/scene_4.mp3",
-      "durationSec": 11.81,
-      "durationInFrames": 354,
+      "durationSec": 11.51,
+      "durationInFrames": 345,
       "words": [
         {
-          "word": "Unless",
+          "word": "With",
           "start": 0.05,
-          "end": 0.468
+          "end": 0.324
         },
         {
-          "word": "you",
-          "start": 0.468,
-          "end": 0.676
+          "word": "engineering",
+          "start": 0.324,
+          "end": 1.079
         },
         {
-          "word": "are",
-          "start": 0.676,
-          "end": 0.885
+          "word": "muscle",
+          "start": 1.079,
+          "end": 1.491
         },
         {
-          "word": "indexing",
-          "start": 0.885,
-          "end": 1.442
-        },
-        {
-          "word": "hundreds",
-          "start": 1.442,
-          "end": 1.999
-        },
-        {
-          "word": "of",
-          "start": 1.999,
-          "end": 2.138
-        },
-        {
-          "word": "millions",
-          "start": 2.138,
-          "end": 2.695
-        },
-        {
-          "word": "of",
-          "start": 2.695,
-          "end": 2.834
-        },
-        {
-          "word": "embeddings",
-          "start": 2.834,
-          "end": 3.53
-        },
-        {
-          "word": "at",
-          "start": 3.53,
-          "end": 3.669
-        },
-        {
-          "word": "hyperscale,",
-          "start": 3.669,
-          "end": 4.434
-        },
-        {
-          "word": "never",
-          "start": 4.434,
-          "end": 4.782
-        },
-        {
-          "word": "add",
-          "start": 4.782,
-          "end": 4.991
-        },
-        {
-          "word": "a",
-          "start": 4.991,
-          "end": 5.061
-        },
-        {
-          "word": "separate",
-          "start": 5.061,
-          "end": 5.617
-        },
-        {
-          "word": "vector",
-          "start": 5.617,
-          "end": 6.035
-        },
-        {
-          "word": "database.",
-          "start": 6.035,
-          "end": 6.661
-        },
-        {
-          "word": "Operational",
-          "start": 6.661,
-          "end": 7.427
-        },
-        {
-          "word": "simplicity,",
-          "start": 7.427,
-          "end": 8.192
-        },
-        {
-          "word": "unified",
-          "start": 8.192,
-          "end": 8.68
-        },
-        {
-          "word": "backups,",
-          "start": 8.68,
-          "end": 9.236
-        },
-        {
-          "word": "and",
-          "start": 9.236,
-          "end": 9.445
-        },
-        {
-          "word": "relational",
-          "start": 9.445,
-          "end": 10.141
-        },
-        {
-          "word": "safety",
-          "start": 10.141,
-          "end": 10.559
-        },
-        {
-          "word": "win",
-          "start": 10.559,
-          "end": 10.767
+          "word": "from",
+          "start": 1.491,
+          "end": 1.765
         },
         {
           "word": "every",
-          "start": 10.767,
-          "end": 11.115
+          "start": 1.765,
+          "end": 2.108
         },
         {
-          "word": "time.",
-          "start": 11.115,
-          "end": 11.463
+          "word": "major",
+          "start": 2.108,
+          "end": 2.451
+        },
+        {
+          "word": "cloud",
+          "start": 2.451,
+          "end": 2.794
+        },
+        {
+          "word": "provider,",
+          "start": 2.794,
+          "end": 3.412
+        },
+        {
+          "word": "Valkey",
+          "start": 3.412,
+          "end": 3.823
+        },
+        {
+          "word": "has",
+          "start": 3.823,
+          "end": 4.029
+        },
+        {
+          "word": "become",
+          "start": 4.029,
+          "end": 4.441
+        },
+        {
+          "word": "the",
+          "start": 4.441,
+          "end": 4.647
+        },
+        {
+          "word": "new",
+          "start": 4.647,
+          "end": 4.853
+        },
+        {
+          "word": "industry",
+          "start": 4.853,
+          "end": 5.402
+        },
+        {
+          "word": "standard.",
+          "start": 5.402,
+          "end": 6.019
+        },
+        {
+          "word": "You",
+          "start": 6.019,
+          "end": 6.225
+        },
+        {
+          "word": "get",
+          "start": 6.225,
+          "end": 6.431
+        },
+        {
+          "word": "blazing",
+          "start": 6.431,
+          "end": 6.911
+        },
+        {
+          "word": "fast",
+          "start": 6.911,
+          "end": 7.185
+        },
+        {
+          "word": "in-memory",
+          "start": 7.185,
+          "end": 7.803
+        },
+        {
+          "word": "caching",
+          "start": 7.803,
+          "end": 8.283
+        },
+        {
+          "word": "with",
+          "start": 8.283,
+          "end": 8.558
+        },
+        {
+          "word": "zero",
+          "start": 8.558,
+          "end": 8.832
+        },
+        {
+          "word": "risk",
+          "start": 8.832,
+          "end": 9.106
+        },
+        {
+          "word": "of",
+          "start": 9.106,
+          "end": 9.244
+        },
+        {
+          "word": "surprise",
+          "start": 9.244,
+          "end": 9.792
+        },
+        {
+          "word": "enterprise",
+          "start": 9.792,
+          "end": 10.479
+        },
+        {
+          "word": "licensing.",
+          "start": 10.479,
+          "end": 11.165
         }
       ],
-      "startFrame": 1092
+      "startFrame": 1013
     },
     {
       "id": "scene_5",
       "type": "OutroCard",
-      "narration": "Drop a like, subscribe for daily AI breakthroughs, and follow me on Twitter at mashukjim!",
+      "narration": "Drop a like, subscribe for daily cloud breakthroughs, and follow me on Twitter at mashukjim!",
       "props": {
-        "title": "Keep Your Stack Simple!",
-        "subtitle": "Subscribe for daily AI & database deep dives",
+        "title": "Time to Switch?",
+        "subtitle": "Subscribe for daily open source & cloud deep dives",
         "twitterHandle": "@mashukjim",
         "youtubePrompt": "Like & Subscribe"
       },
       "audioFile": "audio/scene_5.mp3",
-      "durationSec": 5.46,
-      "durationInFrames": 164,
+      "durationSec": 5.33,
+      "durationInFrames": 160,
       "words": [
         {
           "word": "Drop",
           "start": 0.05,
-          "end": 0.32
+          "end": 0.303
         },
         {
           "word": "a",
-          "start": 0.32,
-          "end": 0.387
+          "start": 0.303,
+          "end": 0.366
         },
         {
           "word": "like,",
-          "start": 0.387,
-          "end": 0.724
+          "start": 0.366,
+          "end": 0.682
         },
         {
           "word": "subscribe",
-          "start": 0.724,
-          "end": 1.331
+          "start": 0.682,
+          "end": 1.25
         },
         {
           "word": "for",
-          "start": 1.331,
-          "end": 1.533
+          "start": 1.25,
+          "end": 1.44
         },
         {
           "word": "daily",
-          "start": 1.533,
-          "end": 1.87
+          "start": 1.44,
+          "end": 1.756
         },
         {
-          "word": "AI",
-          "start": 1.87,
-          "end": 2.005
+          "word": "cloud",
+          "start": 1.756,
+          "end": 2.072
         },
         {
           "word": "breakthroughs,",
-          "start": 2.005,
-          "end": 2.949
+          "start": 2.072,
+          "end": 2.956
         },
         {
           "word": "and",
-          "start": 2.949,
-          "end": 3.151
+          "start": 2.956,
+          "end": 3.146
         },
         {
           "word": "follow",
-          "start": 3.151,
-          "end": 3.555
+          "start": 3.146,
+          "end": 3.525
         },
         {
           "word": "me",
-          "start": 3.555,
-          "end": 3.69
+          "start": 3.525,
+          "end": 3.651
         },
         {
           "word": "on",
-          "start": 3.69,
-          "end": 3.825
+          "start": 3.651,
+          "end": 3.778
         },
         {
           "word": "Twitter",
-          "start": 3.825,
-          "end": 4.297
+          "start": 3.778,
+          "end": 4.22
         },
         {
           "word": "at",
-          "start": 4.297,
-          "end": 4.432
+          "start": 4.22,
+          "end": 4.346
         },
         {
           "word": "mashukjim!",
-          "start": 4.432,
-          "end": 5.106
+          "start": 4.346,
+          "end": 4.978
         }
       ],
-      "startFrame": 1446
+      "startFrame": 1358
     }
   ],
-  "totalDurationFrames": 1610,
-  "totalDurationSec": 53.67
+  "totalDurationFrames": 1518,
+  "totalDurationSec": 50.6
 }

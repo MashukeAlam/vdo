@@ -1,0 +1,92 @@
+{
+  "title": "Why Redis Is Being Replaced: The Valkey Revolution",
+  "aspectRatio": "9:16",
+  "theme": "cyberpunk-ai",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "comment": "💬 Have you migrated from Redis to Valkey (or Dragonfly) yet, or are you staying on Redis?\n\nLet us know in the comments below! 👇\n\n🔔 Like & Subscribe for daily software engineering & open source deep dives!\n🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)\n💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Did Redis commit open-source suicide? Here is why AWS, Google, and the Linux Foundation united to replace Redis with a brand new engine: Valkey.",
+      "props": {
+        "title": "The Death of Redis?",
+        "subtitle": "Why the entire tech industry is migrating to Valkey",
+        "badge": "OPEN SOURCE REVOLUTION",
+        "tags": ["Redis", "Valkey", "Linux", "OpenSource"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "When Redis abandoned its permissive open-source license, the tech industry rebelled. Valkey was launched under the Linux Foundation: one hundred percent open-source, community governed, and a true drop-in replacement.",
+      "props": {
+        "title": "Redis vs Valkey",
+        "leftTitle": "Redis (2024+)",
+        "leftPoints": [
+          "Restrictive non-OSI dual license",
+          "Vendor lock-in & cloud hosting limits",
+          "Single-threaded legacy CPU event loop",
+          "Community governance abandoned"
+        ],
+        "rightTitle": "Valkey (Linux Foundation)",
+        "rightPoints": [
+          "100% free open-source (BSD-3-Clause)",
+          "Backed by AWS, Google, Oracle & Ericsson",
+          "Drop-in compatible: zero code changes",
+          "Enhanced multi-threaded throughput"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "Migrating requires zero application rewrites. You swap your container image, point your existing Redis drivers to Valkey, and immediately gain improved memory efficiency and multi-core throughput.",
+      "props": {
+        "title": "Seamless 1-Step Migration",
+        "activeStepIndex": 1,
+        "steps": [
+          {
+            "title": "Swap Container",
+            "desc": "FROM valkey/valkey:8"
+          },
+          {
+            "title": "Zero Code Changes",
+            "desc": "Reuses existing Redis SDKs"
+          },
+          {
+            "title": "Boost Throughput",
+            "desc": "Lower latency & less memory"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "With engineering muscle from every major cloud provider, Valkey has become the new industry standard. You get blazing fast in-memory caching with zero risk of surprise enterprise licensing.",
+      "props": {
+        "title": "Why Valkey Wins",
+        "items": [
+          "Permanent open-source protection under Linux Foundation",
+          "100% protocol compatible with all Redis SDKs",
+          "Backed by AWS, Google, and major cloud providers",
+          "Zero risk of surprise restrictive licensing fees"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily cloud breakthroughs, and follow me on Twitter at mashukjim!",
+      "props": {
+        "title": "Time to Switch?",
+        "subtitle": "Subscribe for daily open source & cloud deep dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}
