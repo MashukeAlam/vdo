@@ -258,6 +258,7 @@ def upload_video_to_youtube(
             status=f"Uploaded ({privacy_status})",
             comment_status=comment_status,
             comment_text=comment_text or "",
+            description=description or "",
         )
     except Exception as te:
         print(f"⚠️ Could not record video in tracker: {te}")

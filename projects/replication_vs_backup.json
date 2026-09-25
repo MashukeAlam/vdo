@@ -1,0 +1,110 @@
+{
+  "title": "Why Database Replication Is NOT a Backup",
+  "aspectRatio": "9:16",
+  "theme": "incident-amber",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "comment": "💬 Has an accidental DELETE or DROP query ever triggered disaster recovery in your company? How often do you test your database backups?\n\nShare your war stories below! 👇\n\n🔔 Like & Subscribe for daily software engineering & database deep dives!\n🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)\n💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Thinking your database read replicas protect you from catastrophic data loss? Here is the brutal production reality: database replication is not a backup.",
+      "props": {
+        "title": "Replication ≠ Backup",
+        "subtitle": "Why a bad DELETE on the primary destroys every single replica",
+        "badge": "DATABASE ARCHITECTURE TRUTH",
+        "tags": ["PostgreSQL", "Databases", "DevOps", "SystemDesign"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "TerminalSplit",
+      "narration": "A replica has one job: copy whatever happens on the primary as fast as possible. It never checks whether a change was a mistake. A bad DELETE on primary replicates everywhere in milliseconds.",
+      "props": {
+        "title": "INSTANT DISASTER",
+        "badge": "ACCIDENTAL DELETE",
+        "highlightWord": "DISASTER",
+        "underlineColor": "#f43f5e",
+        "leftPane": {
+          "title": "Primary DB (Prod)",
+          "lines": [
+            { "lineNum": "1", "text": "DELETE FROM users;", "type": "drift" },
+            { "lineNum": "2", "text": "COMMIT;", "type": "remove" },
+            { "lineNum": "!", "text": "0 rows remaining in prod", "type": "drift" },
+            { "lineNum": "!", "text": "Forgot WHERE clause!", "type": "drift" }
+          ],
+          "caption": "Accidental Root Mistake",
+          "stickFigure": {
+            "pose": "confused",
+            "label": "2 AM Fatigue"
+          }
+        },
+        "rightPane": {
+          "title": "Read Replica (us-east)",
+          "lines": [
+            { "lineNum": "1", "text": "WAL Stream: applied DELETE", "type": "drift" },
+            { "lineNum": "2", "text": "Replication lag: 8ms", "type": "command" },
+            { "lineNum": "!", "text": "0 rows remaining on replica", "type": "drift" },
+            { "lineNum": "✓", "text": "Faithfully destroyed too", "type": "remove" }
+          ],
+          "caption": "Faithful Mirroring",
+          "stickFigure": {
+            "pose": "standing",
+            "label": "Zero Discretion"
+          }
+        },
+        "bottomText": "REPLICAS COPY MISTAKES INSTANTLY",
+        "bottomSubtext": "A replica's job is high availability, not disaster recovery."
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ComparisonCard",
+      "narration": "That is why replication is strictly for high availability and failover, while backups are for disaster recovery. Backups live in separate, immutable storage where live database mistakes cannot touch them.",
+      "props": {
+        "title": "Replication vs Backup",
+        "leftTitle": "Database Replication",
+        "leftPoints": [
+          "Built for high availability & failover",
+          "Near-zero read replica latency",
+          "Copies user errors & corruptions instantly",
+          "Cannot restore deleted production data"
+        ],
+        "rightTitle": "Independent Backups",
+        "rightPoints": [
+          "Built for disaster recovery & point-in-time restore",
+          "Isolated in separate immutable storage (S3)",
+          "Mistakes on live database cannot touch it",
+          "Protects against ransomware & human bugs"
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "Replicas keep you online when hardware crashes. Backups save your company when human error, ransomware, or schema bugs strike. Always verify and practice your point-in-time recovery before disaster happens.",
+      "props": {
+        "title": "Production Safety Rules",
+        "items": [
+          "Replication guarantees high availability (HA)",
+          "Backups guarantee point-in-time recovery (PITR)",
+          "Store backups in an isolated, immutable account",
+          "Regularly test and practice database restores"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily database breakthroughs, and follow me on Twitter at mashukjim!",
+      "props": {
+        "title": "Never Lose Data!",
+        "subtitle": "Subscribe for daily database & backend architecture deep dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

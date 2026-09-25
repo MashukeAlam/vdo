@@ -1,739 +1,829 @@
 {
-  "title": "Why Redis Is Being Replaced: The Valkey Revolution",
+  "title": "Why Database Replication Is NOT a Backup",
   "aspectRatio": "9:16",
-  "theme": "cyberpunk-ai",
+  "theme": "incident-amber",
   "bgm": true,
   "engine": "kokoro",
   "voice": "am_adam",
-  "comment": "\ud83d\udcac Have you migrated from Redis to Valkey (or Dragonfly) yet, or are you staying on Redis?\n\nLet us know in the comments below! \ud83d\udc47\n\n\ud83d\udd14 Like & Subscribe for daily software engineering & open source deep dives!\n\ud83d\udc26 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)\n\ud83d\udcbb Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)",
+  "comment": "\ud83d\udcac Has an accidental DELETE or DROP query ever triggered disaster recovery in your company? How often do you test your database backups?\n\nShare your war stories below! \ud83d\udc47\n\n\ud83d\udd14 Like & Subscribe for daily software engineering & database deep dives!\n\ud83d\udc26 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)\n\ud83d\udcbb Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)",
   "scenes": [
     {
       "id": "scene_1",
       "type": "TitleCard",
-      "narration": "Did Redis commit open-source suicide? Here is why AWS, Google, and the Linux Foundation united to replace Redis with a brand new engine: Valkey.",
+      "narration": "Thinking your database read replicas protect you from catastrophic data loss? Here is the brutal production reality: database replication is not a backup.",
       "props": {
-        "title": "The Death of Redis?",
-        "subtitle": "Why the entire tech industry is migrating to Valkey",
-        "badge": "OPEN SOURCE REVOLUTION",
+        "title": "Replication \u2260 Backup",
+        "subtitle": "Why a bad DELETE on the primary destroys every single replica",
+        "badge": "DATABASE ARCHITECTURE TRUTH",
         "tags": [
-          "Redis",
-          "Valkey",
-          "Linux",
-          "OpenSource"
+          "PostgreSQL",
+          "Databases",
+          "DevOps",
+          "SystemDesign"
         ]
       },
       "audioFile": "audio/scene_1.mp3",
-      "durationSec": 9.57,
-      "durationInFrames": 287,
+      "durationSec": 9.64,
+      "durationInFrames": 289,
       "words": [
         {
-          "word": "Did",
+          "word": "Thinking",
           "start": 0.05,
-          "end": 0.277
+          "end": 0.61
         },
         {
-          "word": "Redis",
-          "start": 0.277,
-          "end": 0.657
+          "word": "your",
+          "start": 0.61,
+          "end": 0.89
         },
         {
-          "word": "commit",
-          "start": 0.657,
-          "end": 1.111
+          "word": "database",
+          "start": 0.89,
+          "end": 1.45
         },
         {
-          "word": "open-source",
-          "start": 1.111,
-          "end": 1.945
+          "word": "read",
+          "start": 1.45,
+          "end": 1.73
         },
         {
-          "word": "suicide?",
-          "start": 1.945,
-          "end": 2.552
+          "word": "replicas",
+          "start": 1.73,
+          "end": 2.289
+        },
+        {
+          "word": "protect",
+          "start": 2.289,
+          "end": 2.779
+        },
+        {
+          "word": "you",
+          "start": 2.779,
+          "end": 2.989
+        },
+        {
+          "word": "from",
+          "start": 2.989,
+          "end": 3.269
+        },
+        {
+          "word": "catastrophic",
+          "start": 3.269,
+          "end": 4.109
+        },
+        {
+          "word": "data",
+          "start": 4.109,
+          "end": 4.389
+        },
+        {
+          "word": "loss?",
+          "start": 4.389,
+          "end": 4.739
         },
         {
           "word": "Here",
-          "start": 2.552,
-          "end": 2.855
+          "start": 4.739,
+          "end": 5.019
         },
         {
           "word": "is",
-          "start": 2.855,
-          "end": 3.007
-        },
-        {
-          "word": "why",
-          "start": 3.007,
-          "end": 3.234
-        },
-        {
-          "word": "AWS,",
-          "start": 3.234,
-          "end": 3.537
-        },
-        {
-          "word": "Google,",
-          "start": 3.537,
-          "end": 4.068
-        },
-        {
-          "word": "and",
-          "start": 4.068,
-          "end": 4.296
+          "start": 5.019,
+          "end": 5.159
         },
         {
           "word": "the",
-          "start": 4.296,
-          "end": 4.523
+          "start": 5.159,
+          "end": 5.368
         },
         {
-          "word": "Linux",
-          "start": 4.523,
-          "end": 4.902
+          "word": "brutal",
+          "start": 5.368,
+          "end": 5.788
         },
         {
-          "word": "Foundation",
-          "start": 4.902,
-          "end": 5.66
+          "word": "production",
+          "start": 5.788,
+          "end": 6.488
         },
         {
-          "word": "united",
-          "start": 5.66,
-          "end": 6.115
+          "word": "reality:",
+          "start": 6.488,
+          "end": 7.048
         },
         {
-          "word": "to",
-          "start": 6.115,
-          "end": 6.267
+          "word": "database",
+          "start": 7.048,
+          "end": 7.608
         },
         {
-          "word": "replace",
-          "start": 6.267,
-          "end": 6.797
+          "word": "replication",
+          "start": 7.608,
+          "end": 8.378
         },
         {
-          "word": "Redis",
-          "start": 6.797,
-          "end": 7.176
+          "word": "is",
+          "start": 8.378,
+          "end": 8.518
         },
         {
-          "word": "with",
-          "start": 7.176,
-          "end": 7.48
+          "word": "not",
+          "start": 8.518,
+          "end": 8.727
         },
         {
           "word": "a",
-          "start": 7.48,
-          "end": 7.555
+          "start": 8.727,
+          "end": 8.797
         },
         {
-          "word": "brand",
-          "start": 7.555,
-          "end": 7.935
-        },
-        {
-          "word": "new",
-          "start": 7.935,
-          "end": 8.162
-        },
-        {
-          "word": "engine:",
-          "start": 8.162,
-          "end": 8.693
-        },
-        {
-          "word": "Valkey.",
-          "start": 8.693,
-          "end": 9.223
+          "word": "backup.",
+          "start": 8.797,
+          "end": 9.287
         }
       ],
       "startFrame": 0
     },
     {
       "id": "scene_2",
-      "type": "ComparisonCard",
-      "narration": "When Redis abandoned its permissive open-source license, the tech industry rebelled. Valkey was launched under the Linux Foundation: one hundred percent open-source, community governed, and a true drop-in replacement.",
+      "type": "TerminalSplit",
+      "narration": "A replica has one job: copy whatever happens on the primary as fast as possible. It never checks whether a change was a mistake. A bad DELETE on primary replicates everywhere in milliseconds.",
       "props": {
-        "title": "Redis vs Valkey",
-        "leftTitle": "Redis (2024+)",
-        "leftPoints": [
-          "Restrictive non-OSI dual license",
-          "Vendor lock-in & cloud hosting limits",
-          "Single-threaded legacy CPU event loop",
-          "Community governance abandoned"
-        ],
-        "rightTitle": "Valkey (Linux Foundation)",
-        "rightPoints": [
-          "100% free open-source (BSD-3-Clause)",
-          "Backed by AWS, Google, Oracle & Ericsson",
-          "Drop-in compatible: zero code changes",
-          "Enhanced multi-threaded throughput"
-        ]
+        "title": "INSTANT DISASTER",
+        "badge": "ACCIDENTAL DELETE",
+        "highlightWord": "DISASTER",
+        "underlineColor": "#f43f5e",
+        "leftPane": {
+          "title": "Primary DB (Prod)",
+          "lines": [
+            {
+              "lineNum": "1",
+              "text": "DELETE FROM users;",
+              "type": "drift"
+            },
+            {
+              "lineNum": "2",
+              "text": "COMMIT;",
+              "type": "remove"
+            },
+            {
+              "lineNum": "!",
+              "text": "0 rows remaining in prod",
+              "type": "drift"
+            },
+            {
+              "lineNum": "!",
+              "text": "Forgot WHERE clause!",
+              "type": "drift"
+            }
+          ],
+          "caption": "Accidental Root Mistake",
+          "stickFigure": {
+            "pose": "confused",
+            "label": "2 AM Fatigue"
+          }
+        },
+        "rightPane": {
+          "title": "Read Replica (us-east)",
+          "lines": [
+            {
+              "lineNum": "1",
+              "text": "WAL Stream: applied DELETE",
+              "type": "drift"
+            },
+            {
+              "lineNum": "2",
+              "text": "Replication lag: 8ms",
+              "type": "command"
+            },
+            {
+              "lineNum": "!",
+              "text": "0 rows remaining on replica",
+              "type": "drift"
+            },
+            {
+              "lineNum": "\u2713",
+              "text": "Faithfully destroyed too",
+              "type": "remove"
+            }
+          ],
+          "caption": "Faithful Mirroring",
+          "stickFigure": {
+            "pose": "standing",
+            "label": "Zero Discretion"
+          }
+        },
+        "bottomText": "REPLICAS COPY MISTAKES INSTANTLY",
+        "bottomSubtext": "A replica's job is high availability, not disaster recovery."
       },
       "audioFile": "audio/scene_2.mp3",
-      "durationSec": 12.37,
-      "durationInFrames": 371,
+      "durationSec": 11.77,
+      "durationInFrames": 353,
       "words": [
         {
-          "word": "When",
+          "word": "A",
           "start": 0.05,
-          "end": 0.303
+          "end": 0.122
         },
         {
-          "word": "Redis",
-          "start": 0.303,
-          "end": 0.62
+          "word": "replica",
+          "start": 0.122,
+          "end": 0.622
         },
         {
-          "word": "abandoned",
-          "start": 0.62,
-          "end": 1.19
-        },
-        {
-          "word": "its",
-          "start": 1.19,
-          "end": 1.38
-        },
-        {
-          "word": "permissive",
-          "start": 1.38,
-          "end": 2.013
-        },
-        {
-          "word": "open-source",
-          "start": 2.013,
-          "end": 2.71
-        },
-        {
-          "word": "license,",
-          "start": 2.71,
-          "end": 3.216
-        },
-        {
-          "word": "the",
-          "start": 3.216,
-          "end": 3.406
-        },
-        {
-          "word": "tech",
-          "start": 3.406,
-          "end": 3.659
-        },
-        {
-          "word": "industry",
-          "start": 3.659,
-          "end": 4.166
-        },
-        {
-          "word": "rebelled.",
-          "start": 4.166,
-          "end": 4.736
-        },
-        {
-          "word": "Valkey",
-          "start": 4.736,
-          "end": 5.116
-        },
-        {
-          "word": "was",
-          "start": 5.116,
-          "end": 5.306
-        },
-        {
-          "word": "launched",
-          "start": 5.306,
-          "end": 5.812
-        },
-        {
-          "word": "under",
-          "start": 5.812,
-          "end": 6.129
-        },
-        {
-          "word": "the",
-          "start": 6.129,
-          "end": 6.319
-        },
-        {
-          "word": "Linux",
-          "start": 6.319,
-          "end": 6.636
-        },
-        {
-          "word": "Foundation:",
-          "start": 6.636,
-          "end": 7.332
+          "word": "has",
+          "start": 0.622,
+          "end": 0.837
         },
         {
           "word": "one",
-          "start": 7.332,
-          "end": 7.522
+          "start": 0.837,
+          "end": 1.051
         },
         {
-          "word": "hundred",
-          "start": 7.522,
-          "end": 7.965
+          "word": "job:",
+          "start": 1.051,
+          "end": 1.337
         },
         {
-          "word": "percent",
-          "start": 7.965,
-          "end": 8.409
+          "word": "copy",
+          "start": 1.337,
+          "end": 1.623
         },
         {
-          "word": "open-source,",
-          "start": 8.409,
-          "end": 9.168
+          "word": "whatever",
+          "start": 1.623,
+          "end": 2.195
         },
         {
-          "word": "community",
-          "start": 9.168,
-          "end": 9.738
+          "word": "happens",
+          "start": 2.195,
+          "end": 2.696
         },
         {
-          "word": "governed,",
-          "start": 9.738,
-          "end": 10.308
+          "word": "on",
+          "start": 2.696,
+          "end": 2.839
         },
         {
-          "word": "and",
-          "start": 10.308,
-          "end": 10.498
+          "word": "the",
+          "start": 2.839,
+          "end": 3.054
+        },
+        {
+          "word": "primary",
+          "start": 3.054,
+          "end": 3.554
+        },
+        {
+          "word": "as",
+          "start": 3.554,
+          "end": 3.697
+        },
+        {
+          "word": "fast",
+          "start": 3.697,
+          "end": 3.983
+        },
+        {
+          "word": "as",
+          "start": 3.983,
+          "end": 4.126
+        },
+        {
+          "word": "possible.",
+          "start": 4.126,
+          "end": 4.77
+        },
+        {
+          "word": "It",
+          "start": 4.77,
+          "end": 4.913
+        },
+        {
+          "word": "never",
+          "start": 4.913,
+          "end": 5.27
+        },
+        {
+          "word": "checks",
+          "start": 5.27,
+          "end": 5.7
+        },
+        {
+          "word": "whether",
+          "start": 5.7,
+          "end": 6.2
         },
         {
           "word": "a",
-          "start": 10.498,
-          "end": 10.562
+          "start": 6.2,
+          "end": 6.272
         },
         {
-          "word": "true",
-          "start": 10.562,
-          "end": 10.815
+          "word": "change",
+          "start": 6.272,
+          "end": 6.701
         },
         {
-          "word": "drop-in",
-          "start": 10.815,
-          "end": 11.258
+          "word": "was",
+          "start": 6.701,
+          "end": 6.915
         },
         {
-          "word": "replacement.",
-          "start": 11.258,
-          "end": 12.018
+          "word": "a",
+          "start": 6.915,
+          "end": 6.987
+        },
+        {
+          "word": "mistake.",
+          "start": 6.987,
+          "end": 7.559
+        },
+        {
+          "word": "A",
+          "start": 7.559,
+          "end": 7.63
+        },
+        {
+          "word": "bad",
+          "start": 7.63,
+          "end": 7.845
+        },
+        {
+          "word": "DELETE",
+          "start": 7.845,
+          "end": 8.274
+        },
+        {
+          "word": "on",
+          "start": 8.274,
+          "end": 8.417
+        },
+        {
+          "word": "primary",
+          "start": 8.417,
+          "end": 8.918
+        },
+        {
+          "word": "replicates",
+          "start": 8.918,
+          "end": 9.633
+        },
+        {
+          "word": "everywhere",
+          "start": 9.633,
+          "end": 10.348
+        },
+        {
+          "word": "in",
+          "start": 10.348,
+          "end": 10.491
+        },
+        {
+          "word": "milliseconds.",
+          "start": 10.491,
+          "end": 11.421
         }
       ],
-      "startFrame": 287
+      "startFrame": 289
     },
     {
       "id": "scene_3",
-      "type": "ArchitectureFlow",
-      "narration": "Migrating requires zero application rewrites. You swap your container image, point your existing Redis drivers to Valkey, and immediately gain improved memory efficiency and multi-core throughput.",
+      "type": "ComparisonCard",
+      "narration": "That is why replication is strictly for high availability and failover, while backups are for disaster recovery. Backups live in separate, immutable storage where live database mistakes cannot touch them.",
       "props": {
-        "title": "Seamless 1-Step Migration",
-        "activeStepIndex": 1,
-        "steps": [
-          {
-            "title": "Swap Container",
-            "desc": "FROM valkey/valkey:8"
-          },
-          {
-            "title": "Zero Code Changes",
-            "desc": "Reuses existing Redis SDKs"
-          },
-          {
-            "title": "Boost Throughput",
-            "desc": "Lower latency & less memory"
-          }
+        "title": "Replication vs Backup",
+        "leftTitle": "Database Replication",
+        "leftPoints": [
+          "Built for high availability & failover",
+          "Near-zero read replica latency",
+          "Copies user errors & corruptions instantly",
+          "Cannot restore deleted production data"
+        ],
+        "rightTitle": "Independent Backups",
+        "rightPoints": [
+          "Built for disaster recovery & point-in-time restore",
+          "Isolated in separate immutable storage (S3)",
+          "Mistakes on live database cannot touch it",
+          "Protects against ransomware & human bugs"
         ]
       },
       "audioFile": "audio/scene_3.mp3",
-      "durationSec": 11.83,
-      "durationInFrames": 355,
+      "durationSec": 12.24,
+      "durationInFrames": 367,
       "words": [
         {
-          "word": "Migrating",
+          "word": "That",
           "start": 0.05,
-          "end": 0.652
+          "end": 0.321
         },
         {
-          "word": "requires",
-          "start": 0.652,
-          "end": 1.187
+          "word": "is",
+          "start": 0.321,
+          "end": 0.456
         },
         {
-          "word": "zero",
-          "start": 1.187,
-          "end": 1.454
+          "word": "why",
+          "start": 0.456,
+          "end": 0.659
         },
         {
-          "word": "application",
-          "start": 1.454,
-          "end": 2.19
+          "word": "replication",
+          "start": 0.659,
+          "end": 1.403
         },
         {
-          "word": "rewrites.",
-          "start": 2.19,
-          "end": 2.792
+          "word": "is",
+          "start": 1.403,
+          "end": 1.538
         },
         {
-          "word": "You",
-          "start": 2.792,
-          "end": 2.992
+          "word": "strictly",
+          "start": 1.538,
+          "end": 2.08
         },
         {
-          "word": "swap",
-          "start": 2.992,
-          "end": 3.26
+          "word": "for",
+          "start": 2.08,
+          "end": 2.283
         },
         {
-          "word": "your",
-          "start": 3.26,
-          "end": 3.527
+          "word": "high",
+          "start": 2.283,
+          "end": 2.553
         },
         {
-          "word": "container",
-          "start": 3.527,
-          "end": 4.129
-        },
-        {
-          "word": "image,",
-          "start": 4.129,
-          "end": 4.53
-        },
-        {
-          "word": "point",
-          "start": 4.53,
-          "end": 4.865
-        },
-        {
-          "word": "your",
-          "start": 4.865,
-          "end": 5.132
-        },
-        {
-          "word": "existing",
-          "start": 5.132,
-          "end": 5.667
-        },
-        {
-          "word": "Redis",
-          "start": 5.667,
-          "end": 6.001
-        },
-        {
-          "word": "drivers",
-          "start": 6.001,
-          "end": 6.469
-        },
-        {
-          "word": "to",
-          "start": 6.469,
-          "end": 6.603
-        },
-        {
-          "word": "Valkey,",
-          "start": 6.603,
-          "end": 7.071
+          "word": "availability",
+          "start": 2.553,
+          "end": 3.365
         },
         {
           "word": "and",
-          "start": 7.071,
-          "end": 7.272
+          "start": 3.365,
+          "end": 3.568
         },
         {
-          "word": "immediately",
-          "start": 7.272,
-          "end": 8.007
+          "word": "failover,",
+          "start": 3.568,
+          "end": 4.177
         },
         {
-          "word": "gain",
-          "start": 8.007,
-          "end": 8.275
+          "word": "while",
+          "start": 4.177,
+          "end": 4.515
         },
         {
-          "word": "improved",
-          "start": 8.275,
-          "end": 8.81
+          "word": "backups",
+          "start": 4.515,
+          "end": 4.989
         },
         {
-          "word": "memory",
-          "start": 8.81,
-          "end": 9.211
+          "word": "are",
+          "start": 4.989,
+          "end": 5.192
         },
         {
-          "word": "efficiency",
-          "start": 9.211,
-          "end": 9.88
+          "word": "for",
+          "start": 5.192,
+          "end": 5.395
         },
         {
-          "word": "and",
-          "start": 9.88,
-          "end": 10.08
+          "word": "disaster",
+          "start": 5.395,
+          "end": 5.936
         },
         {
-          "word": "multi-core",
-          "start": 10.08,
-          "end": 10.749
+          "word": "recovery.",
+          "start": 5.936,
+          "end": 6.545
         },
         {
-          "word": "throughput.",
-          "start": 10.749,
-          "end": 11.485
+          "word": "Backups",
+          "start": 6.545,
+          "end": 7.019
+        },
+        {
+          "word": "live",
+          "start": 7.019,
+          "end": 7.289
+        },
+        {
+          "word": "in",
+          "start": 7.289,
+          "end": 7.425
+        },
+        {
+          "word": "separate,",
+          "start": 7.425,
+          "end": 8.034
+        },
+        {
+          "word": "immutable",
+          "start": 8.034,
+          "end": 8.642
+        },
+        {
+          "word": "storage",
+          "start": 8.642,
+          "end": 9.116
+        },
+        {
+          "word": "where",
+          "start": 9.116,
+          "end": 9.454
+        },
+        {
+          "word": "live",
+          "start": 9.454,
+          "end": 9.725
+        },
+        {
+          "word": "database",
+          "start": 9.725,
+          "end": 10.266
+        },
+        {
+          "word": "mistakes",
+          "start": 10.266,
+          "end": 10.807
+        },
+        {
+          "word": "cannot",
+          "start": 10.807,
+          "end": 11.213
+        },
+        {
+          "word": "touch",
+          "start": 11.213,
+          "end": 11.552
+        },
+        {
+          "word": "them.",
+          "start": 11.552,
+          "end": 11.89
         }
       ],
-      "startFrame": 658
+      "startFrame": 642
     },
     {
       "id": "scene_4",
       "type": "SummaryList",
-      "narration": "With engineering muscle from every major cloud provider, Valkey has become the new industry standard. You get blazing fast in-memory caching with zero risk of surprise enterprise licensing.",
+      "narration": "Replicas keep you online when hardware crashes. Backups save your company when human error, ransomware, or schema bugs strike. Always verify and practice your point-in-time recovery before disaster happens.",
       "props": {
-        "title": "Why Valkey Wins",
+        "title": "Production Safety Rules",
         "items": [
-          "Permanent open-source protection under Linux Foundation",
-          "100% protocol compatible with all Redis SDKs",
-          "Backed by AWS, Google, and major cloud providers",
-          "Zero risk of surprise restrictive licensing fees"
+          "Replication guarantees high availability (HA)",
+          "Backups guarantee point-in-time recovery (PITR)",
+          "Store backups in an isolated, immutable account",
+          "Regularly test and practice database restores"
         ]
       },
       "audioFile": "audio/scene_4.mp3",
-      "durationSec": 11.51,
-      "durationInFrames": 345,
+      "durationSec": 12.47,
+      "durationInFrames": 374,
       "words": [
         {
-          "word": "With",
+          "word": "Replicas",
           "start": 0.05,
-          "end": 0.324
+          "end": 0.593
         },
         {
-          "word": "engineering",
-          "start": 0.324,
-          "end": 1.079
+          "word": "keep",
+          "start": 0.593,
+          "end": 0.864
         },
         {
-          "word": "muscle",
-          "start": 1.079,
-          "end": 1.491
+          "word": "you",
+          "start": 0.864,
+          "end": 1.068
         },
         {
-          "word": "from",
-          "start": 1.491,
-          "end": 1.765
+          "word": "online",
+          "start": 1.068,
+          "end": 1.475
         },
         {
-          "word": "every",
-          "start": 1.765,
-          "end": 2.108
+          "word": "when",
+          "start": 1.475,
+          "end": 1.746
         },
         {
-          "word": "major",
-          "start": 2.108,
-          "end": 2.451
+          "word": "hardware",
+          "start": 1.746,
+          "end": 2.289
         },
         {
-          "word": "cloud",
-          "start": 2.451,
-          "end": 2.794
+          "word": "crashes.",
+          "start": 2.289,
+          "end": 2.831
         },
         {
-          "word": "provider,",
-          "start": 2.794,
-          "end": 3.412
+          "word": "Backups",
+          "start": 2.831,
+          "end": 3.306
         },
         {
-          "word": "Valkey",
-          "start": 3.412,
-          "end": 3.823
+          "word": "save",
+          "start": 3.306,
+          "end": 3.577
         },
         {
-          "word": "has",
-          "start": 3.823,
-          "end": 4.029
+          "word": "your",
+          "start": 3.577,
+          "end": 3.849
         },
         {
-          "word": "become",
-          "start": 4.029,
-          "end": 4.441
+          "word": "company",
+          "start": 3.849,
+          "end": 4.324
         },
         {
-          "word": "the",
-          "start": 4.441,
-          "end": 4.647
+          "word": "when",
+          "start": 4.324,
+          "end": 4.595
         },
         {
-          "word": "new",
-          "start": 4.647,
-          "end": 4.853
+          "word": "human",
+          "start": 4.595,
+          "end": 4.934
         },
         {
-          "word": "industry",
-          "start": 4.853,
-          "end": 5.402
+          "word": "error,",
+          "start": 4.934,
+          "end": 5.341
         },
         {
-          "word": "standard.",
-          "start": 5.402,
-          "end": 6.019
+          "word": "ransomware,",
+          "start": 5.341,
+          "end": 6.087
         },
         {
-          "word": "You",
-          "start": 6.019,
-          "end": 6.225
+          "word": "or",
+          "start": 6.087,
+          "end": 6.223
         },
         {
-          "word": "get",
-          "start": 6.225,
-          "end": 6.431
+          "word": "schema",
+          "start": 6.223,
+          "end": 6.63
         },
         {
-          "word": "blazing",
-          "start": 6.431,
-          "end": 6.911
+          "word": "bugs",
+          "start": 6.63,
+          "end": 6.901
         },
         {
-          "word": "fast",
-          "start": 6.911,
-          "end": 7.185
+          "word": "strike.",
+          "start": 6.901,
+          "end": 7.376
         },
         {
-          "word": "in-memory",
-          "start": 7.185,
-          "end": 7.803
+          "word": "Always",
+          "start": 7.376,
+          "end": 7.783
         },
         {
-          "word": "caching",
-          "start": 7.803,
-          "end": 8.283
+          "word": "verify",
+          "start": 7.783,
+          "end": 8.19
         },
         {
-          "word": "with",
-          "start": 8.283,
-          "end": 8.558
+          "word": "and",
+          "start": 8.19,
+          "end": 8.394
         },
         {
-          "word": "zero",
-          "start": 8.558,
-          "end": 8.832
+          "word": "practice",
+          "start": 8.394,
+          "end": 8.936
         },
         {
-          "word": "risk",
-          "start": 8.832,
-          "end": 9.106
+          "word": "your",
+          "start": 8.936,
+          "end": 9.208
         },
         {
-          "word": "of",
-          "start": 9.106,
-          "end": 9.244
+          "word": "point-in-time",
+          "start": 9.208,
+          "end": 10.09
         },
         {
-          "word": "surprise",
-          "start": 9.244,
-          "end": 9.792
+          "word": "recovery",
+          "start": 10.09,
+          "end": 10.632
         },
         {
-          "word": "enterprise",
-          "start": 9.792,
-          "end": 10.479
+          "word": "before",
+          "start": 10.632,
+          "end": 11.039
         },
         {
-          "word": "licensing.",
-          "start": 10.479,
-          "end": 11.165
+          "word": "disaster",
+          "start": 11.039,
+          "end": 11.582
+        },
+        {
+          "word": "happens.",
+          "start": 11.582,
+          "end": 12.125
         }
       ],
-      "startFrame": 1013
+      "startFrame": 1009
     },
     {
       "id": "scene_5",
       "type": "OutroCard",
-      "narration": "Drop a like, subscribe for daily cloud breakthroughs, and follow me on Twitter at mashukjim!",
+      "narration": "Drop a like, subscribe for daily database breakthroughs, and follow me on Twitter at mashukjim!",
       "props": {
-        "title": "Time to Switch?",
-        "subtitle": "Subscribe for daily open source & cloud deep dives",
+        "title": "Never Lose Data!",
+        "subtitle": "Subscribe for daily database & backend architecture deep dives",
         "twitterHandle": "@mashukjim",
         "youtubePrompt": "Like & Subscribe"
       },
       "audioFile": "audio/scene_5.mp3",
-      "durationSec": 5.33,
-      "durationInFrames": 160,
+      "durationSec": 5.58,
+      "durationInFrames": 168,
       "words": [
         {
           "word": "Drop",
           "start": 0.05,
-          "end": 0.303
+          "end": 0.306
         },
         {
           "word": "a",
-          "start": 0.303,
-          "end": 0.366
+          "start": 0.306,
+          "end": 0.37
         },
         {
           "word": "like,",
-          "start": 0.366,
-          "end": 0.682
+          "start": 0.37,
+          "end": 0.69
         },
         {
           "word": "subscribe",
-          "start": 0.682,
-          "end": 1.25
+          "start": 0.69,
+          "end": 1.266
         },
         {
           "word": "for",
-          "start": 1.25,
-          "end": 1.44
+          "start": 1.266,
+          "end": 1.458
         },
         {
           "word": "daily",
-          "start": 1.44,
-          "end": 1.756
+          "start": 1.458,
+          "end": 1.778
         },
         {
-          "word": "cloud",
-          "start": 1.756,
-          "end": 2.072
+          "word": "database",
+          "start": 1.778,
+          "end": 2.29
         },
         {
           "word": "breakthroughs,",
-          "start": 2.072,
-          "end": 2.956
+          "start": 2.29,
+          "end": 3.186
         },
         {
           "word": "and",
-          "start": 2.956,
-          "end": 3.146
+          "start": 3.186,
+          "end": 3.378
         },
         {
           "word": "follow",
-          "start": 3.146,
-          "end": 3.525
+          "start": 3.378,
+          "end": 3.762
         },
         {
           "word": "me",
-          "start": 3.525,
-          "end": 3.651
+          "start": 3.762,
+          "end": 3.89
         },
         {
           "word": "on",
-          "start": 3.651,
-          "end": 3.778
+          "start": 3.89,
+          "end": 4.018
         },
         {
           "word": "Twitter",
-          "start": 3.778,
-          "end": 4.22
+          "start": 4.018,
+          "end": 4.466
         },
         {
           "word": "at",
-          "start": 4.22,
-          "end": 4.346
+          "start": 4.466,
+          "end": 4.594
         },
         {
           "word": "mashukjim!",
-          "start": 4.346,
-          "end": 4.978
+          "start": 4.594,
+          "end": 5.234
         }
       ],
-      "startFrame": 1358
+      "startFrame": 1383
     }
   ],
-  "totalDurationFrames": 1518,
-  "totalDurationSec": 50.6
+  "totalDurationFrames": 1551,
+  "totalDurationSec": 51.7
 }

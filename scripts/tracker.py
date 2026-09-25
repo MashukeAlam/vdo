@@ -21,6 +21,7 @@ FIELDNAMES = [
     "Watch Link",
     "Status",
     "Comment Status",
+    "Description",
     "Top Comment",
 ]
 
@@ -63,6 +64,7 @@ def record_video(
     comment_status: str = "Pending",
     comment_text: str = "",
     date_str: str = None,
+    description: str = "",
 ):
     date = date_str or datetime.now().strftime("%Y-%m-%d")
     shorts_link = f"https://www.youtube.com/shorts/{video_id}" if video_id else ""
@@ -87,6 +89,8 @@ def record_video(
                 r["Watch Link"] = watch_link
             r["Status"] = status or r.get("Status", "")
             r["Comment Status"] = comment_status or r.get("Comment Status", "")
+            if description:
+                r["Description"] = description
             if comment_text:
                 r["Top Comment"] = comment_text
             updated = True
@@ -104,8 +108,15 @@ def record_video(
             "Watch Link": watch_link,
             "Status": status,
             "Comment Status": comment_status,
+            "Description": description,
             "Top Comment": comment_text,
         })
+
+    # Ensure all records have all FIELDNAMES populated
+    for r in records:
+        for f in FIELDNAMES:
+            if f not in r:
+                r[f] = ""
 
     save_all_records(records)
     print(f"📊 Saved video record to {os.path.basename(CSV_PATH)}")

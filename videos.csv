@@ -1,106 +1,127 @@
-Date,Topic,Project File,Format,Duration (s),Video ID,Shorts Link,Watch Link,Status,Comment Status,Top Comment
-2026-09-22,What is Jev AI by TypeSafe?,projects/jev_ai.json,Shorts,46.5,QghW_wHthEs,https://www.youtube.com/shorts/QghW_wHthEs,https://youtu.be/QghW_wHthEs,Uploaded,Pending (Quota Exceeded),"💬 What are your impressions of Jev AI and local deterministic classification models?
+Date,Topic,Project File,Format,Duration (s),Video ID,Shorts Link,Watch Link,Status,Comment Status,Description,Top Comment
+2026-09-22,What is Jev AI by TypeSafe?,projects/jev_ai.json,Shorts,46.5,QghW_wHthEs,https://www.youtube.com/shorts/QghW_wHthEs,https://youtu.be/QghW_wHthEs,Uploaded,Pending (Quota Exceeded),,"💬 What are your impressions of Jev AI and local deterministic classification models?
 
 Drop a comment below with your thoughts! 👇
 
 🔔 Like & Subscribe for daily software engineering & AI deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
-2026-09-22,DeepSeek's Secret: Multi-Head Latent Attention (MLA),projects/deepseek_mla.json,Shorts,49.2,ShKkY6QAjR0,https://www.youtube.com/shorts/ShKkY6QAjR0,https://youtu.be/ShKkY6QAjR0,Uploaded,Pending (Quota Exceeded),"💬 Multi-Head Latent Attention (MLA) is DeepSeek's biggest architectural breakthrough. What other AI innovations should we cover next?
+2026-09-22,DeepSeek's Secret: Multi-Head Latent Attention (MLA),projects/deepseek_mla.json,Shorts,49.2,ShKkY6QAjR0,https://www.youtube.com/shorts/ShKkY6QAjR0,https://youtu.be/ShKkY6QAjR0,Uploaded,Pending (Quota Exceeded),,"💬 Multi-Head Latent Attention (MLA) is DeepSeek's biggest architectural breakthrough. What other AI innovations should we cover next?
 
 Drop your ideas below! 👇
 
 🔔 Like & Subscribe for daily software engineering & AI deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
-2026-09-22,BitNet b1.58: 1-Bit AI with Zero Matrix Multiplications,projects/bitnet_158.json,Shorts,47.7,psw3Yeai2o0,https://www.youtube.com/shorts/psw3Yeai2o0,https://youtu.be/psw3Yeai2o0,Uploaded,Pending (Quota Exceeded),"💬 Do you think 1-bit LLMs like BitNet b1.58 will replace standard FP16 transformer inference on edge devices?
+2026-09-22,BitNet b1.58: 1-Bit AI with Zero Matrix Multiplications,projects/bitnet_158.json,Shorts,47.7,psw3Yeai2o0,https://www.youtube.com/shorts/psw3Yeai2o0,https://youtu.be/psw3Yeai2o0,Uploaded,Pending (Quota Exceeded),,"💬 Do you think 1-bit LLMs like BitNet b1.58 will replace standard FP16 transformer inference on edge devices?
 
 Let's discuss below! 👇
 
 🔔 Like & Subscribe for daily software engineering & AI deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
-2026-09-22,DeepSeek vs Claude vs GPT for Coding,projects/coding_models_comparison.json,Shorts,52.0,GmOH3S5DxT8,https://www.youtube.com/shorts/GmOH3S5DxT8,https://youtu.be/GmOH3S5DxT8,Uploaded,Pending (Quota Exceeded),"💬 Which model is your daily driver for coding? DeepSeek V3, Claude 3.5 Sonnet, or GPT-4o?
+2026-09-22,DeepSeek vs Claude vs GPT for Coding,projects/coding_models_comparison.json,Shorts,52.0,GmOH3S5DxT8,https://www.youtube.com/shorts/GmOH3S5DxT8,https://youtu.be/GmOH3S5DxT8,Uploaded,Pending (Quota Exceeded),,"💬 Which model is your daily driver for coding? DeepSeek V3, Claude 3.5 Sonnet, or GPT-4o?
 
 Drop your vote in the comments! 👇
 
 🔔 Like & Subscribe for daily software engineering & AI deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
-2026-09-23,Why Vibecoding Ruined Web Design,projects/vibecoding_ruined_design.json,Shorts,53.5,9J6lA7vNZ_0,https://www.youtube.com/shorts/9J6lA7vNZ_0,https://youtu.be/9J6lA7vNZ_0,Uploaded,Pending (Quota Exceeded),"💬 Has vibecoding ruined web design, or does it make developers 10x faster? What's your take on AI-generated UI?
+2026-09-23,Why Vibecoding Ruined Web Design,projects/vibecoding_ruined_design.json,Shorts,53.5,9J6lA7vNZ_0,https://www.youtube.com/shorts/9J6lA7vNZ_0,https://youtu.be/9J6lA7vNZ_0,Uploaded,Pending (Quota Exceeded),,"💬 Has vibecoding ruined web design, or does it make developers 10x faster? What's your take on AI-generated UI?
 
 Share your thoughts below! 👇
 
 🔔 Like & Subscribe for daily software engineering & AI deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
-2026-09-23,Why GitOps Even Exists: The Production Drift Nightmare,projects/gitops_drift.json,Shorts,50.8,imZWzFFEsBI,https://www.youtube.com/shorts/imZWzFFEsBI,https://youtu.be/imZWzFFEsBI,Uploaded,Pending (Quota Exceeded),"💬 What's your worst 2 AM production SSH horror story? Has configuration drift ever crashed your cluster?
+2026-09-23,Why GitOps Even Exists: The Production Drift Nightmare,projects/gitops_drift.json,Shorts,50.8,imZWzFFEsBI,https://www.youtube.com/shorts/imZWzFFEsBI,https://youtu.be/imZWzFFEsBI,Uploaded,Pending (Quota Exceeded),,"💬 What's your worst 2 AM production SSH horror story? Has configuration drift ever crashed your cluster?
 
 Let me know in the comments! 👇
 
 🔔 Like & Subscribe for daily software engineering & AI deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
-2026-09-23,The N+1 Query Problem: How to Stop Killing Your Database,projects/db_query_optimization.json,Shorts,51.2,tY3GRLXJqC0,https://www.youtube.com/shorts/tY3GRLXJqC0,https://youtu.be/tY3GRLXJqC0,Uploaded,Pending (Quota Exceeded),"💬 How do you detect and fix N+1 queries in your stack? (Django prefetch, SQLAlchemy joinedload, Prisma, ActiveRecord?)
+2026-09-23,The N+1 Query Problem: How to Stop Killing Your Database,projects/db_query_optimization.json,Shorts,51.2,tY3GRLXJqC0,https://www.youtube.com/shorts/tY3GRLXJqC0,https://youtu.be/tY3GRLXJqC0,Uploaded,Pending (Quota Exceeded),,"💬 How do you detect and fix N+1 queries in your stack? (Django prefetch, SQLAlchemy joinedload, Prisma, ActiveRecord?)
 
 Drop your favorite ORM optimization tricks below! 👇
 
 🔔 Like & Subscribe for daily software engineering & AI deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
-2026-09-23,Why SQLite in Production Is Actually Genius #Shorts,C:\Projects\Others\vdo\projects\sqlite_production.json,Shorts,48.8,09sFDzoK7fU,https://www.youtube.com/shorts/09sFDzoK7fU,https://youtu.be/09sFDzoK7fU,Uploaded (public),Pending (Quota Exceeded),"💬 What are your thoughts on Why SQLite in Production Is Actually Genius?
+2026-09-23,Why SQLite in Production Is Actually Genius #Shorts,C:\Projects\Others\vdo\projects\sqlite_production.json,Shorts,48.8,09sFDzoK7fU,https://www.youtube.com/shorts/09sFDzoK7fU,https://youtu.be/09sFDzoK7fU,Uploaded (public),Pending (Quota Exceeded),,"💬 What are your thoughts on Why SQLite in Production Is Actually Genius?
 
 Drop your questions or feedback below! 👇
 
 🔔 Like & Subscribe for daily software engineering & AI deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
-2026-09-24,Jev vs Traditional ML Classifiers #Shorts,C:\Projects\Others\vdo\projects\jev_vs_ml_classifiers.json,Shorts,47.7,I2LZhhfzZ_k,https://www.youtube.com/shorts/I2LZhhfzZ_k,https://youtu.be/I2LZhhfzZ_k,Uploaded (public),Pending (Quota Exceeded),"💬 Have you tried Jev AI yet, or do you still rely on Random Forests and XGBoost for classification?
+2026-09-24,Jev vs Traditional ML Classifiers #Shorts,C:\Projects\Others\vdo\projects\jev_vs_ml_classifiers.json,Shorts,47.7,I2LZhhfzZ_k,https://www.youtube.com/shorts/I2LZhhfzZ_k,https://youtu.be/I2LZhhfzZ_k,Uploaded (public),Pending (Quota Exceeded),,"💬 Have you tried Jev AI yet, or do you still rely on Random Forests and XGBoost for classification?
 
 Drop your thoughts below! 👇
 
 🔔 Like & Subscribe for daily software engineering & AI deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
-2026-09-24,How to Shrink Docker Images from 1.2GB to 48MB #Shorts,C:\Projects\Others\vdo\projects\docker_image_size_reduction.json,Shorts,48.1,XFz8ovZ1MdU,https://www.youtube.com/shorts/XFz8ovZ1MdU,https://youtu.be/XFz8ovZ1MdU,Uploaded (public),Pending (Quota Exceeded),"💬 What is the average size of your production Docker images? Have you switched to Distroless or Alpine yet?
+2026-09-24,How to Shrink Docker Images from 1.2GB to 48MB #Shorts,C:\Projects\Others\vdo\projects\docker_image_size_reduction.json,Shorts,48.1,XFz8ovZ1MdU,https://www.youtube.com/shorts/XFz8ovZ1MdU,https://youtu.be/XFz8ovZ1MdU,Uploaded (public),Pending (Quota Exceeded),,"💬 What is the average size of your production Docker images? Have you switched to Distroless or Alpine yet?
 
 Drop your container optimization tips below! 👇
 
 🔔 Like & Subscribe for daily software engineering & DevOps deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
-2026-09-24,Kubernetes vs Docker Swarm: The Simple Truth #Shorts,C:\Projects\Others\vdo\projects\kubernetes_vs_docker_swarm.json,Shorts,46.9,BHYOz4G4K1w,https://www.youtube.com/shorts/BHYOz4G4K1w,https://youtu.be/BHYOz4G4K1w,Uploaded (public),Pending (Quota Exceeded),"💬 Do you run Kubernetes in production, or is Docker Swarm (or Nomad) enough for your workloads?
+2026-09-24,Kubernetes vs Docker Swarm: The Simple Truth #Shorts,C:\Projects\Others\vdo\projects\kubernetes_vs_docker_swarm.json,Shorts,46.9,BHYOz4G4K1w,https://www.youtube.com/shorts/BHYOz4G4K1w,https://youtu.be/BHYOz4G4K1w,Uploaded (public),Pending (Quota Exceeded),,"💬 Do you run Kubernetes in production, or is Docker Swarm (or Nomad) enough for your workloads?
 
 Let's settle the debate in the comments! 👇
 
 🔔 Like & Subscribe for daily software engineering & DevOps deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
-2026-09-24,Why Postgres Killed Dedicated Vector Databases #Shorts,C:\Projects\Others\vdo\projects\postgres_pgvector.json,Shorts,47.3,dcEk3tOLCtU,https://www.youtube.com/shorts/dcEk3tOLCtU,https://youtu.be/dcEk3tOLCtU,Uploaded (public),Pending (Quota Exceeded),"💬 Do you use Postgres pgvector in production, or do you prefer a dedicated vector database like Pinecone or Qdrant?
+2026-09-24,Why Postgres Killed Dedicated Vector Databases #Shorts,C:\Projects\Others\vdo\projects\postgres_pgvector.json,Shorts,47.3,dcEk3tOLCtU,https://www.youtube.com/shorts/dcEk3tOLCtU,https://youtu.be/dcEk3tOLCtU,Uploaded (public),Pending (Quota Exceeded),,"💬 Do you use Postgres pgvector in production, or do you prefer a dedicated vector database like Pinecone or Qdrant?
 
 Let's hear your architecture setup below! 👇
 
 🔔 Like & Subscribe for daily software engineering & AI deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
-2026-09-25,Why Amazon Ditched Microservices for a Monolith #Shorts,C:\Projects\Others\vdo\projects\amazon_prime_monolith.json,Shorts,48.1,2nCggtZPCgE,https://www.youtube.com/shorts/2nCggtZPCgE,https://youtu.be/2nCggtZPCgE,Uploaded (public),Pending (Quota Exceeded),"💬 Does your team use microservices or a monolithic architecture? Did Amazon Prime Video make the right move?
+2026-09-25,Why Amazon Ditched Microservices for a Monolith #Shorts,C:\Projects\Others\vdo\projects\amazon_prime_monolith.json,Shorts,48.1,2nCggtZPCgE,https://www.youtube.com/shorts/2nCggtZPCgE,https://youtu.be/2nCggtZPCgE,Uploaded (public),Pending (Quota Exceeded),,"💬 Does your team use microservices or a monolithic architecture? Did Amazon Prime Video make the right move?
 
 Drop your thoughts in the comments! 👇
 
 🔔 Like & Subscribe for daily software engineering & system design deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
-2026-09-25,Stop Using UUIDv4: Why UUIDv7 Is Taking Over #Shorts,C:\Projects\Others\vdo\projects\uuidv7_vs_uuidv4.json,Shorts,45.8,jw0cEdxxMp4,https://www.youtube.com/shorts/jw0cEdxxMp4,https://youtu.be/jw0cEdxxMp4,Uploaded (public),Pending (Quota Exceeded),"💬 Have you made the switch to UUIDv7 or ULID in your databases yet, or are you still using UUIDv4 or auto-incrementing integers?
+2026-09-25,Stop Using UUIDv4: Why UUIDv7 Is Taking Over #Shorts,C:\Projects\Others\vdo\projects\uuidv7_vs_uuidv4.json,Shorts,45.8,jw0cEdxxMp4,https://www.youtube.com/shorts/jw0cEdxxMp4,https://youtu.be/jw0cEdxxMp4,Uploaded (public),Pending (Quota Exceeded),,"💬 Have you made the switch to UUIDv7 or ULID in your databases yet, or are you still using UUIDv4 or auto-incrementing integers?
 
 Drop your database schema preferences below! 👇
 
 🔔 Like & Subscribe for daily software engineering & database deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
-2026-09-25,Why Redis Is Being Replaced: The Valkey Revolution #Shorts,C:\Projects\Others\vdo\projects\valkey_vs_redis.json,Shorts,46.9,Y55agRkw3ME,https://www.youtube.com/shorts/Y55agRkw3ME,https://youtu.be/Y55agRkw3ME,Uploaded (public),Pending (Quota Exceeded),"💬 Have you migrated from Redis to Valkey (or Dragonfly) yet, or are you staying on Redis?
+2026-09-25,Why Redis Is Being Replaced: The Valkey Revolution #Shorts,C:\Projects\Others\vdo\projects\valkey_vs_redis.json,Shorts,46.9,Y55agRkw3ME,https://www.youtube.com/shorts/Y55agRkw3ME,https://youtu.be/Y55agRkw3ME,Uploaded (public),Pending (Quota Exceeded),,"💬 Have you migrated from Redis to Valkey (or Dragonfly) yet, or are you staying on Redis?
 
 Let us know in the comments below! 👇
 
 🔔 Like & Subscribe for daily software engineering & open source deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-09-25,Why Database Replication Is NOT a Backup #Shorts,C:\Projects\Others\vdo\projects\replication_vs_backup.json,Shorts,50.0,DtyA-va3VRA,https://www.youtube.com/shorts/DtyA-va3VRA,https://youtu.be/DtyA-va3VRA,Uploaded (public),Pending (Quota Exceeded),"Why Database Replication Is NOT a Backup
+
+In this video, we explore Why Database Replication Is NOT a Backup.
+
+📌 Key Highlights:
+• Thinking your database read replicas protect you from catastrophic data loss? Here is the ...
+• A replica has one job: copy whatever happens on the primary as fast as possible. It never ...
+• That is why replication is strictly for high availability and failover, while backups are ...
+• Replicas keep you online when hardware crashes. Backups save your company when human error...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 Has an accidental DELETE or DROP query ever triggered disaster recovery in your company? How often do you test your database backups?
+
+Share your war stories below! 👇
+
+🔔 Like & Subscribe for daily software engineering & database deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
