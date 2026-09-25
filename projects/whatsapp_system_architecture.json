@@ -1,0 +1,119 @@
+{
+  "title": "WhatsApp System Architecture: How 32 Engineers Scaled to Billions",
+  "aspectRatio": "9:16",
+  "theme": "terminal-matrix",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "comment": "💬 What is your favorite part of WhatsApp's architecture? (The Erlang BEAM actor model, FreeBSD 2.8M socket tuning, or Store & Forward?)\n\nDrop your thoughts in the comments below! 👇\n\n🔔 Like & Subscribe for daily software engineering & system design deep dives!\n🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)\n💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "How did thirty-two engineers scale WhatsApp to billions of messages with zero downtime? Here is the legendary architecture behind it.",
+      "props": {
+        "title": "WhatsApp Architecture",
+        "subtitle": "How 32 engineers scaled to billions of messages with Erlang",
+        "badge": "SYSTEM DESIGN LEGEND",
+        "tags": ["WhatsApp", "SystemDesign", "Erlang", "Backend", "Architecture"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "TerminalSplit",
+      "narration": "WhatsApp modified the FreeBSD kernel to eliminate socket bottlenecks, achieving an astonishing two point eight million concurrent live TCP connections on a single physical server.",
+      "props": {
+        "title": "2.8M SOCKET TUNING",
+        "badge": "FREEBSD C10M BENCHMARK",
+        "highlightWord": "SOCKET",
+        "underlineColor": "#10b981",
+        "leftPane": {
+          "title": "Standard Linux Defaults",
+          "lines": [
+            { "lineNum": "1", "text": "fs.file-max = 65536", "type": "drift" },
+            { "lineNum": "2", "text": "net.ipv4.tcp_max_syn_backlog = 1024", "type": "drift" },
+            { "lineNum": "!", "text": "ERROR: Too many open files", "type": "remove" },
+            { "lineNum": "!", "text": "Limit: ~50k connections/box", "type": "drift" }
+          ],
+          "caption": "Default Kernel Limits",
+          "stickFigure": {
+            "pose": "confused",
+            "label": "Thread Exhaustion & OOM"
+          }
+        },
+        "rightPane": {
+          "title": "WhatsApp FreeBSD Tuned",
+          "lines": [
+            { "lineNum": "1", "text": "kern.ipc.maxsockets = 3000000", "type": "command" },
+            { "lineNum": "2", "text": "net.inet.tcp.sendspace = 16384", "type": "command" },
+            { "lineNum": "✓", "text": "TCP Sockets: 2,800,000 live", "type": "command" },
+            { "lineNum": "✓", "text": "RAM Usage: ~2.5 KB per socket", "type": "command" }
+          ],
+          "caption": "Optimized Bare-Metal Kernel",
+          "stickFigure": {
+            "pose": "standing",
+            "label": "2.8 Million Concurrency"
+          }
+        },
+        "bottomText": "2.8 MILLION CONCURRENT CONNECTIONS PER BOX",
+        "bottomSubtext": "Customized FreeBSD socket buffers and zero-copy packet routing."
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "They chose Erlang and the BEAM virtual machine. Instead of heavy OS threads, Erlang spawns lightweight actors taking only three hundred bytes of memory, mapping each user to an isolated process.",
+      "props": {
+        "title": "The Erlang Actor Model",
+        "activeStepIndex": 1,
+        "steps": [
+          {
+            "title": "Client Connection",
+            "desc": "Persistent TLS socket via custom binary XMPP"
+          },
+          {
+            "title": "BEAM Actor",
+            "desc": "Lightweight Erlang process (<300 bytes RAM)"
+          },
+          {
+            "title": "Mnesia In-Memory",
+            "desc": "Instant message routing via RAM"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "ComparisonCard",
+      "narration": "Unlike traditional apps storing every chat in giant databases, WhatsApp uses store-and-forward. Once a message is delivered, it is permanently deleted from server disks, slashing storage costs to near zero.",
+      "props": {
+        "title": "Traditional Chat vs WhatsApp",
+        "leftTitle": "Traditional Chat Apps",
+        "leftPoints": [
+          "Heavy relational database clusters",
+          "Chat history stored permanently on server",
+          "High disk I/O and expensive replication",
+          "Massive attack surface for database breaches"
+        ],
+        "rightTitle": "WhatsApp Store & Forward",
+        "rightPoints": [
+          "Zero server-side message history storage",
+          "Messages deleted immediately upon delivery (✓✓)",
+          "Mnesia in-memory routing tables",
+          "End-to-end encrypted with Signal protocol"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily software architecture breakthroughs, and follow me on Twitter at mashukjim!",
+      "props": {
+        "title": "Scale Smarter, Not Bigger",
+        "subtitle": "Subscribe for daily system design & backend deep dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

@@ -1,145 +1,131 @@
 {
-  "title": "Why Database Replication Is NOT a Backup",
+  "title": "WhatsApp System Architecture: How 32 Engineers Scaled to Billions",
   "aspectRatio": "9:16",
-  "theme": "incident-amber",
+  "theme": "terminal-matrix",
   "bgm": true,
   "engine": "kokoro",
   "voice": "am_adam",
-  "comment": "\ud83d\udcac Has an accidental DELETE or DROP query ever triggered disaster recovery in your company? How often do you test your database backups?\n\nShare your war stories below! \ud83d\udc47\n\n\ud83d\udd14 Like & Subscribe for daily software engineering & database deep dives!\n\ud83d\udc26 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)\n\ud83d\udcbb Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)",
+  "comment": "\ud83d\udcac What is your favorite part of WhatsApp's architecture? (The Erlang BEAM actor model, FreeBSD 2.8M socket tuning, or Store & Forward?)\n\nDrop your thoughts in the comments below! \ud83d\udc47\n\n\ud83d\udd14 Like & Subscribe for daily software engineering & system design deep dives!\n\ud83d\udc26 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)\n\ud83d\udcbb Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)",
   "scenes": [
     {
       "id": "scene_1",
       "type": "TitleCard",
-      "narration": "Thinking your database read replicas protect you from catastrophic data loss? Here is the brutal production reality: database replication is not a backup.",
+      "narration": "How did thirty-two engineers scale WhatsApp to billions of messages with zero downtime? Here is the legendary architecture behind it.",
       "props": {
-        "title": "Replication \u2260 Backup",
-        "subtitle": "Why a bad DELETE on the primary destroys every single replica",
-        "badge": "DATABASE ARCHITECTURE TRUTH",
+        "title": "WhatsApp Architecture",
+        "subtitle": "How 32 engineers scaled to billions of messages with Erlang",
+        "badge": "SYSTEM DESIGN LEGEND",
         "tags": [
-          "PostgreSQL",
-          "Databases",
-          "DevOps",
-          "SystemDesign"
+          "WhatsApp",
+          "SystemDesign",
+          "Erlang",
+          "Backend",
+          "Architecture"
         ]
       },
       "audioFile": "audio/scene_1.mp3",
-      "durationSec": 9.64,
-      "durationInFrames": 289,
+      "durationSec": 8.1,
+      "durationInFrames": 243,
       "words": [
         {
-          "word": "Thinking",
+          "word": "How",
           "start": 0.05,
-          "end": 0.61
+          "end": 0.253
         },
         {
-          "word": "your",
-          "start": 0.61,
-          "end": 0.89
+          "word": "did",
+          "start": 0.253,
+          "end": 0.455
         },
         {
-          "word": "database",
-          "start": 0.89,
-          "end": 1.45
+          "word": "thirty-two",
+          "start": 0.455,
+          "end": 1.131
         },
         {
-          "word": "read",
-          "start": 1.45,
-          "end": 1.73
+          "word": "engineers",
+          "start": 1.131,
+          "end": 1.739
         },
         {
-          "word": "replicas",
-          "start": 1.73,
-          "end": 2.289
+          "word": "scale",
+          "start": 1.739,
+          "end": 2.077
         },
         {
-          "word": "protect",
-          "start": 2.289,
-          "end": 2.779
+          "word": "WhatsApp",
+          "start": 2.077,
+          "end": 2.617
         },
         {
-          "word": "you",
-          "start": 2.779,
-          "end": 2.989
+          "word": "to",
+          "start": 2.617,
+          "end": 2.752
         },
         {
-          "word": "from",
-          "start": 2.989,
-          "end": 3.269
+          "word": "billions",
+          "start": 2.752,
+          "end": 3.293
         },
         {
-          "word": "catastrophic",
-          "start": 3.269,
-          "end": 4.109
+          "word": "of",
+          "start": 3.293,
+          "end": 3.428
         },
         {
-          "word": "data",
-          "start": 4.109,
-          "end": 4.389
+          "word": "messages",
+          "start": 3.428,
+          "end": 3.968
         },
         {
-          "word": "loss?",
-          "start": 4.389,
-          "end": 4.739
+          "word": "with",
+          "start": 3.968,
+          "end": 4.238
+        },
+        {
+          "word": "zero",
+          "start": 4.238,
+          "end": 4.509
+        },
+        {
+          "word": "downtime?",
+          "start": 4.509,
+          "end": 5.117
         },
         {
           "word": "Here",
-          "start": 4.739,
-          "end": 5.019
+          "start": 5.117,
+          "end": 5.387
         },
         {
           "word": "is",
-          "start": 5.019,
-          "end": 5.159
+          "start": 5.387,
+          "end": 5.522
         },
         {
           "word": "the",
-          "start": 5.159,
-          "end": 5.368
+          "start": 5.522,
+          "end": 5.725
         },
         {
-          "word": "brutal",
-          "start": 5.368,
-          "end": 5.788
+          "word": "legendary",
+          "start": 5.725,
+          "end": 6.333
         },
         {
-          "word": "production",
-          "start": 5.788,
-          "end": 6.488
+          "word": "architecture",
+          "start": 6.333,
+          "end": 7.143
         },
         {
-          "word": "reality:",
-          "start": 6.488,
-          "end": 7.048
+          "word": "behind",
+          "start": 7.143,
+          "end": 7.549
         },
         {
-          "word": "database",
-          "start": 7.048,
-          "end": 7.608
-        },
-        {
-          "word": "replication",
-          "start": 7.608,
-          "end": 8.378
-        },
-        {
-          "word": "is",
-          "start": 8.378,
-          "end": 8.518
-        },
-        {
-          "word": "not",
-          "start": 8.518,
-          "end": 8.727
-        },
-        {
-          "word": "a",
-          "start": 8.727,
-          "end": 8.797
-        },
-        {
-          "word": "backup.",
-          "start": 8.797,
-          "end": 9.287
+          "word": "it.",
+          "start": 7.549,
+          "end": 7.751
         }
       ],
       "startFrame": 0
@@ -147,683 +133,667 @@
     {
       "id": "scene_2",
       "type": "TerminalSplit",
-      "narration": "A replica has one job: copy whatever happens on the primary as fast as possible. It never checks whether a change was a mistake. A bad DELETE on primary replicates everywhere in milliseconds.",
+      "narration": "WhatsApp modified the FreeBSD kernel to eliminate socket bottlenecks, achieving an astonishing two point eight million concurrent live TCP connections on a single physical server.",
       "props": {
-        "title": "INSTANT DISASTER",
-        "badge": "ACCIDENTAL DELETE",
-        "highlightWord": "DISASTER",
-        "underlineColor": "#f43f5e",
+        "title": "2.8M SOCKET TUNING",
+        "badge": "FREEBSD C10M BENCHMARK",
+        "highlightWord": "SOCKET",
+        "underlineColor": "#10b981",
         "leftPane": {
-          "title": "Primary DB (Prod)",
+          "title": "Standard Linux Defaults",
           "lines": [
             {
               "lineNum": "1",
-              "text": "DELETE FROM users;",
+              "text": "fs.file-max = 65536",
               "type": "drift"
             },
             {
               "lineNum": "2",
-              "text": "COMMIT;",
+              "text": "net.ipv4.tcp_max_syn_backlog = 1024",
+              "type": "drift"
+            },
+            {
+              "lineNum": "!",
+              "text": "ERROR: Too many open files",
               "type": "remove"
             },
             {
               "lineNum": "!",
-              "text": "0 rows remaining in prod",
-              "type": "drift"
-            },
-            {
-              "lineNum": "!",
-              "text": "Forgot WHERE clause!",
+              "text": "Limit: ~50k connections/box",
               "type": "drift"
             }
           ],
-          "caption": "Accidental Root Mistake",
+          "caption": "Default Kernel Limits",
           "stickFigure": {
             "pose": "confused",
-            "label": "2 AM Fatigue"
+            "label": "Thread Exhaustion & OOM"
           }
         },
         "rightPane": {
-          "title": "Read Replica (us-east)",
+          "title": "WhatsApp FreeBSD Tuned",
           "lines": [
             {
               "lineNum": "1",
-              "text": "WAL Stream: applied DELETE",
-              "type": "drift"
-            },
-            {
-              "lineNum": "2",
-              "text": "Replication lag: 8ms",
+              "text": "kern.ipc.maxsockets = 3000000",
               "type": "command"
             },
             {
-              "lineNum": "!",
-              "text": "0 rows remaining on replica",
-              "type": "drift"
+              "lineNum": "2",
+              "text": "net.inet.tcp.sendspace = 16384",
+              "type": "command"
             },
             {
               "lineNum": "\u2713",
-              "text": "Faithfully destroyed too",
-              "type": "remove"
+              "text": "TCP Sockets: 2,800,000 live",
+              "type": "command"
+            },
+            {
+              "lineNum": "\u2713",
+              "text": "RAM Usage: ~2.5 KB per socket",
+              "type": "command"
             }
           ],
-          "caption": "Faithful Mirroring",
+          "caption": "Optimized Bare-Metal Kernel",
           "stickFigure": {
             "pose": "standing",
-            "label": "Zero Discretion"
+            "label": "2.8 Million Concurrency"
           }
         },
-        "bottomText": "REPLICAS COPY MISTAKES INSTANTLY",
-        "bottomSubtext": "A replica's job is high availability, not disaster recovery."
+        "bottomText": "2.8 MILLION CONCURRENT CONNECTIONS PER BOX",
+        "bottomSubtext": "Customized FreeBSD socket buffers and zero-copy packet routing."
       },
       "audioFile": "audio/scene_2.mp3",
-      "durationSec": 11.77,
-      "durationInFrames": 353,
+      "durationSec": 11.19,
+      "durationInFrames": 336,
       "words": [
         {
-          "word": "A",
+          "word": "WhatsApp",
           "start": 0.05,
-          "end": 0.122
+          "end": 0.607
         },
         {
-          "word": "replica",
-          "start": 0.122,
-          "end": 0.622
-        },
-        {
-          "word": "has",
-          "start": 0.622,
-          "end": 0.837
-        },
-        {
-          "word": "one",
-          "start": 0.837,
-          "end": 1.051
-        },
-        {
-          "word": "job:",
-          "start": 1.051,
-          "end": 1.337
-        },
-        {
-          "word": "copy",
-          "start": 1.337,
-          "end": 1.623
-        },
-        {
-          "word": "whatever",
-          "start": 1.623,
-          "end": 2.195
-        },
-        {
-          "word": "happens",
-          "start": 2.195,
-          "end": 2.696
-        },
-        {
-          "word": "on",
-          "start": 2.696,
-          "end": 2.839
+          "word": "modified",
+          "start": 0.607,
+          "end": 1.164
         },
         {
           "word": "the",
-          "start": 2.839,
-          "end": 3.054
+          "start": 1.164,
+          "end": 1.373
         },
         {
-          "word": "primary",
-          "start": 3.054,
-          "end": 3.554
+          "word": "FreeBSD",
+          "start": 1.373,
+          "end": 1.861
         },
         {
-          "word": "as",
-          "start": 3.554,
-          "end": 3.697
+          "word": "kernel",
+          "start": 1.861,
+          "end": 2.279
         },
         {
-          "word": "fast",
-          "start": 3.697,
-          "end": 3.983
+          "word": "to",
+          "start": 2.279,
+          "end": 2.418
         },
         {
-          "word": "as",
-          "start": 3.983,
-          "end": 4.126
+          "word": "eliminate",
+          "start": 2.418,
+          "end": 3.045
         },
         {
-          "word": "possible.",
-          "start": 4.126,
-          "end": 4.77
+          "word": "socket",
+          "start": 3.045,
+          "end": 3.463
         },
         {
-          "word": "It",
-          "start": 4.77,
-          "end": 4.913
+          "word": "bottlenecks,",
+          "start": 3.463,
+          "end": 4.298
         },
         {
-          "word": "never",
-          "start": 4.913,
-          "end": 5.27
+          "word": "achieving",
+          "start": 4.298,
+          "end": 4.925
         },
         {
-          "word": "checks",
-          "start": 5.27,
-          "end": 5.7
+          "word": "an",
+          "start": 4.925,
+          "end": 5.064
         },
         {
-          "word": "whether",
-          "start": 5.7,
-          "end": 6.2
+          "word": "astonishing",
+          "start": 5.064,
+          "end": 5.83
         },
         {
-          "word": "a",
-          "start": 6.2,
-          "end": 6.272
+          "word": "two",
+          "start": 5.83,
+          "end": 6.039
         },
         {
-          "word": "change",
-          "start": 6.272,
-          "end": 6.701
+          "word": "point",
+          "start": 6.039,
+          "end": 6.388
         },
         {
-          "word": "was",
-          "start": 6.701,
-          "end": 6.915
+          "word": "eight",
+          "start": 6.388,
+          "end": 6.736
         },
         {
-          "word": "a",
-          "start": 6.915,
-          "end": 6.987
+          "word": "million",
+          "start": 6.736,
+          "end": 7.223
         },
         {
-          "word": "mistake.",
-          "start": 6.987,
-          "end": 7.559
+          "word": "concurrent",
+          "start": 7.223,
+          "end": 7.92
         },
         {
-          "word": "A",
-          "start": 7.559,
-          "end": 7.63
+          "word": "live",
+          "start": 7.92,
+          "end": 8.198
         },
         {
-          "word": "bad",
-          "start": 7.63,
-          "end": 7.845
+          "word": "TCP",
+          "start": 8.198,
+          "end": 8.407
         },
         {
-          "word": "DELETE",
-          "start": 7.845,
-          "end": 8.274
+          "word": "connections",
+          "start": 8.407,
+          "end": 9.173
         },
         {
           "word": "on",
-          "start": 8.274,
-          "end": 8.417
+          "start": 9.173,
+          "end": 9.313
         },
         {
-          "word": "primary",
-          "start": 8.417,
-          "end": 8.918
+          "word": "a",
+          "start": 9.313,
+          "end": 9.382
         },
         {
-          "word": "replicates",
-          "start": 8.918,
-          "end": 9.633
+          "word": "single",
+          "start": 9.382,
+          "end": 9.8
         },
         {
-          "word": "everywhere",
-          "start": 9.633,
-          "end": 10.348
+          "word": "physical",
+          "start": 9.8,
+          "end": 10.357
         },
         {
-          "word": "in",
-          "start": 10.348,
-          "end": 10.491
-        },
-        {
-          "word": "milliseconds.",
-          "start": 10.491,
-          "end": 11.421
+          "word": "server.",
+          "start": 10.357,
+          "end": 10.845
         }
       ],
-      "startFrame": 289
+      "startFrame": 243
     },
     {
       "id": "scene_3",
-      "type": "ComparisonCard",
-      "narration": "That is why replication is strictly for high availability and failover, while backups are for disaster recovery. Backups live in separate, immutable storage where live database mistakes cannot touch them.",
+      "type": "ArchitectureFlow",
+      "narration": "They chose Erlang and the BEAM virtual machine. Instead of heavy OS threads, Erlang spawns lightweight actors taking only three hundred bytes of memory, mapping each user to an isolated process.",
       "props": {
-        "title": "Replication vs Backup",
-        "leftTitle": "Database Replication",
-        "leftPoints": [
-          "Built for high availability & failover",
-          "Near-zero read replica latency",
-          "Copies user errors & corruptions instantly",
-          "Cannot restore deleted production data"
-        ],
-        "rightTitle": "Independent Backups",
-        "rightPoints": [
-          "Built for disaster recovery & point-in-time restore",
-          "Isolated in separate immutable storage (S3)",
-          "Mistakes on live database cannot touch it",
-          "Protects against ransomware & human bugs"
+        "title": "The Erlang Actor Model",
+        "activeStepIndex": 1,
+        "steps": [
+          {
+            "title": "Client Connection",
+            "desc": "Persistent TLS socket via custom binary XMPP"
+          },
+          {
+            "title": "BEAM Actor",
+            "desc": "Lightweight Erlang process (<300 bytes RAM)"
+          },
+          {
+            "title": "Mnesia In-Memory",
+            "desc": "Instant message routing via RAM"
+          }
         ]
       },
       "audioFile": "audio/scene_3.mp3",
-      "durationSec": 12.24,
-      "durationInFrames": 367,
+      "durationSec": 11.92,
+      "durationInFrames": 358,
       "words": [
         {
-          "word": "That",
+          "word": "They",
           "start": 0.05,
-          "end": 0.321
+          "end": 0.331
         },
         {
-          "word": "is",
-          "start": 0.321,
-          "end": 0.456
+          "word": "chose",
+          "start": 0.331,
+          "end": 0.682
         },
         {
-          "word": "why",
-          "start": 0.456,
-          "end": 0.659
-        },
-        {
-          "word": "replication",
-          "start": 0.659,
-          "end": 1.403
-        },
-        {
-          "word": "is",
-          "start": 1.403,
-          "end": 1.538
-        },
-        {
-          "word": "strictly",
-          "start": 1.538,
-          "end": 2.08
-        },
-        {
-          "word": "for",
-          "start": 2.08,
-          "end": 2.283
-        },
-        {
-          "word": "high",
-          "start": 2.283,
-          "end": 2.553
-        },
-        {
-          "word": "availability",
-          "start": 2.553,
-          "end": 3.365
+          "word": "Erlang",
+          "start": 0.682,
+          "end": 1.104
         },
         {
           "word": "and",
-          "start": 3.365,
-          "end": 3.568
+          "start": 1.104,
+          "end": 1.314
         },
         {
-          "word": "failover,",
-          "start": 3.568,
-          "end": 4.177
+          "word": "the",
+          "start": 1.314,
+          "end": 1.525
         },
         {
-          "word": "while",
-          "start": 4.177,
-          "end": 4.515
+          "word": "BEAM",
+          "start": 1.525,
+          "end": 1.806
         },
         {
-          "word": "backups",
-          "start": 4.515,
-          "end": 4.989
+          "word": "virtual",
+          "start": 1.806,
+          "end": 2.298
         },
         {
-          "word": "are",
-          "start": 4.989,
-          "end": 5.192
+          "word": "machine.",
+          "start": 2.298,
+          "end": 2.86
         },
         {
-          "word": "for",
-          "start": 5.192,
-          "end": 5.395
+          "word": "Instead",
+          "start": 2.86,
+          "end": 3.351
         },
         {
-          "word": "disaster",
-          "start": 5.395,
-          "end": 5.936
+          "word": "of",
+          "start": 3.351,
+          "end": 3.492
         },
         {
-          "word": "recovery.",
-          "start": 5.936,
-          "end": 6.545
+          "word": "heavy",
+          "start": 3.492,
+          "end": 3.843
         },
         {
-          "word": "Backups",
-          "start": 6.545,
-          "end": 7.019
+          "word": "OS",
+          "start": 3.843,
+          "end": 3.984
         },
         {
-          "word": "live",
-          "start": 7.019,
-          "end": 7.289
+          "word": "threads,",
+          "start": 3.984,
+          "end": 4.546
         },
         {
-          "word": "in",
-          "start": 7.289,
-          "end": 7.425
+          "word": "Erlang",
+          "start": 4.546,
+          "end": 4.967
         },
         {
-          "word": "separate,",
-          "start": 7.425,
-          "end": 8.034
+          "word": "spawns",
+          "start": 4.967,
+          "end": 5.389
         },
         {
-          "word": "immutable",
-          "start": 8.034,
-          "end": 8.642
+          "word": "lightweight",
+          "start": 5.389,
+          "end": 6.161
         },
         {
-          "word": "storage",
-          "start": 8.642,
-          "end": 9.116
+          "word": "actors",
+          "start": 6.161,
+          "end": 6.583
         },
         {
-          "word": "where",
-          "start": 9.116,
-          "end": 9.454
+          "word": "taking",
+          "start": 6.583,
+          "end": 7.004
         },
         {
-          "word": "live",
-          "start": 9.454,
-          "end": 9.725
+          "word": "only",
+          "start": 7.004,
+          "end": 7.285
         },
         {
-          "word": "database",
-          "start": 9.725,
-          "end": 10.266
+          "word": "three",
+          "start": 7.285,
+          "end": 7.636
         },
         {
-          "word": "mistakes",
-          "start": 10.266,
-          "end": 10.807
+          "word": "hundred",
+          "start": 7.636,
+          "end": 8.128
         },
         {
-          "word": "cannot",
-          "start": 10.807,
-          "end": 11.213
+          "word": "bytes",
+          "start": 8.128,
+          "end": 8.479
         },
         {
-          "word": "touch",
-          "start": 11.213,
-          "end": 11.552
+          "word": "of",
+          "start": 8.479,
+          "end": 8.62
         },
         {
-          "word": "them.",
-          "start": 11.552,
-          "end": 11.89
+          "word": "memory,",
+          "start": 8.62,
+          "end": 9.111
+        },
+        {
+          "word": "mapping",
+          "start": 9.111,
+          "end": 9.603
+        },
+        {
+          "word": "each",
+          "start": 9.603,
+          "end": 9.884
+        },
+        {
+          "word": "user",
+          "start": 9.884,
+          "end": 10.165
+        },
+        {
+          "word": "to",
+          "start": 10.165,
+          "end": 10.306
+        },
+        {
+          "word": "an",
+          "start": 10.306,
+          "end": 10.446
+        },
+        {
+          "word": "isolated",
+          "start": 10.446,
+          "end": 11.008
+        },
+        {
+          "word": "process.",
+          "start": 11.008,
+          "end": 11.57
         }
       ],
-      "startFrame": 642
+      "startFrame": 579
     },
     {
       "id": "scene_4",
-      "type": "SummaryList",
-      "narration": "Replicas keep you online when hardware crashes. Backups save your company when human error, ransomware, or schema bugs strike. Always verify and practice your point-in-time recovery before disaster happens.",
+      "type": "ComparisonCard",
+      "narration": "Unlike traditional apps storing every chat in giant databases, WhatsApp uses store-and-forward. Once a message is delivered, it is permanently deleted from server disks, slashing storage costs to near zero.",
       "props": {
-        "title": "Production Safety Rules",
-        "items": [
-          "Replication guarantees high availability (HA)",
-          "Backups guarantee point-in-time recovery (PITR)",
-          "Store backups in an isolated, immutable account",
-          "Regularly test and practice database restores"
+        "title": "Traditional Chat vs WhatsApp",
+        "leftTitle": "Traditional Chat Apps",
+        "leftPoints": [
+          "Heavy relational database clusters",
+          "Chat history stored permanently on server",
+          "High disk I/O and expensive replication",
+          "Massive attack surface for database breaches"
+        ],
+        "rightTitle": "WhatsApp Store & Forward",
+        "rightPoints": [
+          "Zero server-side message history storage",
+          "Messages deleted immediately upon delivery (\u2713\u2713)",
+          "Mnesia in-memory routing tables",
+          "End-to-end encrypted with Signal protocol"
         ]
       },
       "audioFile": "audio/scene_4.mp3",
-      "durationSec": 12.47,
-      "durationInFrames": 374,
+      "durationSec": 12.67,
+      "durationInFrames": 380,
       "words": [
         {
-          "word": "Replicas",
+          "word": "Unlike",
           "start": 0.05,
-          "end": 0.593
+          "end": 0.466
         },
         {
-          "word": "keep",
-          "start": 0.593,
-          "end": 0.864
+          "word": "traditional",
+          "start": 0.466,
+          "end": 1.228
         },
         {
-          "word": "you",
-          "start": 0.864,
-          "end": 1.068
+          "word": "apps",
+          "start": 1.228,
+          "end": 1.505
         },
         {
-          "word": "online",
-          "start": 1.068,
-          "end": 1.475
+          "word": "storing",
+          "start": 1.505,
+          "end": 1.99
         },
         {
-          "word": "when",
-          "start": 1.475,
-          "end": 1.746
+          "word": "every",
+          "start": 1.99,
+          "end": 2.337
         },
         {
-          "word": "hardware",
-          "start": 1.746,
-          "end": 2.289
+          "word": "chat",
+          "start": 2.337,
+          "end": 2.614
         },
         {
-          "word": "crashes.",
-          "start": 2.289,
-          "end": 2.831
+          "word": "in",
+          "start": 2.614,
+          "end": 2.753
         },
         {
-          "word": "Backups",
-          "start": 2.831,
-          "end": 3.306
+          "word": "giant",
+          "start": 2.753,
+          "end": 3.099
         },
         {
-          "word": "save",
-          "start": 3.306,
-          "end": 3.577
+          "word": "databases,",
+          "start": 3.099,
+          "end": 3.792
         },
         {
-          "word": "your",
-          "start": 3.577,
-          "end": 3.849
+          "word": "WhatsApp",
+          "start": 3.792,
+          "end": 4.347
         },
         {
-          "word": "company",
-          "start": 3.849,
-          "end": 4.324
+          "word": "uses",
+          "start": 4.347,
+          "end": 4.624
         },
         {
-          "word": "when",
-          "start": 4.324,
-          "end": 4.595
+          "word": "store-and-forward.",
+          "start": 4.624,
+          "end": 5.871
         },
         {
-          "word": "human",
-          "start": 4.595,
-          "end": 4.934
+          "word": "Once",
+          "start": 5.871,
+          "end": 6.149
         },
         {
-          "word": "error,",
-          "start": 4.934,
-          "end": 5.341
+          "word": "a",
+          "start": 6.149,
+          "end": 6.218
         },
         {
-          "word": "ransomware,",
-          "start": 5.341,
-          "end": 6.087
+          "word": "message",
+          "start": 6.218,
+          "end": 6.703
         },
         {
-          "word": "or",
-          "start": 6.087,
-          "end": 6.223
+          "word": "is",
+          "start": 6.703,
+          "end": 6.842
         },
         {
-          "word": "schema",
-          "start": 6.223,
-          "end": 6.63
+          "word": "delivered,",
+          "start": 6.842,
+          "end": 7.535
         },
         {
-          "word": "bugs",
-          "start": 6.63,
-          "end": 6.901
+          "word": "it",
+          "start": 7.535,
+          "end": 7.673
         },
         {
-          "word": "strike.",
-          "start": 6.901,
-          "end": 7.376
+          "word": "is",
+          "start": 7.673,
+          "end": 7.812
         },
         {
-          "word": "Always",
-          "start": 7.376,
-          "end": 7.783
+          "word": "permanently",
+          "start": 7.812,
+          "end": 8.574
         },
         {
-          "word": "verify",
-          "start": 7.783,
-          "end": 8.19
+          "word": "deleted",
+          "start": 8.574,
+          "end": 9.059
         },
         {
-          "word": "and",
-          "start": 8.19,
-          "end": 8.394
+          "word": "from",
+          "start": 9.059,
+          "end": 9.337
         },
         {
-          "word": "practice",
-          "start": 8.394,
-          "end": 8.936
+          "word": "server",
+          "start": 9.337,
+          "end": 9.752
         },
         {
-          "word": "your",
-          "start": 8.936,
-          "end": 9.208
+          "word": "disks,",
+          "start": 9.752,
+          "end": 10.168
         },
         {
-          "word": "point-in-time",
-          "start": 9.208,
-          "end": 10.09
+          "word": "slashing",
+          "start": 10.168,
+          "end": 10.723
         },
         {
-          "word": "recovery",
-          "start": 10.09,
-          "end": 10.632
+          "word": "storage",
+          "start": 10.723,
+          "end": 11.208
         },
         {
-          "word": "before",
-          "start": 10.632,
-          "end": 11.039
+          "word": "costs",
+          "start": 11.208,
+          "end": 11.554
         },
         {
-          "word": "disaster",
-          "start": 11.039,
-          "end": 11.582
+          "word": "to",
+          "start": 11.554,
+          "end": 11.693
         },
         {
-          "word": "happens.",
-          "start": 11.582,
-          "end": 12.125
+          "word": "near",
+          "start": 11.693,
+          "end": 11.97
+        },
+        {
+          "word": "zero.",
+          "start": 11.97,
+          "end": 12.317
         }
       ],
-      "startFrame": 1009
+      "startFrame": 937
     },
     {
       "id": "scene_5",
       "type": "OutroCard",
-      "narration": "Drop a like, subscribe for daily database breakthroughs, and follow me on Twitter at mashukjim!",
+      "narration": "Drop a like, subscribe for daily software architecture breakthroughs, and follow me on Twitter at mashukjim!",
       "props": {
-        "title": "Never Lose Data!",
-        "subtitle": "Subscribe for daily database & backend architecture deep dives",
+        "title": "Scale Smarter, Not Bigger",
+        "subtitle": "Subscribe for daily system design & backend deep dives",
         "twitterHandle": "@mashukjim",
         "youtubePrompt": "Like & Subscribe"
       },
       "audioFile": "audio/scene_5.mp3",
-      "durationSec": 5.58,
-      "durationInFrames": 168,
+      "durationSec": 6.29,
+      "durationInFrames": 189,
       "words": [
         {
           "word": "Drop",
           "start": 0.05,
-          "end": 0.306
+          "end": 0.303
         },
         {
           "word": "a",
-          "start": 0.306,
-          "end": 0.37
+          "start": 0.303,
+          "end": 0.367
         },
         {
           "word": "like,",
-          "start": 0.37,
-          "end": 0.69
+          "start": 0.367,
+          "end": 0.683
         },
         {
           "word": "subscribe",
-          "start": 0.69,
-          "end": 1.266
+          "start": 0.683,
+          "end": 1.253
         },
         {
           "word": "for",
-          "start": 1.266,
-          "end": 1.458
+          "start": 1.253,
+          "end": 1.443
         },
         {
           "word": "daily",
-          "start": 1.458,
-          "end": 1.778
+          "start": 1.443,
+          "end": 1.759
         },
         {
-          "word": "database",
-          "start": 1.778,
-          "end": 2.29
+          "word": "software",
+          "start": 1.759,
+          "end": 2.266
+        },
+        {
+          "word": "architecture",
+          "start": 2.266,
+          "end": 3.026
         },
         {
           "word": "breakthroughs,",
-          "start": 2.29,
-          "end": 3.186
+          "start": 3.026,
+          "end": 3.912
         },
         {
           "word": "and",
-          "start": 3.186,
-          "end": 3.378
+          "start": 3.912,
+          "end": 4.102
         },
         {
           "word": "follow",
-          "start": 3.378,
-          "end": 3.762
+          "start": 4.102,
+          "end": 4.482
         },
         {
           "word": "me",
-          "start": 3.762,
-          "end": 3.89
+          "start": 4.482,
+          "end": 4.608
         },
         {
           "word": "on",
-          "start": 3.89,
-          "end": 4.018
+          "start": 4.608,
+          "end": 4.735
         },
         {
           "word": "Twitter",
-          "start": 4.018,
-          "end": 4.466
+          "start": 4.735,
+          "end": 5.178
         },
         {
           "word": "at",
-          "start": 4.466,
-          "end": 4.594
+          "start": 5.178,
+          "end": 5.305
         },
         {
           "word": "mashukjim!",
-          "start": 4.594,
-          "end": 5.234
+          "start": 5.305,
+          "end": 5.938
         }
       ],
-      "startFrame": 1383
+      "startFrame": 1317
     }
   ],
-  "totalDurationFrames": 1551,
-  "totalDurationSec": 51.7
+  "totalDurationFrames": 1506,
+  "totalDurationSec": 50.2
 }

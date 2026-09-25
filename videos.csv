@@ -125,3 +125,24 @@ Share your war stories below! 👇
 🔔 Like & Subscribe for daily software engineering & database deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-09-25,WhatsApp System Architecture: How 32 Engineers Scaled to Billions #Shorts,C:\Projects\Others\vdo\projects\whatsapp_system_architecture.json,Shorts,46.9,A2g3xBC2k7w,https://www.youtube.com/shorts/A2g3xBC2k7w,https://youtu.be/A2g3xBC2k7w,Uploaded (public),Pending (Quota Exceeded),"WhatsApp System Architecture: How 32 Engineers Scaled to Billions
+
+In this video, we explore WhatsApp System Architecture: How 32 Engineers Scaled to Billions.
+
+📌 Key Highlights:
+• How did thirty-two engineers scale WhatsApp to billions of messages with zero downtime? He...
+• WhatsApp modified the FreeBSD kernel to eliminate socket bottlenecks, achieving an astonis...
+• They chose Erlang and the BEAM virtual machine. Instead of heavy OS threads, Erlang spawns...
+• Unlike traditional apps storing every chat in giant databases, WhatsApp uses store-and-for...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What is your favorite part of WhatsApp's architecture? (The Erlang BEAM actor model, FreeBSD 2.8M socket tuning, or Store & Forward?)
+
+Drop your thoughts in the comments below! 👇
+
+🔔 Like & Subscribe for daily software engineering & system design deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
