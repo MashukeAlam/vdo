@@ -1,0 +1,119 @@
+{
+  "title": "Why Discord Switched from Go to Rust",
+  "aspectRatio": "9:16",
+  "theme": "terminal-matrix",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "comment": "💬 Have you ever hit Garbage Collection latency spikes in Go or Java? Would you rewrite a service in Rust?\n\nLet's hear your thoughts below! 👇\n\n🔔 Like & Subscribe for daily software engineering & systems deep dives!\n🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)\n💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Why did Discord rewrite their core state services from Go to Rust? The answer comes down to one fatal issue: Garbage Collection pauses.",
+      "props": {
+        "title": "Discord: Go to Rust",
+        "subtitle": "How eliminating the garbage collector crushed latency spikes",
+        "badge": "SYSTEMS PERFORMANCE",
+        "tags": ["Rust", "Golang", "Performance", "Discord", "Backend"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "TerminalSplit",
+      "narration": "Every two minutes, Go's garbage collector kicked in to scan memory. In a service holding millions of user states, this caused massive latency spikes up to two seconds.",
+      "props": {
+        "title": "THE 2-MINUTE SPIKE",
+        "badge": "GC PAUSE TELEMETRY",
+        "highlightWord": "SPIKE",
+        "underlineColor": "#f43f5e",
+        "leftPane": {
+          "title": "Go Service (Read States)",
+          "lines": [
+            { "lineNum": "1", "text": "runtime.GC(): scan 10M keys", "type": "drift" },
+            { "lineNum": "2", "text": "P99 Latency: 2,150 ms", "type": "remove" },
+            { "lineNum": "!", "text": "Spike every 120 seconds", "type": "drift" },
+            { "lineNum": "!", "text": "CPU throttle: GC threads", "type": "drift" }
+          ],
+          "caption": "Catastrophic GC Latency Spikes",
+          "stickFigure": {
+            "pose": "confused",
+            "label": "2-Second Lag Spikes"
+          }
+        },
+        "rightPane": {
+          "title": "Rust Rewrite",
+          "lines": [
+            { "lineNum": "1", "text": "Zero Garbage Collector", "type": "command" },
+            { "lineNum": "2", "text": "P99 Latency: 1.2 ms", "type": "command" },
+            { "lineNum": "✓", "text": "Flat tail latency curve", "type": "command" },
+            { "lineNum": "✓", "text": "Memory: deterministic drop", "type": "command" }
+          ],
+          "caption": "Microsecond Tail Latency",
+          "stickFigure": {
+            "pose": "standing",
+            "label": "Zero GC Pause"
+          }
+        },
+        "bottomText": "ZERO-COST MEMORY MANAGEMENT",
+        "bottomSubtext": "No garbage collection pauses, no sudden CPU thread thrashing."
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "Rust has zero garbage collection. Memory is freed deterministically when variables go out of scope using strict compiler ownership, completely flattening Discord's response latency to microseconds.",
+      "props": {
+        "title": "Deterministic Deallocation",
+        "activeStepIndex": 1,
+        "steps": [
+          {
+            "title": "Ownership Model",
+            "desc": "Single owner per resource at compile time"
+          },
+          {
+            "title": "Drop on Scope Exit",
+            "desc": "Instant memory free without background GC"
+          },
+          {
+            "title": "Predictable P99",
+            "desc": "Sub-millisecond latency under full gaming load"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "ComparisonCard",
+      "narration": "Go gave Discord fast initial velocity and simple concurrency. But Rust delivered rock-solid tail latency, ten times lower CPU usage, and zero memory spikes during peak gaming hours.",
+      "props": {
+        "title": "Go vs Rust at Scale",
+        "leftTitle": "Go Implementation",
+        "leftPoints": [
+          "Fast initial feature development",
+          "Simple goroutine concurrency model",
+          "GC pauses caused 2-second P99 spikes",
+          "Memory scanning saturated multi-core CPU"
+        ],
+        "rightTitle": "Rust Implementation",
+        "rightPoints": [
+          "Zero garbage collection pauses",
+          "Sub-2 millisecond flat tail latency",
+          "10x reduction in CPU and memory usage",
+          "Compile-time thread safety without locks"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily systems engineering breakthroughs, and follow me on Twitter at mashukjim!",
+      "props": {
+        "title": "Performance That Scales",
+        "subtitle": "Subscribe for daily systems design & Rust deep dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

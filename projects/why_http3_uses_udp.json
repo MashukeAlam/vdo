@@ -1,0 +1,92 @@
+{
+  "title": "Why HTTP/3 Ditched TCP for UDP",
+  "aspectRatio": "9:16",
+  "theme": "cloud-cyan",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "comment": "💬 Does your production infrastructure support HTTP/3 and QUIC yet? Have you noticed latency improvements on mobile?\n\nShare your experience below! 👇\n\n🔔 Like & Subscribe for daily software engineering & networking deep dives!\n🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)\n💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "For forty years, the entire web relied on TCP. So why did Google and HTTP/3 ditch TCP completely to run over UDP?",
+      "props": {
+        "title": "Why HTTP/3 Uses UDP",
+        "subtitle": "How QUIC eliminated 40 years of TCP head-of-line blocking",
+        "badge": "NETWORKING BREAKTHROUGH",
+        "tags": ["HTTP3", "QUIC", "Networking", "WebDev", "Cloud"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ArchitectureFlow",
+      "narration": "Under TCP, a connection requires a slow three-way handshake before TLS negotiation. Even worse, if a single packet drops, all multiplexed HTTP streams freeze. That is head-of-line blocking.",
+      "props": {
+        "title": "The TCP Latency Penalty",
+        "activeStepIndex": 1,
+        "steps": [
+          {
+            "title": "SYN ➔ SYN-ACK",
+            "desc": "Mandatory 3-way handshake roundtrip"
+          },
+          {
+            "title": "TLS 1.3 Handshake",
+            "desc": "Additional roundtrip to negotiate crypto keys"
+          },
+          {
+            "title": "Head-of-Line Block",
+            "desc": "1 dropped packet stalls all multiplexed streams"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ComparisonCard",
+      "narration": "QUIC solves this by moving transport into user space over UDP. Each HTTP stream is completely independent, meaning packet loss in one stream never blocks other parallel browser requests.",
+      "props": {
+        "title": "TCP vs QUIC (UDP)",
+        "leftTitle": "HTTP/2 over TCP",
+        "leftPoints": [
+          "Kernel-bound transport protocol",
+          "Head-of-line blocking on single packet loss",
+          "Multiple roundtrips to establish TLS",
+          "Connection breaks when switching Wi-Fi to 5G"
+        ],
+        "rightTitle": "HTTP/3 over QUIC (UDP)",
+        "rightPoints": [
+          "Userspace transport built on UDP",
+          "Independent streams: zero head-of-line blocking",
+          "Zero-RTT connection resumption",
+          "Seamless connection migration via Connection ID"
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "You unlock zero-roundtrip connection resumption, seamless connection migration when switching from Wi-Fi to cellular data, and dramatic speed improvements on congested mobile networks.",
+      "props": {
+        "title": "Why QUIC Wins",
+        "items": [
+          "0-RTT Resumption: Instant repeat page loads",
+          "No Head-of-Line Blocking across streams",
+          "Connection ID Survives Wi-Fi to 5G handover",
+          "Backed by Cloudflare, Google, and Meta"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily networking breakthroughs, and follow me on Twitter at mashukjim!",
+      "props": {
+        "title": "The Modern Web Stack",
+        "subtitle": "Subscribe for daily cloud & networking deep dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

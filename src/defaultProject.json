@@ -1,714 +1,675 @@
 {
-  "title": "WhatsApp System Architecture: How 32 Engineers Scaled to Billions",
+  "title": "Why Linux Replaced Epoll with io_uring",
   "aspectRatio": "9:16",
   "theme": "terminal-matrix",
   "bgm": true,
   "engine": "kokoro",
   "voice": "am_adam",
-  "comment": "\ud83d\udcac What is your favorite part of WhatsApp's architecture? (The Erlang BEAM actor model, FreeBSD 2.8M socket tuning, or Store & Forward?)\n\nDrop your thoughts in the comments below! \ud83d\udc47\n\n\ud83d\udd14 Like & Subscribe for daily software engineering & system design deep dives!\n\ud83d\udc26 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)\n\ud83d\udcbb Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)",
+  "comment": "\ud83d\udcac Have you tested io_uring in your Linux servers or database workloads? How does it compare to standard epoll?\n\nDrop your benchmark numbers below! \ud83d\udc47\n\n\ud83d\udd14 Like & Subscribe for daily software engineering & Linux kernel deep dives!\n\ud83d\udc26 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)\n\ud83d\udcbb Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)",
   "scenes": [
     {
       "id": "scene_1",
       "type": "TitleCard",
-      "narration": "How did thirty-two engineers scale WhatsApp to billions of messages with zero downtime? Here is the legendary architecture behind it.",
+      "narration": "For twenty years, epoll powered the fastest Linux servers on earth: Nginx, Redis, and Node.js. So why did Linux replace epoll with io_uring?",
       "props": {
-        "title": "WhatsApp Architecture",
-        "subtitle": "How 32 engineers scaled to billions of messages with Erlang",
-        "badge": "SYSTEM DESIGN LEGEND",
+        "title": "Epoll vs io_uring",
+        "subtitle": "How Linux achieved zero-syscall asynchronous I/O",
+        "badge": "KERNEL PERFORMANCE",
         "tags": [
-          "WhatsApp",
-          "SystemDesign",
-          "Erlang",
-          "Backend",
-          "Architecture"
+          "Linux",
+          "Kernel",
+          "Performance",
+          "IO_Uring",
+          "Backend"
         ]
       },
       "audioFile": "audio/scene_1.mp3",
-      "durationSec": 8.1,
-      "durationInFrames": 243,
+      "durationSec": 9.57,
+      "durationInFrames": 287,
       "words": [
         {
-          "word": "How",
+          "word": "For",
           "start": 0.05,
-          "end": 0.253
+          "end": 0.283
         },
         {
-          "word": "did",
-          "start": 0.253,
-          "end": 0.455
+          "word": "twenty",
+          "start": 0.283,
+          "end": 0.75
         },
         {
-          "word": "thirty-two",
-          "start": 0.455,
-          "end": 1.131
+          "word": "years,",
+          "start": 0.75,
+          "end": 1.216
         },
         {
-          "word": "engineers",
-          "start": 1.131,
-          "end": 1.739
+          "word": "epoll",
+          "start": 1.216,
+          "end": 1.605
         },
         {
-          "word": "scale",
-          "start": 1.739,
-          "end": 2.077
-        },
-        {
-          "word": "WhatsApp",
-          "start": 2.077,
-          "end": 2.617
-        },
-        {
-          "word": "to",
-          "start": 2.617,
-          "end": 2.752
-        },
-        {
-          "word": "billions",
-          "start": 2.752,
-          "end": 3.293
-        },
-        {
-          "word": "of",
-          "start": 3.293,
-          "end": 3.428
-        },
-        {
-          "word": "messages",
-          "start": 3.428,
-          "end": 3.968
-        },
-        {
-          "word": "with",
-          "start": 3.968,
-          "end": 4.238
-        },
-        {
-          "word": "zero",
-          "start": 4.238,
-          "end": 4.509
-        },
-        {
-          "word": "downtime?",
-          "start": 4.509,
-          "end": 5.117
-        },
-        {
-          "word": "Here",
-          "start": 5.117,
-          "end": 5.387
-        },
-        {
-          "word": "is",
-          "start": 5.387,
-          "end": 5.522
+          "word": "powered",
+          "start": 1.605,
+          "end": 2.149
         },
         {
           "word": "the",
-          "start": 5.522,
-          "end": 5.725
+          "start": 2.149,
+          "end": 2.382
         },
         {
-          "word": "legendary",
-          "start": 5.725,
-          "end": 6.333
+          "word": "fastest",
+          "start": 2.382,
+          "end": 2.926
         },
         {
-          "word": "architecture",
-          "start": 6.333,
-          "end": 7.143
+          "word": "Linux",
+          "start": 2.926,
+          "end": 3.315
         },
         {
-          "word": "behind",
-          "start": 7.143,
-          "end": 7.549
+          "word": "servers",
+          "start": 3.315,
+          "end": 3.859
         },
         {
-          "word": "it.",
-          "start": 7.549,
-          "end": 7.751
+          "word": "on",
+          "start": 3.859,
+          "end": 4.015
+        },
+        {
+          "word": "earth:",
+          "start": 4.015,
+          "end": 4.481
+        },
+        {
+          "word": "Nginx,",
+          "start": 4.481,
+          "end": 4.948
+        },
+        {
+          "word": "Redis,",
+          "start": 4.948,
+          "end": 5.414
+        },
+        {
+          "word": "and",
+          "start": 5.414,
+          "end": 5.647
+        },
+        {
+          "word": "Node.js.",
+          "start": 5.647,
+          "end": 6.269
+        },
+        {
+          "word": "So",
+          "start": 6.269,
+          "end": 6.425
+        },
+        {
+          "word": "why",
+          "start": 6.425,
+          "end": 6.658
+        },
+        {
+          "word": "did",
+          "start": 6.658,
+          "end": 6.891
+        },
+        {
+          "word": "Linux",
+          "start": 6.891,
+          "end": 7.28
+        },
+        {
+          "word": "replace",
+          "start": 7.28,
+          "end": 7.824
+        },
+        {
+          "word": "epoll",
+          "start": 7.824,
+          "end": 8.213
+        },
+        {
+          "word": "with",
+          "start": 8.213,
+          "end": 8.524
+        },
+        {
+          "word": "io_uring?",
+          "start": 8.524,
+          "end": 9.223
         }
       ],
       "startFrame": 0
     },
     {
       "id": "scene_2",
-      "type": "TerminalSplit",
-      "narration": "WhatsApp modified the FreeBSD kernel to eliminate socket bottlenecks, achieving an astonishing two point eight million concurrent live TCP connections on a single physical server.",
-      "props": {
-        "title": "2.8M SOCKET TUNING",
-        "badge": "FREEBSD C10M BENCHMARK",
-        "highlightWord": "SOCKET",
-        "underlineColor": "#10b981",
-        "leftPane": {
-          "title": "Standard Linux Defaults",
-          "lines": [
-            {
-              "lineNum": "1",
-              "text": "fs.file-max = 65536",
-              "type": "drift"
-            },
-            {
-              "lineNum": "2",
-              "text": "net.ipv4.tcp_max_syn_backlog = 1024",
-              "type": "drift"
-            },
-            {
-              "lineNum": "!",
-              "text": "ERROR: Too many open files",
-              "type": "remove"
-            },
-            {
-              "lineNum": "!",
-              "text": "Limit: ~50k connections/box",
-              "type": "drift"
-            }
-          ],
-          "caption": "Default Kernel Limits",
-          "stickFigure": {
-            "pose": "confused",
-            "label": "Thread Exhaustion & OOM"
-          }
-        },
-        "rightPane": {
-          "title": "WhatsApp FreeBSD Tuned",
-          "lines": [
-            {
-              "lineNum": "1",
-              "text": "kern.ipc.maxsockets = 3000000",
-              "type": "command"
-            },
-            {
-              "lineNum": "2",
-              "text": "net.inet.tcp.sendspace = 16384",
-              "type": "command"
-            },
-            {
-              "lineNum": "\u2713",
-              "text": "TCP Sockets: 2,800,000 live",
-              "type": "command"
-            },
-            {
-              "lineNum": "\u2713",
-              "text": "RAM Usage: ~2.5 KB per socket",
-              "type": "command"
-            }
-          ],
-          "caption": "Optimized Bare-Metal Kernel",
-          "stickFigure": {
-            "pose": "standing",
-            "label": "2.8 Million Concurrency"
-          }
-        },
-        "bottomText": "2.8 MILLION CONCURRENT CONNECTIONS PER BOX",
-        "bottomSubtext": "Customized FreeBSD socket buffers and zero-copy packet routing."
-      },
-      "audioFile": "audio/scene_2.mp3",
-      "durationSec": 11.19,
-      "durationInFrames": 336,
-      "words": [
-        {
-          "word": "WhatsApp",
-          "start": 0.05,
-          "end": 0.607
-        },
-        {
-          "word": "modified",
-          "start": 0.607,
-          "end": 1.164
-        },
-        {
-          "word": "the",
-          "start": 1.164,
-          "end": 1.373
-        },
-        {
-          "word": "FreeBSD",
-          "start": 1.373,
-          "end": 1.861
-        },
-        {
-          "word": "kernel",
-          "start": 1.861,
-          "end": 2.279
-        },
-        {
-          "word": "to",
-          "start": 2.279,
-          "end": 2.418
-        },
-        {
-          "word": "eliminate",
-          "start": 2.418,
-          "end": 3.045
-        },
-        {
-          "word": "socket",
-          "start": 3.045,
-          "end": 3.463
-        },
-        {
-          "word": "bottlenecks,",
-          "start": 3.463,
-          "end": 4.298
-        },
-        {
-          "word": "achieving",
-          "start": 4.298,
-          "end": 4.925
-        },
-        {
-          "word": "an",
-          "start": 4.925,
-          "end": 5.064
-        },
-        {
-          "word": "astonishing",
-          "start": 5.064,
-          "end": 5.83
-        },
-        {
-          "word": "two",
-          "start": 5.83,
-          "end": 6.039
-        },
-        {
-          "word": "point",
-          "start": 6.039,
-          "end": 6.388
-        },
-        {
-          "word": "eight",
-          "start": 6.388,
-          "end": 6.736
-        },
-        {
-          "word": "million",
-          "start": 6.736,
-          "end": 7.223
-        },
-        {
-          "word": "concurrent",
-          "start": 7.223,
-          "end": 7.92
-        },
-        {
-          "word": "live",
-          "start": 7.92,
-          "end": 8.198
-        },
-        {
-          "word": "TCP",
-          "start": 8.198,
-          "end": 8.407
-        },
-        {
-          "word": "connections",
-          "start": 8.407,
-          "end": 9.173
-        },
-        {
-          "word": "on",
-          "start": 9.173,
-          "end": 9.313
-        },
-        {
-          "word": "a",
-          "start": 9.313,
-          "end": 9.382
-        },
-        {
-          "word": "single",
-          "start": 9.382,
-          "end": 9.8
-        },
-        {
-          "word": "physical",
-          "start": 9.8,
-          "end": 10.357
-        },
-        {
-          "word": "server.",
-          "start": 10.357,
-          "end": 10.845
-        }
-      ],
-      "startFrame": 243
-    },
-    {
-      "id": "scene_3",
       "type": "ArchitectureFlow",
-      "narration": "They chose Erlang and the BEAM virtual machine. Instead of heavy OS threads, Erlang spawns lightweight actors taking only three hundred bytes of memory, mapping each user to an isolated process.",
+      "narration": "Under epoll, every read and write requires crossing between user space and kernel space. At millions of IOPS on modern NVMe drives, system call overhead consumes over fifty percent of your CPU.",
       "props": {
-        "title": "The Erlang Actor Model",
+        "title": "The Syscall Overhead Trap",
         "activeStepIndex": 1,
         "steps": [
           {
-            "title": "Client Connection",
-            "desc": "Persistent TLS socket via custom binary XMPP"
+            "title": "Context Switch",
+            "desc": "Userspace to kernel space transition"
           },
           {
-            "title": "BEAM Actor",
-            "desc": "Lightweight Erlang process (<300 bytes RAM)"
+            "title": "50% CPU Waste",
+            "desc": "Spectre/Meltdown page table isolation cost"
           },
           {
-            "title": "Mnesia In-Memory",
-            "desc": "Instant message routing via RAM"
+            "title": "NVMe Starvation",
+            "desc": "Fast hardware throttled by kernel overhead"
           }
         ]
       },
-      "audioFile": "audio/scene_3.mp3",
-      "durationSec": 11.92,
-      "durationInFrames": 358,
+      "audioFile": "audio/scene_2.mp3",
+      "durationSec": 12.52,
+      "durationInFrames": 376,
       "words": [
         {
-          "word": "They",
+          "word": "Under",
           "start": 0.05,
-          "end": 0.331
+          "end": 0.424
         },
         {
-          "word": "chose",
-          "start": 0.331,
-          "end": 0.682
-        },
-        {
-          "word": "Erlang",
-          "start": 0.682,
-          "end": 1.104
-        },
-        {
-          "word": "and",
-          "start": 1.104,
-          "end": 1.314
-        },
-        {
-          "word": "the",
-          "start": 1.314,
-          "end": 1.525
-        },
-        {
-          "word": "BEAM",
-          "start": 1.525,
-          "end": 1.806
-        },
-        {
-          "word": "virtual",
-          "start": 1.806,
-          "end": 2.298
-        },
-        {
-          "word": "machine.",
-          "start": 2.298,
-          "end": 2.86
-        },
-        {
-          "word": "Instead",
-          "start": 2.86,
-          "end": 3.351
-        },
-        {
-          "word": "of",
-          "start": 3.351,
-          "end": 3.492
-        },
-        {
-          "word": "heavy",
-          "start": 3.492,
-          "end": 3.843
-        },
-        {
-          "word": "OS",
-          "start": 3.843,
-          "end": 3.984
-        },
-        {
-          "word": "threads,",
-          "start": 3.984,
-          "end": 4.546
-        },
-        {
-          "word": "Erlang",
-          "start": 4.546,
-          "end": 4.967
-        },
-        {
-          "word": "spawns",
-          "start": 4.967,
-          "end": 5.389
-        },
-        {
-          "word": "lightweight",
-          "start": 5.389,
-          "end": 6.161
-        },
-        {
-          "word": "actors",
-          "start": 6.161,
-          "end": 6.583
-        },
-        {
-          "word": "taking",
-          "start": 6.583,
-          "end": 7.004
-        },
-        {
-          "word": "only",
-          "start": 7.004,
-          "end": 7.285
-        },
-        {
-          "word": "three",
-          "start": 7.285,
-          "end": 7.636
-        },
-        {
-          "word": "hundred",
-          "start": 7.636,
-          "end": 8.128
-        },
-        {
-          "word": "bytes",
-          "start": 8.128,
-          "end": 8.479
-        },
-        {
-          "word": "of",
-          "start": 8.479,
-          "end": 8.62
-        },
-        {
-          "word": "memory,",
-          "start": 8.62,
-          "end": 9.111
-        },
-        {
-          "word": "mapping",
-          "start": 9.111,
-          "end": 9.603
-        },
-        {
-          "word": "each",
-          "start": 9.603,
-          "end": 9.884
-        },
-        {
-          "word": "user",
-          "start": 9.884,
-          "end": 10.165
-        },
-        {
-          "word": "to",
-          "start": 10.165,
-          "end": 10.306
-        },
-        {
-          "word": "an",
-          "start": 10.306,
-          "end": 10.446
-        },
-        {
-          "word": "isolated",
-          "start": 10.446,
-          "end": 11.008
-        },
-        {
-          "word": "process.",
-          "start": 11.008,
-          "end": 11.57
-        }
-      ],
-      "startFrame": 579
-    },
-    {
-      "id": "scene_4",
-      "type": "ComparisonCard",
-      "narration": "Unlike traditional apps storing every chat in giant databases, WhatsApp uses store-and-forward. Once a message is delivered, it is permanently deleted from server disks, slashing storage costs to near zero.",
-      "props": {
-        "title": "Traditional Chat vs WhatsApp",
-        "leftTitle": "Traditional Chat Apps",
-        "leftPoints": [
-          "Heavy relational database clusters",
-          "Chat history stored permanently on server",
-          "High disk I/O and expensive replication",
-          "Massive attack surface for database breaches"
-        ],
-        "rightTitle": "WhatsApp Store & Forward",
-        "rightPoints": [
-          "Zero server-side message history storage",
-          "Messages deleted immediately upon delivery (\u2713\u2713)",
-          "Mnesia in-memory routing tables",
-          "End-to-end encrypted with Signal protocol"
-        ]
-      },
-      "audioFile": "audio/scene_4.mp3",
-      "durationSec": 12.67,
-      "durationInFrames": 380,
-      "words": [
-        {
-          "word": "Unlike",
-          "start": 0.05,
-          "end": 0.466
-        },
-        {
-          "word": "traditional",
-          "start": 0.466,
-          "end": 1.228
-        },
-        {
-          "word": "apps",
-          "start": 1.228,
-          "end": 1.505
-        },
-        {
-          "word": "storing",
-          "start": 1.505,
-          "end": 1.99
+          "word": "epoll,",
+          "start": 0.424,
+          "end": 0.873
         },
         {
           "word": "every",
-          "start": 1.99,
-          "end": 2.337
+          "start": 0.873,
+          "end": 1.247
         },
         {
-          "word": "chat",
-          "start": 2.337,
-          "end": 2.614
+          "word": "read",
+          "start": 1.247,
+          "end": 1.546
+        },
+        {
+          "word": "and",
+          "start": 1.546,
+          "end": 1.77
+        },
+        {
+          "word": "write",
+          "start": 1.77,
+          "end": 2.144
+        },
+        {
+          "word": "requires",
+          "start": 2.144,
+          "end": 2.743
+        },
+        {
+          "word": "crossing",
+          "start": 2.743,
+          "end": 3.341
+        },
+        {
+          "word": "between",
+          "start": 3.341,
+          "end": 3.865
+        },
+        {
+          "word": "user",
+          "start": 3.865,
+          "end": 4.164
+        },
+        {
+          "word": "space",
+          "start": 4.164,
+          "end": 4.538
+        },
+        {
+          "word": "and",
+          "start": 4.538,
+          "end": 4.762
+        },
+        {
+          "word": "kernel",
+          "start": 4.762,
+          "end": 5.211
+        },
+        {
+          "word": "space.",
+          "start": 5.211,
+          "end": 5.66
+        },
+        {
+          "word": "At",
+          "start": 5.66,
+          "end": 5.809
+        },
+        {
+          "word": "millions",
+          "start": 5.809,
+          "end": 6.408
+        },
+        {
+          "word": "of",
+          "start": 6.408,
+          "end": 6.557
+        },
+        {
+          "word": "IOPS",
+          "start": 6.557,
+          "end": 6.857
+        },
+        {
+          "word": "on",
+          "start": 6.857,
+          "end": 7.006
+        },
+        {
+          "word": "modern",
+          "start": 7.006,
+          "end": 7.455
+        },
+        {
+          "word": "NVMe",
+          "start": 7.455,
+          "end": 7.754
+        },
+        {
+          "word": "drives,",
+          "start": 7.754,
+          "end": 8.278
+        },
+        {
+          "word": "system",
+          "start": 8.278,
+          "end": 8.727
+        },
+        {
+          "word": "call",
+          "start": 8.727,
+          "end": 9.026
+        },
+        {
+          "word": "overhead",
+          "start": 9.026,
+          "end": 9.624
+        },
+        {
+          "word": "consumes",
+          "start": 9.624,
+          "end": 10.223
+        },
+        {
+          "word": "over",
+          "start": 10.223,
+          "end": 10.522
+        },
+        {
+          "word": "fifty",
+          "start": 10.522,
+          "end": 10.896
+        },
+        {
+          "word": "percent",
+          "start": 10.896,
+          "end": 11.419
+        },
+        {
+          "word": "of",
+          "start": 11.419,
+          "end": 11.569
+        },
+        {
+          "word": "your",
+          "start": 11.569,
+          "end": 11.868
+        },
+        {
+          "word": "CPU.",
+          "start": 11.868,
+          "end": 12.167
+        }
+      ],
+      "startFrame": 287
+    },
+    {
+      "id": "scene_3",
+      "type": "ComparisonCard",
+      "narration": "io_uring fixes this with twin ring buffers shared directly in memory between kernel and user space. Applications submit batches of I/O events with literally zero system calls and zero context switches.",
+      "props": {
+        "title": "Epoll vs io_uring",
+        "leftTitle": "Legacy Linux epoll",
+        "leftPoints": [
+          "Requires syscalls for epoll_wait and read/write",
+          "Synchronous disk I/O stalls threads",
+          "Heavy CPU penalty from kernel context switches",
+          "Limited to network sockets, poor file support"
+        ],
+        "rightTitle": "Modern Linux io_uring",
+        "rightPoints": [
+          "Shared ring buffers: Submission & Completion Queue",
+          "Zero-syscall I/O via kernel polling thread",
+          "True asynchronous support for disk and network",
+          "Processes over 2,000,000 IOPS per core"
+        ]
+      },
+      "audioFile": "audio/scene_3.mp3",
+      "durationSec": 13.26,
+      "durationInFrames": 398,
+      "words": [
+        {
+          "word": "io_uring",
+          "start": 0.05,
+          "end": 0.652
+        },
+        {
+          "word": "fixes",
+          "start": 0.652,
+          "end": 1.028
+        },
+        {
+          "word": "this",
+          "start": 1.028,
+          "end": 1.329
+        },
+        {
+          "word": "with",
+          "start": 1.329,
+          "end": 1.63
+        },
+        {
+          "word": "twin",
+          "start": 1.63,
+          "end": 1.931
+        },
+        {
+          "word": "ring",
+          "start": 1.931,
+          "end": 2.232
+        },
+        {
+          "word": "buffers",
+          "start": 2.232,
+          "end": 2.758
+        },
+        {
+          "word": "shared",
+          "start": 2.758,
+          "end": 3.21
+        },
+        {
+          "word": "directly",
+          "start": 3.21,
+          "end": 3.811
         },
         {
           "word": "in",
-          "start": 2.614,
-          "end": 2.753
+          "start": 3.811,
+          "end": 3.962
         },
         {
-          "word": "giant",
-          "start": 2.753,
-          "end": 3.099
+          "word": "memory",
+          "start": 3.962,
+          "end": 4.413
         },
         {
-          "word": "databases,",
-          "start": 3.099,
-          "end": 3.792
+          "word": "between",
+          "start": 4.413,
+          "end": 4.94
         },
         {
-          "word": "WhatsApp",
-          "start": 3.792,
-          "end": 4.347
+          "word": "kernel",
+          "start": 4.94,
+          "end": 5.391
         },
         {
-          "word": "uses",
-          "start": 4.347,
-          "end": 4.624
+          "word": "and",
+          "start": 5.391,
+          "end": 5.617
         },
         {
-          "word": "store-and-forward.",
-          "start": 4.624,
-          "end": 5.871
+          "word": "user",
+          "start": 5.617,
+          "end": 5.918
         },
         {
-          "word": "Once",
-          "start": 5.871,
-          "end": 6.149
+          "word": "space.",
+          "start": 5.918,
+          "end": 6.369
         },
         {
-          "word": "a",
-          "start": 6.149,
-          "end": 6.218
+          "word": "Applications",
+          "start": 6.369,
+          "end": 7.272
         },
         {
-          "word": "message",
-          "start": 6.218,
-          "end": 6.703
+          "word": "submit",
+          "start": 7.272,
+          "end": 7.723
         },
         {
-          "word": "is",
-          "start": 6.703,
-          "end": 6.842
+          "word": "batches",
+          "start": 7.723,
+          "end": 8.25
         },
         {
-          "word": "delivered,",
-          "start": 6.842,
-          "end": 7.535
+          "word": "of",
+          "start": 8.25,
+          "end": 8.4
         },
         {
-          "word": "it",
-          "start": 7.535,
-          "end": 7.673
+          "word": "I/O",
+          "start": 8.4,
+          "end": 8.626
         },
         {
-          "word": "is",
-          "start": 7.673,
-          "end": 7.812
+          "word": "events",
+          "start": 8.626,
+          "end": 9.077
         },
         {
-          "word": "permanently",
-          "start": 7.812,
-          "end": 8.574
+          "word": "with",
+          "start": 9.077,
+          "end": 9.378
         },
         {
-          "word": "deleted",
-          "start": 8.574,
-          "end": 9.059
+          "word": "literally",
+          "start": 9.378,
+          "end": 10.055
         },
         {
-          "word": "from",
-          "start": 9.059,
-          "end": 9.337
+          "word": "zero",
+          "start": 10.055,
+          "end": 10.356
         },
         {
-          "word": "server",
-          "start": 9.337,
-          "end": 9.752
+          "word": "system",
+          "start": 10.356,
+          "end": 10.808
         },
         {
-          "word": "disks,",
-          "start": 9.752,
-          "end": 10.168
+          "word": "calls",
+          "start": 10.808,
+          "end": 11.184
         },
         {
-          "word": "slashing",
-          "start": 10.168,
-          "end": 10.723
+          "word": "and",
+          "start": 11.184,
+          "end": 11.409
         },
         {
-          "word": "storage",
-          "start": 10.723,
-          "end": 11.208
+          "word": "zero",
+          "start": 11.409,
+          "end": 11.71
         },
         {
-          "word": "costs",
-          "start": 11.208,
-          "end": 11.554
+          "word": "context",
+          "start": 11.71,
+          "end": 12.237
         },
         {
-          "word": "to",
-          "start": 11.554,
-          "end": 11.693
-        },
-        {
-          "word": "near",
-          "start": 11.693,
-          "end": 11.97
-        },
-        {
-          "word": "zero.",
-          "start": 11.97,
-          "end": 12.317
+          "word": "switches.",
+          "start": 12.237,
+          "end": 12.914
         }
       ],
-      "startFrame": 937
+      "startFrame": 663
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "You unlock over two million IOPS per core, true asynchronous disk and network I/O, and massive throughput gains in databases and high-frequency trading systems.",
+      "props": {
+        "title": "Why io_uring Wins",
+        "items": [
+          "Shared Memory Ring Buffers (SQ and CQ)",
+          "Zero context switches under polled mode",
+          "Unified async model for files, sockets, and timers",
+          "Adopted by Postgres, RocksDB, and QEMU"
+        ]
+      },
+      "audioFile": "audio/scene_4.mp3",
+      "durationSec": 10.11,
+      "durationInFrames": 303,
+      "words": [
+        {
+          "word": "You",
+          "start": 0.05,
+          "end": 0.263
+        },
+        {
+          "word": "unlock",
+          "start": 0.263,
+          "end": 0.688
+        },
+        {
+          "word": "over",
+          "start": 0.688,
+          "end": 0.971
+        },
+        {
+          "word": "two",
+          "start": 0.971,
+          "end": 1.184
+        },
+        {
+          "word": "million",
+          "start": 1.184,
+          "end": 1.68
+        },
+        {
+          "word": "IOPS",
+          "start": 1.68,
+          "end": 1.963
+        },
+        {
+          "word": "per",
+          "start": 1.963,
+          "end": 2.176
+        },
+        {
+          "word": "core,",
+          "start": 2.176,
+          "end": 2.53
+        },
+        {
+          "word": "true",
+          "start": 2.53,
+          "end": 2.813
+        },
+        {
+          "word": "asynchronous",
+          "start": 2.813,
+          "end": 3.663
+        },
+        {
+          "word": "disk",
+          "start": 3.663,
+          "end": 3.947
+        },
+        {
+          "word": "and",
+          "start": 3.947,
+          "end": 4.159
+        },
+        {
+          "word": "network",
+          "start": 4.159,
+          "end": 4.655
+        },
+        {
+          "word": "I/O,",
+          "start": 4.655,
+          "end": 4.939
+        },
+        {
+          "word": "and",
+          "start": 4.939,
+          "end": 5.151
+        },
+        {
+          "word": "massive",
+          "start": 5.151,
+          "end": 5.647
+        },
+        {
+          "word": "throughput",
+          "start": 5.647,
+          "end": 6.356
+        },
+        {
+          "word": "gains",
+          "start": 6.356,
+          "end": 6.71
+        },
+        {
+          "word": "in",
+          "start": 6.71,
+          "end": 6.852
+        },
+        {
+          "word": "databases",
+          "start": 6.852,
+          "end": 7.489
+        },
+        {
+          "word": "and",
+          "start": 7.489,
+          "end": 7.702
+        },
+        {
+          "word": "high-frequency",
+          "start": 7.702,
+          "end": 8.694
+        },
+        {
+          "word": "trading",
+          "start": 8.694,
+          "end": 9.19
+        },
+        {
+          "word": "systems.",
+          "start": 9.19,
+          "end": 9.757
+        }
+      ],
+      "startFrame": 1061
     },
     {
       "id": "scene_5",
       "type": "OutroCard",
-      "narration": "Drop a like, subscribe for daily software architecture breakthroughs, and follow me on Twitter at mashukjim!",
+      "narration": "Drop a like, subscribe for daily Linux kernel performance breakthroughs, and follow me on Twitter at mashukjim!",
       "props": {
-        "title": "Scale Smarter, Not Bigger",
-        "subtitle": "Subscribe for daily system design & backend deep dives",
+        "title": "Master Linux Internals",
+        "subtitle": "Subscribe for daily kernel & systems performance deep dives",
         "twitterHandle": "@mashukjim",
         "youtubePrompt": "Like & Subscribe"
       },
       "audioFile": "audio/scene_5.mp3",
-      "durationSec": 6.29,
-      "durationInFrames": 189,
+      "durationSec": 6.42,
+      "durationInFrames": 192,
       "words": [
         {
           "word": "Drop",
@@ -738,62 +699,67 @@
         {
           "word": "daily",
           "start": 1.443,
-          "end": 1.759
+          "end": 1.76
         },
         {
-          "word": "software",
-          "start": 1.759,
-          "end": 2.266
+          "word": "Linux",
+          "start": 1.76,
+          "end": 2.076
         },
         {
-          "word": "architecture",
-          "start": 2.266,
-          "end": 3.026
+          "word": "kernel",
+          "start": 2.076,
+          "end": 2.456
+        },
+        {
+          "word": "performance",
+          "start": 2.456,
+          "end": 3.153
         },
         {
           "word": "breakthroughs,",
-          "start": 3.026,
-          "end": 3.912
+          "start": 3.153,
+          "end": 4.04
         },
         {
           "word": "and",
-          "start": 3.912,
-          "end": 4.102
+          "start": 4.04,
+          "end": 4.23
         },
         {
           "word": "follow",
-          "start": 4.102,
-          "end": 4.482
+          "start": 4.23,
+          "end": 4.609
         },
         {
           "word": "me",
-          "start": 4.482,
-          "end": 4.608
+          "start": 4.609,
+          "end": 4.736
         },
         {
           "word": "on",
-          "start": 4.608,
-          "end": 4.735
+          "start": 4.736,
+          "end": 4.863
         },
         {
           "word": "Twitter",
-          "start": 4.735,
-          "end": 5.178
+          "start": 4.863,
+          "end": 5.306
         },
         {
           "word": "at",
-          "start": 5.178,
-          "end": 5.305
+          "start": 5.306,
+          "end": 5.433
         },
         {
           "word": "mashukjim!",
-          "start": 5.305,
-          "end": 5.938
+          "start": 5.433,
+          "end": 6.066
         }
       ],
-      "startFrame": 1317
+      "startFrame": 1364
     }
   ],
-  "totalDurationFrames": 1506,
-  "totalDurationSec": 50.2
+  "totalDurationFrames": 1556,
+  "totalDurationSec": 51.87
 }

@@ -146,3 +146,129 @@ Drop your thoughts in the comments below! 👇
 🔔 Like & Subscribe for daily software engineering & system design deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-09-28,Why Discord Switched from Go to Rust #Shorts,C:\Projects\Others\vdo\projects\discord_go_to_rust.json,Shorts,46.5,IEnJCH52xLE,https://www.youtube.com/shorts/IEnJCH52xLE,https://youtu.be/IEnJCH52xLE,Uploaded (public),Pending (Quota Exceeded),"Why Discord Switched from Go to Rust
+
+In this video, we explore Why Discord Switched from Go to Rust.
+
+📌 Key Highlights:
+• Why did Discord rewrite their core state services from Go to Rust? The answer comes down t...
+• Every two minutes, Go's garbage collector kicked in to scan memory. In a service holding m...
+• Rust has zero garbage collection. Memory is freed deterministically when variables go out ...
+• Go gave Discord fast initial velocity and simple concurrency. But Rust delivered rock-soli...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 Have you ever hit Garbage Collection latency spikes in Go or Java? Would you rewrite a service in Rust?
+
+Let's hear your thoughts below! 👇
+
+🔔 Like & Subscribe for daily software engineering & systems deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-09-28,Why HTTP/3 Ditched TCP for UDP #Shorts,C:\Projects\Others\vdo\projects\why_http3_uses_udp.json,Shorts,45.0,QOrA3rbRazs,https://www.youtube.com/shorts/QOrA3rbRazs,https://youtu.be/QOrA3rbRazs,Uploaded (public),Pending (Quota Exceeded),"Why HTTP/3 Ditched TCP for UDP
+
+In this video, we explore Why HTTP/3 Ditched TCP for UDP.
+
+📌 Key Highlights:
+• For forty years, the entire web relied on TCP. So why did Google and HTTP/3 ditch TCP comp...
+• Under TCP, a connection requires a slow three-way handshake before TLS negotiation. Even w...
+• QUIC solves this by moving transport into user space over UDP. Each HTTP stream is complet...
+• You unlock zero-roundtrip connection resumption, seamless connection migration when switch...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 Does your production infrastructure support HTTP/3 and QUIC yet? Have you noticed latency improvements on mobile?
+
+Share your experience below! 👇
+
+🔔 Like & Subscribe for daily software engineering & networking deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-09-28,Why Kafka Ditched ZooKeeper for KRaft #Shorts,C:\Projects\Others\vdo\projects\kafka_without_zookeeper.json,Shorts,46.5,dDn3zKOrE24,https://www.youtube.com/shorts/dDn3zKOrE24,https://youtu.be/dDn3zKOrE24,Uploaded (public),Pending (Quota Exceeded),"Why Kafka Ditched ZooKeeper for KRaft
+
+In this video, we explore Why Kafka Ditched ZooKeeper for KRaft.
+
+📌 Key Highlights:
+• For over a decade, running Apache Kafka meant babysitting an entirely separate cluster: Ap...
+• Originally, metadata lived in ZooKeeper while data partitions lived in Kafka. Syncing meta...
+• KRaft replaces ZooKeeper by running an event-driven Raft consensus protocol directly insid...
+• You get one single unified binary to deploy, ten times faster cluster recovery during brok...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 Have you upgraded your Kafka clusters to KRaft mode yet, or are you still maintaining ZooKeeper?
+
+Let us know in the comments below! 👇
+
+🔔 Like & Subscribe for daily software engineering & distributed systems deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-09-28,Why Bun Is 3x Faster Than Node.js #Shorts,C:\Projects\Others\vdo\projects\why_bun_is_faster_than_node.json,Shorts,44.6,d_NButMmfQE,https://www.youtube.com/shorts/d_NButMmfQE,https://youtu.be/d_NButMmfQE,Uploaded (public),Pending (Quota Exceeded),"Why Bun Is 3x Faster Than Node.js
+
+In this video, we explore Why Bun Is 3x Faster Than Node.js.
+
+📌 Key Highlights:
+• How did a solo developer build a JavaScript runtime that outperforms Node.js by three hund...
+• Node relies on Google's V8 engine and npm. Bun replaces V8 with WebKit's JavaScriptCore, r...
+• Instead of bloated HTTP middleware, Bun provides a native high-performance HTTP server API...
+• You get a blazing fast bundler, native TypeScript and JSX execution without Babel, and pac...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 Have you adopted Bun in your development workflow or production yet? How does it compare to Node or Deno?
+
+Let's hear your benchmarks below! 👇
+
+🔔 Like & Subscribe for daily software engineering & JavaScript deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-09-28,The Microservices Cascade: Why You Need Circuit Breakers #Shorts,C:\Projects\Others\vdo\projects\circuit_breaker_pattern.json,Shorts,47.3,BGfQHYr1nZs,https://www.youtube.com/shorts/BGfQHYr1nZs,https://youtu.be/BGfQHYr1nZs,Uploaded (public),Pending (Quota Exceeded),"The Microservices Cascade: Why You Need Circuit Breakers
+
+In this video, we explore The Microservices Cascade: Why You Need Circuit Breakers.
+
+📌 Key Highlights:
+• How does a single slow database query take down an entire multi-million dollar e-commerce ...
+• When a downstream payment service slows down, upstream callers keep waiting. Thread pools ...
+• The Circuit Breaker pattern stops this dead in its tracks. In Closed state, requests flow ...
+• After a cooldown timeout, the breaker tests downstream health in Half-Open state. You prev...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 Have you ever suffered a cascading microservices outage in production? Do you use resilience libraries like Resilience4j, Polly, or Envoy?
+
+Drop your war stories below! 👇
+
+🔔 Like & Subscribe for daily software engineering & distributed systems deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-09-28,Why Linux Replaced Epoll with io_uring #Shorts,C:\Projects\Others\vdo\projects\linux_io_uring.json,Shorts,48.8,Vbf0SRBgbK0,https://www.youtube.com/shorts/Vbf0SRBgbK0,https://youtu.be/Vbf0SRBgbK0,Uploaded (public),Pending (Quota Exceeded),"Why Linux Replaced Epoll with io_uring
+
+In this video, we explore Why Linux Replaced Epoll with io_uring.
+
+📌 Key Highlights:
+• For twenty years, epoll powered the fastest Linux servers on earth: Nginx, Redis, and Node...
+• Under epoll, every read and write requires crossing between user space and kernel space. A...
+• io_uring fixes this with twin ring buffers shared directly in memory between kernel and us...
+• You unlock over two million IOPS per core, true asynchronous disk and network I/O, and mas...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 Have you tested io_uring in your Linux servers or database workloads? How does it compare to standard epoll?
+
+Drop your benchmark numbers below! 👇
+
+🔔 Like & Subscribe for daily software engineering & Linux kernel deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"

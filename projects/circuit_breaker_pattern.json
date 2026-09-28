@@ -1,0 +1,92 @@
+{
+  "title": "The Microservices Cascade: Why You Need Circuit Breakers",
+  "aspectRatio": "9:16",
+  "theme": "incident-amber",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "comment": "💬 Have you ever suffered a cascading microservices outage in production? Do you use resilience libraries like Resilience4j, Polly, or Envoy?\n\nDrop your war stories below! 👇\n\n🔔 Like & Subscribe for daily software engineering & distributed systems deep dives!\n🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)\n💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "How does a single slow database query take down an entire multi-million dollar e-commerce platform? Meet the nightmare of cascading microservice failures.",
+      "props": {
+        "title": "The Cascading Outage",
+        "subtitle": "How the Circuit Breaker pattern saves distributed architectures from total collapse",
+        "badge": "RESILIENCE PATTERNS",
+        "tags": ["Microservices", "SystemDesign", "DevOps", "Resilience", "Backend"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ArchitectureFlow",
+      "narration": "When a downstream payment service slows down, upstream callers keep waiting. Thread pools exhaust, CPU spikes, and the failure cascades backwards through the gateway, crashing every frontend service.",
+      "props": {
+        "title": "The Domino Cascade",
+        "activeStepIndex": 1,
+        "steps": [
+          {
+            "title": "DB Lock Latency",
+            "desc": "Payment DB latency spikes to 15 seconds"
+          },
+          {
+            "title": "Thread Pool Saturation",
+            "desc": "Checkout service exhausts all worker threads"
+          },
+          {
+            "title": "Gateway Crash",
+            "desc": "Timeout storm brings down entire application"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ComparisonCard",
+      "narration": "The Circuit Breaker pattern stops this dead in its tracks. In Closed state, requests flow normally. When error thresholds cross fifty percent, the breaker trips Open, instantly failing fast.",
+      "props": {
+        "title": "Cascading Outage vs Circuit Breaker",
+        "leftTitle": "Without Circuit Breaker",
+        "leftPoints": [
+          "Requests queue indefinitely waiting on timeouts",
+          "Thread pools and database connections starve",
+          "Failure cascades upstream to all services",
+          "Entire platform crashes under stampede load"
+        ],
+        "rightTitle": "With Circuit Breaker",
+        "rightPoints": [
+          "Breaker trips Open when error rate > 50%",
+          "Instant fail-fast with cached or fallback data",
+          "Zero upstream thread starvation",
+          "Downstream services given breathing room to heal"
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "After a cooldown timeout, the breaker tests downstream health in Half-Open state. You prevent system-wide blackout, return graceful fallback responses, and allow failing services time to recover.",
+      "props": {
+        "title": "The 3 Circuit States",
+        "items": [
+          "CLOSED: Traffic flows normally with health metrics",
+          "OPEN: Error threshold breached, fails fast instantly",
+          "HALF-OPEN: Canary requests verify service recovery",
+          "Graceful Degradation: Return cached or mock fallbacks"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily microservice architecture deep dives, and follow me on Twitter at mashukjim!",
+      "props": {
+        "title": "Build Resilient Systems",
+        "subtitle": "Subscribe for daily architecture & cloud deep dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

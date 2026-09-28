@@ -1,0 +1,92 @@
+{
+  "title": "Why Linux Replaced Epoll with io_uring",
+  "aspectRatio": "9:16",
+  "theme": "terminal-matrix",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "comment": "💬 Have you tested io_uring in your Linux servers or database workloads? How does it compare to standard epoll?\n\nDrop your benchmark numbers below! 👇\n\n🔔 Like & Subscribe for daily software engineering & Linux kernel deep dives!\n🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)\n💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "For twenty years, epoll powered the fastest Linux servers on earth: Nginx, Redis, and Node.js. So why did Linux replace epoll with io_uring?",
+      "props": {
+        "title": "Epoll vs io_uring",
+        "subtitle": "How Linux achieved zero-syscall asynchronous I/O",
+        "badge": "KERNEL PERFORMANCE",
+        "tags": ["Linux", "Kernel", "Performance", "IO_Uring", "Backend"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ArchitectureFlow",
+      "narration": "Under epoll, every read and write requires crossing between user space and kernel space. At millions of IOPS on modern NVMe drives, system call overhead consumes over fifty percent of your CPU.",
+      "props": {
+        "title": "The Syscall Overhead Trap",
+        "activeStepIndex": 1,
+        "steps": [
+          {
+            "title": "Context Switch",
+            "desc": "Userspace to kernel space transition"
+          },
+          {
+            "title": "50% CPU Waste",
+            "desc": "Spectre/Meltdown page table isolation cost"
+          },
+          {
+            "title": "NVMe Starvation",
+            "desc": "Fast hardware throttled by kernel overhead"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ComparisonCard",
+      "narration": "io_uring fixes this with twin ring buffers shared directly in memory between kernel and user space. Applications submit batches of I/O events with literally zero system calls and zero context switches.",
+      "props": {
+        "title": "Epoll vs io_uring",
+        "leftTitle": "Legacy Linux epoll",
+        "leftPoints": [
+          "Requires syscalls for epoll_wait and read/write",
+          "Synchronous disk I/O stalls threads",
+          "Heavy CPU penalty from kernel context switches",
+          "Limited to network sockets, poor file support"
+        ],
+        "rightTitle": "Modern Linux io_uring",
+        "rightPoints": [
+          "Shared ring buffers: Submission & Completion Queue",
+          "Zero-syscall I/O via kernel polling thread",
+          "True asynchronous support for disk and network",
+          "Processes over 2,000,000 IOPS per core"
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "You unlock over two million IOPS per core, true asynchronous disk and network I/O, and massive throughput gains in databases and high-frequency trading systems.",
+      "props": {
+        "title": "Why io_uring Wins",
+        "items": [
+          "Shared Memory Ring Buffers (SQ and CQ)",
+          "Zero context switches under polled mode",
+          "Unified async model for files, sockets, and timers",
+          "Adopted by Postgres, RocksDB, and QEMU"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily Linux kernel performance breakthroughs, and follow me on Twitter at mashukjim!",
+      "props": {
+        "title": "Master Linux Internals",
+        "subtitle": "Subscribe for daily kernel & systems performance deep dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

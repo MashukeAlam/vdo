@@ -1,0 +1,92 @@
+{
+  "title": "Why Kafka Ditched ZooKeeper for KRaft",
+  "aspectRatio": "9:16",
+  "theme": "incident-amber",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "comment": "💬 Have you upgraded your Kafka clusters to KRaft mode yet, or are you still maintaining ZooKeeper?\n\nLet us know in the comments below! 👇\n\n🔔 Like & Subscribe for daily software engineering & distributed systems deep dives!\n🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)\n💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "For over a decade, running Apache Kafka meant babysitting an entirely separate cluster: Apache ZooKeeper. Here is why Kafka finally killed ZooKeeper with KRaft.",
+      "props": {
+        "title": "Kafka Without ZooKeeper",
+        "subtitle": "How the KRaft consensus protocol revolutionized event streaming",
+        "badge": "DISTRIBUTED ARCHITECTURE",
+        "tags": ["Kafka", "ZooKeeper", "KRaft", "DevOps", "DataEngineering"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ArchitectureFlow",
+      "narration": "Originally, metadata lived in ZooKeeper while data partitions lived in Kafka. Syncing metadata between two separate distributed systems caused split-brain bugs, slow controller failovers, and heavy operational debt.",
+      "props": {
+        "title": "The Dual-System Bottleneck",
+        "activeStepIndex": 1,
+        "steps": [
+          {
+            "title": "External ZooKeeper",
+            "desc": "Separate cluster managing cluster metadata"
+          },
+          {
+            "title": "Metadata Sync Lag",
+            "desc": "Controller bottleneck & split-brain risk"
+          },
+          {
+            "title": "100k Partition Ceiling",
+            "desc": "ZooKeeper watch saturation under heavy load"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ComparisonCard",
+      "narration": "KRaft replaces ZooKeeper by running an event-driven Raft consensus protocol directly inside Kafka brokers. Metadata is stored as an internal Kafka topic, enabling sub-second controller failover.",
+      "props": {
+        "title": "ZooKeeper vs KRaft Mode",
+        "leftTitle": "Legacy ZooKeeper",
+        "leftPoints": [
+          "2 separate distributed clusters to operate",
+          "Slow controller failover (minutes)",
+          "Hard ceiling on partition counts (~200k)",
+          "Complex external security & authentication"
+        ],
+        "rightTitle": "Native KRaft Mode",
+        "rightPoints": [
+          "Single unified binary for brokers & controllers",
+          "Sub-second instantaneous failover",
+          "Scales to millions of active partitions",
+          "Metadata committed to internal log topic"
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "You get one single unified binary to deploy, ten times faster cluster recovery during broker crashes, and support for millions of partitions without hitting external ZooKeeper timeouts.",
+      "props": {
+        "title": "Why KRaft Wins",
+        "items": [
+          "Zero external cluster dependencies",
+          "Sub-second active controller election",
+          "Supports 10x higher partition counts",
+          "Simplified Kubernetes deployment & GitOps"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily distributed systems breakthroughs, and follow me on Twitter at mashukjim!",
+      "props": {
+        "title": "Streamlined Streaming",
+        "subtitle": "Subscribe for daily cloud & distributed systems deep dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

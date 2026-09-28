@@ -1,0 +1,104 @@
+{
+  "title": "Why Bun Is 3x Faster Than Node.js",
+  "aspectRatio": "9:16",
+  "theme": "cyberpunk-ai",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "comment": "💬 Have you adopted Bun in your development workflow or production yet? How does it compare to Node or Deno?\n\nLet's hear your benchmarks below! 👇\n\n🔔 Like & Subscribe for daily software engineering & JavaScript deep dives!\n🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)\n💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "How did a solo developer build a JavaScript runtime that outperforms Node.js by three hundred percent? Meet Bun and its secret sauce.",
+      "props": {
+        "title": "Why Bun Is 3x Faster",
+        "subtitle": "How Zig and JavaScriptCore defeated Node.js and V8",
+        "badge": "RUNTIME BENCHMARK",
+        "tags": ["JavaScript", "Bun", "NodeJS", "TypeScript", "Performance"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "TerminalSplit",
+      "narration": "Node relies on Google's V8 engine and npm. Bun replaces V8 with WebKit's JavaScriptCore, rewritten entirely from scratch in low-level Zig for raw execution speed.",
+      "props": {
+        "title": "PACKAGE INSTALL SPEED",
+        "badge": "COLD CACHE BENCHMARK",
+        "highlightWord": "INSTALL",
+        "underlineColor": "#ec4899",
+        "leftPane": {
+          "title": "npm install (Node.js)",
+          "lines": [
+            { "lineNum": "1", "text": "npm install next react", "type": "drift" },
+            { "lineNum": "2", "text": "added 1,240 packages", "type": "normal" },
+            { "lineNum": "!", "text": "Time: 24.8 seconds", "type": "drift" },
+            { "lineNum": "!", "text": "Disk I/O: heavy extraction", "type": "drift" }
+          ],
+          "caption": "Node / npm Bottleneck",
+          "stickFigure": {
+            "pose": "confused",
+            "label": "25-Second Wait Time"
+          }
+        },
+        "rightPane": {
+          "title": "bun install",
+          "lines": [
+            { "lineNum": "1", "text": "bun add next react", "type": "command" },
+            { "lineNum": "2", "text": "installed 1,240 packages", "type": "command" },
+            { "lineNum": "✓", "text": "Time: 0.8 seconds (30x faster)", "type": "command" },
+            { "lineNum": "✓", "text": "Kernel: clonefile & copy-on-write", "type": "command" }
+          ],
+          "caption": "Sub-Second Bun Install",
+          "stickFigure": {
+            "pose": "standing",
+            "label": "Instant Installation"
+          }
+        },
+        "bottomText": "ZIG COMPILER + JAVASCRIPTCORE",
+        "bottomSubtext": "Low-level memory management and POSIX zero-copy file cloning."
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "CodeExplainer",
+      "narration": "Instead of bloated HTTP middleware, Bun provides a native high-performance HTTP server API that bypasses libuv, processing over two hundred thousand requests per second with zero-copy memory buffers.",
+      "props": {
+        "language": "typescript",
+        "filename": "server.ts",
+        "code": "Bun.serve({\n  port: 3000,\n  fetch(req) {\n    return new Response(\"Blazing fast JSON response\", {\n      headers: { \"Content-Type\": \"application/json\" }\n    });\n  }\n});\n\n// 250,000+ requests per second on bare metal!",
+        "highlightLines": [1, 3, 4],
+        "lineNotes": [
+          { "line": 1, "note": "Zero external dependencies" },
+          { "line": 3, "note": "Direct kernel socket I/O" },
+          { "line": 4, "note": "4x higher throughput than Express" }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "You get a blazing fast bundler, native TypeScript and JSX execution without Babel, and package installs that complete thirty times faster using Linux kernel copy-on-write.",
+      "props": {
+        "title": "Why Developers Choose Bun",
+        "items": [
+          "Zero-config native TypeScript and JSX execution",
+          "30x faster package installations via hardlinks",
+          "Built-in ultra-fast test runner and bundler",
+          "Drop-in Node.js API compatibility"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily modern JavaScript breakthroughs, and follow me on Twitter at mashukjim!",
+      "props": {
+        "title": "Next-Gen Web Runtimes",
+        "subtitle": "Subscribe for daily JavaScript & backend deep dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}
