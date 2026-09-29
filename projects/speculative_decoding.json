@@ -1,0 +1,92 @@
+{
+  "title": "Speculative Decoding: How AI Generates 3x Faster",
+  "aspectRatio": "9:16",
+  "theme": "cyberpunk-ai",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "comment": "💬 Have you tested speculative decoding in vLLM, Ollama, or llama.cpp yet? How much speedup did you get?\n\nShare your benchmarks below! 👇\n\n🔔 Like & Subscribe for daily software engineering & AI inference deep dives!\n🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)\n💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Why are large language models so painfully slow at generating text? Here is the secret mathematical trick that speeds them up by three hundred percent.",
+      "props": {
+        "title": "Speculative Decoding",
+        "subtitle": "How frontier models generate 3x faster with zero accuracy loss",
+        "badge": "AI INFERENCE SPEED",
+        "tags": ["AI", "LLM", "Inference", "DeepLearning", "vLLM"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ArchitectureFlow",
+      "narration": "Standard LLMs generate text token by token. Every single word requires running billions of parameters through memory. Memory bandwidth, not GPU compute, is the ultimate bottleneck.",
+      "props": {
+        "title": "The Memory Bandwidth Wall",
+        "activeStepIndex": 1,
+        "steps": [
+          {
+            "title": "Autoregressive Loop",
+            "desc": "Sequential token-by-token generation"
+          },
+          {
+            "title": "Memory Bound",
+            "desc": "Transfer 140GB weights per single token"
+          },
+          {
+            "title": "GPU Underutilization",
+            "desc": "Tensor cores idle waiting on HBM memory bus"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ComparisonCard",
+      "narration": "Speculative decoding fixes this with two models. A tiny, ultra-fast draft model quickly guesses five tokens. Then, the frontier seventy-billion parameter model validates all five in a single forward pass.",
+      "props": {
+        "title": "Sequential vs Speculative",
+        "leftTitle": "Standard Inference",
+        "leftPoints": [
+          "1 token per forward model pass",
+          "70B weights loaded for every word",
+          "Severely throttled by memory bandwidth",
+          "Average speed: ~25 tokens per second"
+        ],
+        "rightTitle": "Speculative Decoding",
+        "rightPoints": [
+          "Tiny draft model speculates 5 tokens",
+          "Target 70B verifies all 5 in parallel",
+          "100% identical mathematical output",
+          "Average speed: ~75+ tokens per second"
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "Because verification happens in parallel, correct predictions are accepted instantly. You get two to three times faster inference with zero quality degradation and identical mathematical outputs.",
+      "props": {
+        "title": "Why Speculative Decoding Wins",
+        "items": [
+          "2x to 3x higher token generation speed",
+          "Zero degradation in output quality",
+          "Identical probability distribution sampling",
+          "Supported natively in vLLM, TensorRT-LLM & llama.cpp"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily frontier AI breakthroughs, and follow me on Twitter at mashukjim!",
+      "props": {
+        "title": "Accelerate Your AI",
+        "subtitle": "Subscribe for daily AI inference & systems deep dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

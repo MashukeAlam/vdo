@@ -272,3 +272,45 @@ Drop your benchmark numbers below! 👇
 🔔 Like & Subscribe for daily software engineering & Linux kernel deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-09-29,Speculative Decoding: How AI Generates 3x Faster #Shorts,C:\Projects\Others\vdo\projects\speculative_decoding.json,Shorts,47.3,Y-wvsoYs800,https://www.youtube.com/shorts/Y-wvsoYs800,https://youtu.be/Y-wvsoYs800,Uploaded (public),Pending (Quota Exceeded),"Speculative Decoding: How AI Generates 3x Faster
+
+In this video, we explore Speculative Decoding: How AI Generates 3x Faster.
+
+📌 Key Highlights:
+• Why are large language models so painfully slow at generating text? Here is the secret mat...
+• Standard LLMs generate text token by token. Every single word requires running billions of...
+• Speculative decoding fixes this with two models. A tiny, ultra-fast draft model quickly gu...
+• Because verification happens in parallel, correct predictions are accepted instantly. You ...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 Have you tested speculative decoding in vLLM, Ollama, or llama.cpp yet? How much speedup did you get?
+
+Share your benchmarks below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI inference deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-09-29,Stop Storing JWTs in LocalStorage #Shorts,C:\Projects\Others\vdo\projects\stop_using_jwts_localstorage.json,Shorts,42.7,eEZWsyjFZsI,https://www.youtube.com/shorts/eEZWsyjFZsI,https://youtu.be/eEZWsyjFZsI,Uploaded (public),Pending (Quota Exceeded),"Stop Storing JWTs in LocalStorage
+
+In this video, we explore Stop Storing JWTs in LocalStorage.
+
+📌 Key Highlights:
+• Are you storing authentication JWT tokens inside browser local storage? Here is why securi...
+• Any third-party npm package or cross-site scripting bug can read local storage with one li...
+• Even worse, stateless JWTs cannot be revoked if compromised without a central database loo...
+• Use encrypted, HttpOnly session cookies with SameSite strict flags. If you need mobile or ...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 Where do you store authentication session tokens in your apps? (HttpOnly cookies, memory, or still localStorage?)
+
+Let's settle the security debate below! 👇
+
+🔔 Like & Subscribe for daily software engineering & web security deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
