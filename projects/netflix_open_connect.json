@@ -1,0 +1,93 @@
+{
+  "title": "How Netflix Streams 4K With Zero Buffering",
+  "aspectRatio": "9:16",
+  "theme": "cloud-cyan",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "How does Netflix stream 4K video to three hundred million users simultaneously without buffering? The secret isn't AWS.",
+      "props": {
+        "title": "How Netflix Streams 4K With Zero Buffering",
+        "subtitle": "The Architecture of Open Connect Appliances",
+        "badge": "SYSTEM DESIGN DEEP DIVE",
+        "tags": ["Netflix", "SystemDesign", "CDN", "Networking"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ArchitectureFlow",
+      "narration": "While AWS handles user authentication and search, Netflix never streams actual video from cloud data centers. Instead, they built Open Connect.",
+      "props": {
+        "title": "Netflix Streaming Pipeline",
+        "activeStepIndex": 1,
+        "steps": [
+          {
+            "title": "AWS Cloud Control",
+            "desc": "Auth, search, UI algorithms & billing"
+          },
+          {
+            "title": "Open Connect (OCA)",
+            "desc": "Custom appliances embedded inside local ISPs"
+          },
+          {
+            "title": "Predictive Nightly Push",
+            "desc": "Preloads top shows during off-peak hours"
+          },
+          {
+            "title": "Local ISP Fiber Delivery",
+            "desc": "Instant sub-millisecond 4K chunk playback"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ComparisonCard",
+      "narration": "Netflix embeds custom storage appliances directly inside local internet service providers worldwide. Video travels just a few miles over local fiber.",
+      "props": {
+        "title": "Cloud CDN vs Open Connect",
+        "leftTitle": "Standard Cloud CDN",
+        "leftPoints": [
+          "Streams cross hundreds of miles of public web",
+          "Expensive transit fees to Tier-1 carriers",
+          "High packet loss & buffering at peak hours"
+        ],
+        "rightTitle": "Netflix Open Connect",
+        "rightPoints": [
+          "2U custom servers placed inside your ISP",
+          "Video travels a few miles over local optical fiber",
+          "100+ Gbps throughput per single rack server"
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "Over ninety-five percent of Netflix traffic is served directly from your own ISP, eliminating transit delays and delivering instant 4K playback.",
+      "props": {
+        "title": "Why It Never Buffers",
+        "items": [
+          "95% of video bytes never cross the public internet",
+          "Custom FreeBSD kernel with zero-copy kTLS sendfile",
+          "Nightly AI algorithms predict and preload trending titles",
+          "Saves billions in transit costs with zero latency"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily system design breakdowns, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Build Massive Scale Systems",
+        "subtitle": "Daily Engineering & System Design Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

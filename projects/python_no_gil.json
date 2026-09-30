@@ -1,0 +1,81 @@
+{
+  "title": "Python 3.13: The Death of the GIL",
+  "aspectRatio": "9:16",
+  "theme": "terminal-matrix",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "For over thirty years, Python's Global Interpreter Lock prevented true multi-threading. But with Python 3.13, the GIL is finally dying.",
+      "props": {
+        "title": "Python 3.13: The Death of the GIL",
+        "subtitle": "True Multi-Core Concurrency Is Finally Here",
+        "badge": "PEP 703 BREAKTHROUGH",
+        "tags": ["Python", "Concurrency", "Performance", "Multi-Core"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "The GIL was created to protect Python's reference counts from race conditions. But it meant multi-threaded CPU code ran on only one single core.",
+      "props": {
+        "title": "Classic GIL vs Free-Threaded",
+        "leftTitle": "Classic Python (GIL)",
+        "leftPoints": [
+          "Only 1 thread executes bytecode at a time",
+          "CPU-heavy threads bottleneck on 1 core",
+          "Forced to use heavy multiprocessing & IPC"
+        ],
+        "rightTitle": "Python 3.13t (No GIL)",
+        "rightPoints": [
+          "True parallel threads across all CPU cores",
+          "Biased refcounting & thread-safe mimalloc",
+          "Zero process overhead & shared memory"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "CodeExplainer",
+      "narration": "In Python 3.13t, the free-threaded binary disables the lock entirely using biased reference counting. Threads now compute in true parallel.",
+      "props": {
+        "language": "python",
+        "filename": "free_threaded.py",
+        "code": "import sys, threading\n\n# Python 3.13t Free-Threaded\nprint(f\"GIL: {sys._is_gil_enabled()}\")\n\ndef heavy_work(n):\n    return sum(i * i for i in range(n))\n\n# Runs across ALL CPU cores simultaneously\nthreads = [\n    threading.Thread(target=heavy_work, args=(10_000_000,))\n    for _ in range(8)\n]\nfor t in threads: t.start()\nfor t in threads: t.join()",
+        "highlightLines": [4, 11, 14],
+        "lineNotes": [
+          { "line": 4, "note": "sys._is_gil_enabled() returns False" },
+          { "line": 11, "note": "8 threads run on 8 CPU cores at 100%" }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "AI models, data pipelines, and web servers can now share memory without serialization overhead. It is the biggest architectural upgrade in Python history.",
+      "props": {
+        "title": "Why Free-Threading Wins",
+        "items": [
+          "Linear multi-threaded CPU scaling on multicore servers",
+          "PyTorch & NumPy access shared tensors with zero copies",
+          "Eliminates slow pickle serialization between processes",
+          "Optional in 3.13, moving toward default standard"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily tech breakdowns, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Scale Python Multi-Core",
+        "subtitle": "Daily Engineering & AI Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

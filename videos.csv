@@ -314,3 +314,45 @@ Let's settle the security debate below! 👇
 🔔 Like & Subscribe for daily software engineering & web security deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-09-30,Python 3.13: The Death of the GIL #Shorts,C:\Projects\Others\vdo\projects\python_no_gil.json,Shorts,39.2,p5QEtQWtyuY,https://www.youtube.com/shorts/p5QEtQWtyuY,https://youtu.be/p5QEtQWtyuY,Uploaded (public),Pending (Quota Exceeded),"Python 3.13: The Death of the GIL
+
+In this video, we explore Python 3.13: The Death of the GIL.
+
+📌 Key Highlights:
+• For over thirty years, Python's Global Interpreter Lock prevented true multi-threading. Bu...
+• The GIL was created to protect Python's reference counts from race conditions. But it mean...
+• In Python 3.13t, the free-threaded binary disables the lock entirely using biased referenc...
+• AI models, data pipelines, and web servers can now share memory without serialization over...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on Python 3.13: The Death of the GIL?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-09-30,How Netflix Streams 4K With Zero Buffering #Shorts,C:\Projects\Others\vdo\projects\netflix_open_connect.json,Shorts,37.3,P8uZPgCynVM,https://www.youtube.com/shorts/P8uZPgCynVM,https://youtu.be/P8uZPgCynVM,Uploaded (public),Pending (Quota Exceeded),"How Netflix Streams 4K With Zero Buffering
+
+In this video, we explore How Netflix Streams 4K With Zero Buffering.
+
+📌 Key Highlights:
+• How does Netflix stream 4K video to three hundred million users simultaneously without buf...
+• While AWS handles user authentication and search, Netflix never streams actual video from ...
+• Netflix embeds custom storage appliances directly inside local internet service providers ...
+• Over ninety-five percent of Netflix traffic is served directly from your own ISP, eliminat...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on How Netflix Streams 4K With Zero Buffering?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
