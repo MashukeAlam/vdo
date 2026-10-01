@@ -1,0 +1,93 @@
+{
+  "title": "FlashAttention: The Secret to 1M Token AI",
+  "aspectRatio": "9:16",
+  "theme": "cyberpunk-ai",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "How did AI models jump from four thousand tokens to over one million tokens without running out of GPU memory? The secret is FlashAttention.",
+      "props": {
+        "title": "FlashAttention: The Secret to 1M Token AI",
+        "subtitle": "How IO-Awareness Revolutionized LLM Context",
+        "badge": "AI ACCELERATION",
+        "tags": ["AI", "Transformers", "GPU", "DeepLearning"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "MathVisualizer",
+      "narration": "Standard attention computes an N by N matrix, forcing GPUs to constantly read and write gigabytes of intermediate tensors to slow high-bandwidth memory.",
+      "props": {
+        "title": "The O(N^2) Memory Wall",
+        "formula": "\\text{Attention}(Q, K, V) = \\text{softmax}\\left(\\frac{Q K^T}{\\sqrt{d_k}}\\right) V",
+        "explanation": "Quadratic memory reads & writes saturate GPU memory bandwidth",
+        "variables": [
+          {
+            "symbol": "Q, K, V",
+            "meaning": "Queries, Keys, and Values tensors"
+          },
+          {
+            "symbol": "N^2",
+            "meaning": "Intermediate attention matrix exploding VRAM"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "FlashAttention tiles the computation into small blocks that fit entirely inside ultra-fast on-chip SRAM, computing softmax without ever writing the massive matrix to DRAM.",
+      "props": {
+        "title": "FlashAttention SRAM Pipeline",
+        "activeStepIndex": 1,
+        "steps": [
+          {
+            "title": "HBM Storage",
+            "desc": "Input tokens & weights in slow GPU DRAM"
+          },
+          {
+            "title": "Fast SRAM Tiling",
+            "desc": "Loads tiny Q, K, V blocks into on-chip cache"
+          },
+          {
+            "title": "Online Softmax",
+            "desc": "Incrementally scales attention on the fly"
+          },
+          {
+            "title": "Direct Output",
+            "desc": "Returns results with 10x fewer memory reads"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "This cuts memory access by ten times, accelerates training and inference up to five times, and powers modern long-context models like Claude and GPT.",
+      "props": {
+        "title": "Why FlashAttention Won",
+        "items": [
+          "Reduces memory complexity from O(N^2) to linear O(N)",
+          "10x reduction in memory reads between HBM and SRAM",
+          "3x to 5x faster wall-clock training & inference speed",
+          "Standard kernel across PyTorch, vLLM, and HuggingFace"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily AI breakthroughs, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Unlock Modern AI Engineering",
+        "subtitle": "Daily AI & GPU Architecture Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

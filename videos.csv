@@ -356,3 +356,45 @@ Drop your questions or feedback below! 👇
 🔔 Like & Subscribe for daily software engineering & AI deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-01,Why Uber Ditched Postgres for MySQL #Shorts,C:\Projects\Others\vdo\projects\uber_postgres_to_mysql.json,Shorts,38.5,qfxl0yy6zwM,https://www.youtube.com/shorts/qfxl0yy6zwM,https://youtu.be/qfxl0yy6zwM,Uploaded (public),Pending (Quota Exceeded),"Why Uber Ditched Postgres for MySQL
+
+In this video, we explore Why Uber Ditched Postgres for MySQL.
+
+📌 Key Highlights:
+• In 2016, Uber shocked the engineering world by migrating their core storage from PostgreSQ...
+• Postgres uses append-only MVCC. When you update a row, Postgres writes a new tuple and mus...
+• In contrast, MySQL InnoDB uses clustered indexes. Secondary indexes store the primary key,...
+• For write-heavy workloads with lots of indexes, MySQL dramatically reduced replication lag...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on Why Uber Ditched Postgres for MySQL?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-01,FlashAttention: The Secret to 1M Token AI #Shorts,C:\Projects\Others\vdo\projects\flash_attention.json,Shorts,42.3,Mcj_rNYDccs,https://www.youtube.com/shorts/Mcj_rNYDccs,https://youtu.be/Mcj_rNYDccs,Uploaded (public),Pending (Quota Exceeded),"FlashAttention: The Secret to 1M Token AI
+
+In this video, we explore FlashAttention: The Secret to 1M Token AI.
+
+📌 Key Highlights:
+• How did AI models jump from four thousand tokens to over one million tokens without runnin...
+• Standard attention computes an N by N matrix, forcing GPUs to constantly read and write gi...
+• FlashAttention tiles the computation into small blocks that fit entirely inside ultra-fast...
+• This cuts memory access by ten times, accelerates training and inference up to five times,...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on FlashAttention: The Secret to 1M Token AI?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"

@@ -1,0 +1,82 @@
+{
+  "title": "Why Uber Ditched Postgres for MySQL",
+  "aspectRatio": "9:16",
+  "theme": "incident-amber",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "In 2016, Uber shocked the engineering world by migrating their core storage from PostgreSQL to MySQL. Why did they switch?",
+      "props": {
+        "title": "Why Uber Ditched Postgres for MySQL",
+        "subtitle": "The Write Amplification Bottleneck at Scale",
+        "badge": "DATABASE ARCHITECTURE",
+        "tags": ["Postgres", "MySQL", "SystemDesign", "Databases"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "Postgres uses append-only MVCC. When you update a row, Postgres writes a new tuple and must update every secondary index, causing massive write amplification.",
+      "props": {
+        "title": "Index Storage Architecture",
+        "leftTitle": "Postgres (Heap & Indexes)",
+        "leftPoints": [
+          "Updates append new tuple to heap file",
+          "Every secondary index must be updated",
+          "Massive disk write amplification & bloat"
+        ],
+        "rightTitle": "MySQL (InnoDB Clustered)",
+        "rightPoints": [
+          "Primary key B+Tree holds row data",
+          "Secondary indexes point to Primary Key",
+          "Row updates never touch secondary indexes"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "CodeExplainer",
+      "narration": "In contrast, MySQL InnoDB uses clustered indexes. Secondary indexes store the primary key, so updating a row never rewrites secondary indexes.",
+      "props": {
+        "language": "sql",
+        "filename": "uber_trip_update.sql",
+        "code": "-- Table with 10 secondary indexes\nUPDATE trips\nSET status = 'completed'\nWHERE trip_id = 482910;\n\n-- In Postgres: updates 10 B-Trees in storage!\n-- In MySQL: updates 1 page in clustered index!",
+        "highlightLines": [2, 3, 6, 7],
+        "lineNotes": [
+          { "line": 2, "note": "Updating 1 column" },
+          { "line": 6, "note": "Postgres rewrites ALL secondary index trees" },
+          { "line": 7, "note": "MySQL InnoDB only touches the primary page" }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "For write-heavy workloads with lots of indexes, MySQL dramatically reduced replication lag, disk IOPS, and connection memory overhead.",
+      "props": {
+        "title": "Uber's Key Wins with MySQL",
+        "items": [
+          "Eliminated massive secondary index write amplification",
+          "Binlog replication is 10x more efficient than Postgres WAL",
+          "Clustered primary key indexing stops table bloat",
+          "Built 'Schemaless' sharded datastore on MySQL engine"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily system architecture deep dives, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master Database Internals",
+        "subtitle": "Daily Engineering & Architecture Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}
