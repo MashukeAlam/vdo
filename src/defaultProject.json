@@ -1,7 +1,7 @@
 {
-  "title": "FlashAttention: The Secret to 1M Token AI",
+  "title": "How Stripe Stops Double Charges",
   "aspectRatio": "9:16",
-  "theme": "cyberpunk-ai",
+  "theme": "titanium-minimal",
   "bgm": true,
   "engine": "kokoro",
   "voice": "am_adam",
@@ -9,672 +9,579 @@
     {
       "id": "scene_1",
       "type": "TitleCard",
-      "narration": "How did AI models jump from four thousand tokens to over one million tokens without running out of GPU memory? The secret is FlashAttention.",
+      "narration": "What happens when your internet disconnects right after clicking pay? Why doesn't Stripe charge your credit card twice?",
       "props": {
-        "title": "FlashAttention: The Secret to 1M Token AI",
-        "subtitle": "How IO-Awareness Revolutionized LLM Context",
-        "badge": "AI ACCELERATION",
+        "title": "How Stripe Stops Double Charges",
+        "subtitle": "The Architecture of Idempotency Keys",
+        "badge": "DISTRIBUTED SYSTEMS",
         "tags": [
-          "AI",
-          "Transformers",
-          "GPU",
-          "DeepLearning"
+          "Stripe",
+          "SystemDesign",
+          "APIs",
+          "Fintech"
         ]
       },
       "audioFile": "audio/scene_1.mp3",
-      "durationSec": 9.1,
-      "durationInFrames": 273,
+      "durationSec": 6.48,
+      "durationInFrames": 194,
       "words": [
         {
-          "word": "How",
+          "word": "What",
           "start": 0.05,
-          "end": 0.273
+          "end": 0.288
         },
         {
-          "word": "did",
-          "start": 0.273,
-          "end": 0.496
+          "word": "happens",
+          "start": 0.288,
+          "end": 0.706
         },
         {
-          "word": "AI",
-          "start": 0.496,
-          "end": 0.645
+          "word": "when",
+          "start": 0.706,
+          "end": 0.944
         },
         {
-          "word": "models",
-          "start": 0.645,
-          "end": 1.092
+          "word": "your",
+          "start": 0.944,
+          "end": 1.183
         },
         {
-          "word": "jump",
-          "start": 1.092,
-          "end": 1.389
+          "word": "internet",
+          "start": 1.183,
+          "end": 1.659
         },
         {
-          "word": "from",
-          "start": 1.389,
-          "end": 1.687
+          "word": "disconnects",
+          "start": 1.659,
+          "end": 2.315
         },
         {
-          "word": "four",
-          "start": 1.687,
-          "end": 1.984
+          "word": "right",
+          "start": 2.315,
+          "end": 2.613
         },
         {
-          "word": "thousand",
-          "start": 1.984,
-          "end": 2.579
+          "word": "after",
+          "start": 2.613,
+          "end": 2.911
         },
         {
-          "word": "tokens",
-          "start": 2.579,
-          "end": 3.026
+          "word": "clicking",
+          "start": 2.911,
+          "end": 3.388
         },
         {
-          "word": "to",
-          "start": 3.026,
-          "end": 3.175
+          "word": "pay?",
+          "start": 3.388,
+          "end": 3.626
         },
         {
-          "word": "over",
-          "start": 3.175,
-          "end": 3.472
+          "word": "Why",
+          "start": 3.626,
+          "end": 3.805
         },
         {
-          "word": "one",
-          "start": 3.472,
-          "end": 3.695
+          "word": "doesn't",
+          "start": 3.805,
+          "end": 4.223
         },
         {
-          "word": "million",
-          "start": 3.695,
-          "end": 4.216
+          "word": "Stripe",
+          "start": 4.223,
+          "end": 4.58
         },
         {
-          "word": "tokens",
-          "start": 4.216,
-          "end": 4.662
+          "word": "charge",
+          "start": 4.58,
+          "end": 4.938
         },
         {
-          "word": "without",
-          "start": 4.662,
-          "end": 5.183
+          "word": "your",
+          "start": 4.938,
+          "end": 5.176
         },
         {
-          "word": "running",
-          "start": 5.183,
-          "end": 5.704
+          "word": "credit",
+          "start": 5.176,
+          "end": 5.534
         },
         {
-          "word": "out",
-          "start": 5.704,
-          "end": 5.927
+          "word": "card",
+          "start": 5.534,
+          "end": 5.772
         },
         {
-          "word": "of",
-          "start": 5.927,
-          "end": 6.076
-        },
-        {
-          "word": "GPU",
-          "start": 6.076,
-          "end": 6.299
-        },
-        {
-          "word": "memory?",
-          "start": 6.299,
-          "end": 6.82
-        },
-        {
-          "word": "The",
-          "start": 6.82,
-          "end": 7.043
-        },
-        {
-          "word": "secret",
-          "start": 7.043,
-          "end": 7.489
-        },
-        {
-          "word": "is",
-          "start": 7.489,
-          "end": 7.638
-        },
-        {
-          "word": "FlashAttention.",
-          "start": 7.638,
-          "end": 8.754
+          "word": "twice?",
+          "start": 5.772,
+          "end": 6.13
         }
       ],
       "startFrame": 0
     },
     {
       "id": "scene_2",
-      "type": "MathVisualizer",
-      "narration": "Standard attention computes an N by N matrix, forcing GPUs to constantly read and write gigabytes of intermediate tensors to slow high-bandwidth memory.",
+      "type": "ComparisonCard",
+      "narration": "In distributed networks, timeouts happen constantly. Without idempotency, automatic client retries can accidentally create multiple duplicate charges.",
       "props": {
-        "title": "The O(N^2) Memory Wall",
-        "formula": "\\text{Attention}(Q, K, V) = \\text{softmax}\\left(\\frac{Q K^T}{\\sqrt{d_k}}\\right) V",
-        "explanation": "Quadratic memory reads & writes saturate GPU memory bandwidth",
-        "variables": [
-          {
-            "symbol": "Q, K, V",
-            "meaning": "Queries, Keys, and Values tensors"
-          },
-          {
-            "symbol": "N^2",
-            "meaning": "Intermediate attention matrix exploding VRAM"
-          }
+        "title": "Handling Network Timeouts",
+        "leftTitle": "Without Idempotency",
+        "leftPoints": [
+          "Network drops response after credit card charge",
+          "Client automatically retries HTTP POST request",
+          "Customer is charged twice for a single order"
+        ],
+        "rightTitle": "With Idempotency Key",
+        "rightPoints": [
+          "Client generates unique UUID in request header",
+          "Server atomically locks key & caches output",
+          "Retries return cached receipt with zero double charge"
         ]
       },
       "audioFile": "audio/scene_2.mp3",
-      "durationSec": 9.85,
-      "durationInFrames": 296,
+      "durationSec": 9.89,
+      "durationInFrames": 297,
       "words": [
         {
-          "word": "Standard",
+          "word": "In",
           "start": 0.05,
-          "end": 0.632
+          "end": 0.192
         },
         {
-          "word": "attention",
-          "start": 0.632,
-          "end": 1.286
+          "word": "distributed",
+          "start": 0.192,
+          "end": 0.971
         },
         {
-          "word": "computes",
-          "start": 1.286,
-          "end": 1.867
+          "word": "networks,",
+          "start": 0.971,
+          "end": 1.609
         },
         {
-          "word": "an",
-          "start": 1.867,
-          "end": 2.013
+          "word": "timeouts",
+          "start": 1.609,
+          "end": 2.175
         },
         {
-          "word": "N",
-          "start": 2.013,
-          "end": 2.086
+          "word": "happen",
+          "start": 2.175,
+          "end": 2.6
         },
         {
-          "word": "by",
-          "start": 2.086,
-          "end": 2.231
+          "word": "constantly.",
+          "start": 2.6,
+          "end": 3.38
         },
         {
-          "word": "N",
-          "start": 2.231,
-          "end": 2.304
+          "word": "Without",
+          "start": 3.38,
+          "end": 3.876
         },
         {
-          "word": "matrix,",
-          "start": 2.304,
-          "end": 2.813
+          "word": "idempotency,",
+          "start": 3.876,
+          "end": 4.726
         },
         {
-          "word": "forcing",
-          "start": 2.813,
-          "end": 3.321
+          "word": "automatic",
+          "start": 4.726,
+          "end": 5.363
         },
         {
-          "word": "GPUs",
-          "start": 3.321,
-          "end": 3.612
+          "word": "client",
+          "start": 5.363,
+          "end": 5.789
         },
         {
-          "word": "to",
-          "start": 3.612,
-          "end": 3.758
+          "word": "retries",
+          "start": 5.789,
+          "end": 6.284
         },
         {
-          "word": "constantly",
-          "start": 3.758,
-          "end": 4.485
+          "word": "can",
+          "start": 6.284,
+          "end": 6.497
         },
         {
-          "word": "read",
-          "start": 4.485,
-          "end": 4.775
+          "word": "accidentally",
+          "start": 6.497,
+          "end": 7.347
         },
         {
-          "word": "and",
-          "start": 4.775,
-          "end": 4.993
+          "word": "create",
+          "start": 7.347,
+          "end": 7.772
         },
         {
-          "word": "write",
-          "start": 4.993,
-          "end": 5.357
+          "word": "multiple",
+          "start": 7.772,
+          "end": 8.339
         },
         {
-          "word": "gigabytes",
-          "start": 5.357,
-          "end": 6.011
+          "word": "duplicate",
+          "start": 8.339,
+          "end": 8.977
         },
         {
-          "word": "of",
-          "start": 6.011,
-          "end": 6.157
-        },
-        {
-          "word": "intermediate",
-          "start": 6.157,
-          "end": 7.029
-        },
-        {
-          "word": "tensors",
-          "start": 7.029,
-          "end": 7.538
-        },
-        {
-          "word": "to",
-          "start": 7.538,
-          "end": 7.683
-        },
-        {
-          "word": "slow",
-          "start": 7.683,
-          "end": 7.974
-        },
-        {
-          "word": "high-bandwidth",
-          "start": 7.974,
-          "end": 8.992
-        },
-        {
-          "word": "memory.",
-          "start": 8.992,
-          "end": 9.501
+          "word": "charges.",
+          "start": 8.977,
+          "end": 9.543
         }
       ],
-      "startFrame": 273
+      "startFrame": 194
     },
     {
       "id": "scene_3",
-      "type": "ArchitectureFlow",
-      "narration": "FlashAttention tiles the computation into small blocks that fit entirely inside ultra-fast on-chip SRAM, computing softmax without ever writing the massive matrix to DRAM.",
+      "type": "CodeExplainer",
+      "narration": "When Stripe receives an idempotency key, it acquires an atomic lock in the database. If a retry arrives, Stripe simply replays the original cached response.",
       "props": {
-        "title": "FlashAttention SRAM Pipeline",
-        "activeStepIndex": 1,
-        "steps": [
+        "language": "typescript",
+        "filename": "stripe_charge.ts",
+        "code": "// 1. Client sends request with unique idempotency key\nconst charge = await stripe.charges.create({\n  amount: 2000,\n  currency: 'usd',\n  source: 'tok_visa',\n}, {\n  idempotencyKey: 'checkout_session_9281a',\n});\n\n// 2. Server checks atomic lock:\n// If key completed -> replays original response!\n// If key in-flight -> locks to prevent duplicate execution",
+        "highlightLines": [
+          7,
+          11,
+          12
+        ],
+        "lineNotes": [
           {
-            "title": "HBM Storage",
-            "desc": "Input tokens & weights in slow GPU DRAM"
+            "line": 7,
+            "note": "Unique client-generated token"
           },
           {
-            "title": "Fast SRAM Tiling",
-            "desc": "Loads tiny Q, K, V blocks into on-chip cache"
+            "line": 11,
+            "note": "Replays cached result on network retry"
           },
           {
-            "title": "Online Softmax",
-            "desc": "Incrementally scales attention on the fly"
-          },
-          {
-            "title": "Direct Output",
-            "desc": "Returns results with 10x fewer memory reads"
+            "line": 12,
+            "note": "Atomic lock blocks race conditions"
           }
         ]
       },
       "audioFile": "audio/scene_3.mp3",
-      "durationSec": 10.87,
-      "durationInFrames": 326,
+      "durationSec": 9.85,
+      "durationInFrames": 296,
       "words": [
         {
-          "word": "FlashAttention",
+          "word": "When",
           "start": 0.05,
-          "end": 1.041
+          "end": 0.336
         },
         {
-          "word": "tiles",
-          "start": 1.041,
-          "end": 1.395
+          "word": "Stripe",
+          "start": 0.336,
+          "end": 0.766
         },
         {
-          "word": "the",
-          "start": 1.395,
-          "end": 1.607
+          "word": "receives",
+          "start": 0.766,
+          "end": 1.339
         },
         {
-          "word": "computation",
-          "start": 1.607,
-          "end": 2.386
+          "word": "an",
+          "start": 1.339,
+          "end": 1.482
         },
         {
-          "word": "into",
-          "start": 2.386,
-          "end": 2.669
+          "word": "idempotency",
+          "start": 1.482,
+          "end": 2.269
         },
         {
-          "word": "small",
-          "start": 2.669,
-          "end": 3.023
+          "word": "key,",
+          "start": 2.269,
+          "end": 2.556
         },
         {
-          "word": "blocks",
-          "start": 3.023,
-          "end": 3.447
+          "word": "it",
+          "start": 2.556,
+          "end": 2.699
         },
         {
-          "word": "that",
-          "start": 3.447,
-          "end": 3.73
+          "word": "acquires",
+          "start": 2.699,
+          "end": 3.272
         },
         {
-          "word": "fit",
-          "start": 3.73,
-          "end": 3.943
+          "word": "an",
+          "start": 3.272,
+          "end": 3.415
         },
         {
-          "word": "entirely",
-          "start": 3.943,
-          "end": 4.509
+          "word": "atomic",
+          "start": 3.415,
+          "end": 3.845
         },
         {
-          "word": "inside",
-          "start": 4.509,
-          "end": 4.933
+          "word": "lock",
+          "start": 3.845,
+          "end": 4.131
         },
         {
-          "word": "ultra-fast",
-          "start": 4.933,
-          "end": 5.641
-        },
-        {
-          "word": "on-chip",
-          "start": 5.641,
-          "end": 6.137
-        },
-        {
-          "word": "SRAM,",
-          "start": 6.137,
-          "end": 6.491
-        },
-        {
-          "word": "computing",
-          "start": 6.491,
-          "end": 7.127
-        },
-        {
-          "word": "softmax",
-          "start": 7.127,
-          "end": 7.623
-        },
-        {
-          "word": "without",
-          "start": 7.623,
-          "end": 8.118
-        },
-        {
-          "word": "ever",
-          "start": 8.118,
-          "end": 8.401
-        },
-        {
-          "word": "writing",
-          "start": 8.401,
-          "end": 8.897
+          "word": "in",
+          "start": 4.131,
+          "end": 4.274
         },
         {
           "word": "the",
-          "start": 8.897,
-          "end": 9.109
+          "start": 4.274,
+          "end": 4.489
         },
         {
-          "word": "massive",
-          "start": 9.109,
-          "end": 9.605
+          "word": "database.",
+          "start": 4.489,
+          "end": 5.133
         },
         {
-          "word": "matrix",
-          "start": 9.605,
-          "end": 10.029
+          "word": "If",
+          "start": 5.133,
+          "end": 5.277
         },
         {
-          "word": "to",
-          "start": 10.029,
-          "end": 10.171
+          "word": "a",
+          "start": 5.277,
+          "end": 5.348
         },
         {
-          "word": "DRAM.",
-          "start": 10.171,
-          "end": 10.525
+          "word": "retry",
+          "start": 5.348,
+          "end": 5.706
+        },
+        {
+          "word": "arrives,",
+          "start": 5.706,
+          "end": 6.279
+        },
+        {
+          "word": "Stripe",
+          "start": 6.279,
+          "end": 6.708
+        },
+        {
+          "word": "simply",
+          "start": 6.708,
+          "end": 7.138
+        },
+        {
+          "word": "replays",
+          "start": 7.138,
+          "end": 7.639
+        },
+        {
+          "word": "the",
+          "start": 7.639,
+          "end": 7.854
+        },
+        {
+          "word": "original",
+          "start": 7.854,
+          "end": 8.427
+        },
+        {
+          "word": "cached",
+          "start": 8.427,
+          "end": 8.856
+        },
+        {
+          "word": "response.",
+          "start": 8.856,
+          "end": 9.501
         }
       ],
-      "startFrame": 569
+      "startFrame": 491
     },
     {
       "id": "scene_4",
       "type": "SummaryList",
-      "narration": "This cuts memory access by ten times, accelerates training and inference up to five times, and powers modern long-context models like Claude and GPT.",
+      "narration": "This simple pattern guarantees exactly-once processing even over unreliable networks, saving millions in customer chargebacks.",
       "props": {
-        "title": "Why FlashAttention Won",
+        "title": "Idempotency Architecture Rules",
         "items": [
-          "Reduces memory complexity from O(N^2) to linear O(N)",
-          "10x reduction in memory reads between HBM and SRAM",
-          "3x to 5x faster wall-clock training & inference speed",
-          "Standard kernel across PyTorch, vLLM, and HuggingFace"
+          "Generate unique keys client-side before sending HTTP request",
+          "Acquire atomic distributed lock (Redis or DB) upon arrival",
+          "Validate request payload hash to prevent key tampering",
+          "Persist final HTTP response with 24-hour expiration TTL"
         ]
       },
       "audioFile": "audio/scene_4.mp3",
-      "durationSec": 9.91,
-      "durationInFrames": 297,
+      "durationSec": 8.17,
+      "durationInFrames": 245,
       "words": [
         {
           "word": "This",
           "start": 0.05,
-          "end": 0.352
+          "end": 0.327
         },
         {
-          "word": "cuts",
-          "start": 0.352,
-          "end": 0.654
+          "word": "simple",
+          "start": 0.327,
+          "end": 0.743
         },
         {
-          "word": "memory",
-          "start": 0.654,
-          "end": 1.107
+          "word": "pattern",
+          "start": 0.743,
+          "end": 1.229
         },
         {
-          "word": "access",
-          "start": 1.107,
-          "end": 1.56
+          "word": "guarantees",
+          "start": 1.229,
+          "end": 1.922
         },
         {
-          "word": "by",
-          "start": 1.56,
-          "end": 1.711
+          "word": "exactly-once",
+          "start": 1.922,
+          "end": 2.754
         },
         {
-          "word": "ten",
-          "start": 1.711,
-          "end": 1.938
+          "word": "processing",
+          "start": 2.754,
+          "end": 3.447
         },
         {
-          "word": "times,",
-          "start": 1.938,
-          "end": 2.391
+          "word": "even",
+          "start": 3.447,
+          "end": 3.725
         },
         {
-          "word": "accelerates",
-          "start": 2.391,
-          "end": 3.222
+          "word": "over",
+          "start": 3.725,
+          "end": 4.002
         },
         {
-          "word": "training",
-          "start": 3.222,
-          "end": 3.826
+          "word": "unreliable",
+          "start": 4.002,
+          "end": 4.695
         },
         {
-          "word": "and",
-          "start": 3.826,
-          "end": 4.052
+          "word": "networks,",
+          "start": 4.695,
+          "end": 5.319
         },
         {
-          "word": "inference",
-          "start": 4.052,
-          "end": 4.732
+          "word": "saving",
+          "start": 5.319,
+          "end": 5.735
         },
         {
-          "word": "up",
-          "start": 4.732,
-          "end": 4.883
+          "word": "millions",
+          "start": 5.735,
+          "end": 6.29
         },
         {
-          "word": "to",
-          "start": 4.883,
-          "end": 5.034
+          "word": "in",
+          "start": 6.29,
+          "end": 6.429
         },
         {
-          "word": "five",
-          "start": 5.034,
-          "end": 5.336
+          "word": "customer",
+          "start": 6.429,
+          "end": 6.983
         },
         {
-          "word": "times,",
-          "start": 5.336,
-          "end": 5.789
-        },
-        {
-          "word": "and",
-          "start": 5.789,
-          "end": 6.016
-        },
-        {
-          "word": "powers",
-          "start": 6.016,
-          "end": 6.469
-        },
-        {
-          "word": "modern",
-          "start": 6.469,
-          "end": 6.922
-        },
-        {
-          "word": "long-context",
-          "start": 6.922,
-          "end": 7.828
-        },
-        {
-          "word": "models",
-          "start": 7.828,
-          "end": 8.281
-        },
-        {
-          "word": "like",
-          "start": 8.281,
-          "end": 8.583
-        },
-        {
-          "word": "Claude",
-          "start": 8.583,
-          "end": 9.036
-        },
-        {
-          "word": "and",
-          "start": 9.036,
-          "end": 9.263
-        },
-        {
-          "word": "GPT.",
-          "start": 9.263,
-          "end": 9.565
+          "word": "chargebacks.",
+          "start": 6.983,
+          "end": 7.815
         }
       ],
-      "startFrame": 895
+      "startFrame": 787
     },
     {
       "id": "scene_5",
       "type": "OutroCard",
-      "narration": "Drop a like, subscribe for daily AI breakthroughs, and follow me on Twitter at mashukjim.",
+      "narration": "Drop a like, subscribe for daily system design breakdowns, and follow me on Twitter at mashukjim.",
       "props": {
-        "title": "Unlock Modern AI Engineering",
-        "subtitle": "Daily AI & GPU Architecture Deep Dives",
+        "title": "Design Resilient Systems",
+        "subtitle": "Daily Engineering & API Architecture Deep Dives",
         "twitterHandle": "@mashukjim",
         "youtubePrompt": "Like & Subscribe"
       },
       "audioFile": "audio/scene_5.mp3",
-      "durationSec": 5.52,
-      "durationInFrames": 166,
+      "durationSec": 5.95,
+      "durationInFrames": 178,
       "words": [
         {
           "word": "Drop",
           "start": 0.05,
-          "end": 0.323
+          "end": 0.321
         },
         {
           "word": "a",
-          "start": 0.323,
-          "end": 0.391
+          "start": 0.321,
+          "end": 0.388
         },
         {
           "word": "like,",
-          "start": 0.391,
-          "end": 0.733
+          "start": 0.388,
+          "end": 0.726
         },
         {
           "word": "subscribe",
-          "start": 0.733,
-          "end": 1.347
+          "start": 0.726,
+          "end": 1.335
         },
         {
           "word": "for",
-          "start": 1.347,
-          "end": 1.552
+          "start": 1.335,
+          "end": 1.538
         },
         {
           "word": "daily",
-          "start": 1.552,
-          "end": 1.893
+          "start": 1.538,
+          "end": 1.876
         },
         {
-          "word": "AI",
-          "start": 1.893,
-          "end": 2.03
+          "word": "system",
+          "start": 1.876,
+          "end": 2.282
         },
         {
-          "word": "breakthroughs,",
-          "start": 2.03,
-          "end": 2.985
+          "word": "design",
+          "start": 2.282,
+          "end": 2.688
+        },
+        {
+          "word": "breakdowns,",
+          "start": 2.688,
+          "end": 3.432
         },
         {
           "word": "and",
-          "start": 2.985,
-          "end": 3.19
+          "start": 3.432,
+          "end": 3.635
         },
         {
           "word": "follow",
-          "start": 3.19,
-          "end": 3.6
+          "start": 3.635,
+          "end": 4.041
         },
         {
           "word": "me",
-          "start": 3.6,
-          "end": 3.736
+          "start": 4.041,
+          "end": 4.176
         },
         {
           "word": "on",
-          "start": 3.736,
-          "end": 3.873
+          "start": 4.176,
+          "end": 4.311
         },
         {
           "word": "Twitter",
-          "start": 3.873,
-          "end": 4.351
+          "start": 4.311,
+          "end": 4.785
         },
         {
           "word": "at",
-          "start": 4.351,
-          "end": 4.487
+          "start": 4.785,
+          "end": 4.92
         },
         {
           "word": "mashukjim.",
-          "start": 4.487,
-          "end": 5.17
+          "start": 4.92,
+          "end": 5.597
         }
       ],
-      "startFrame": 1192
+      "startFrame": 1032
     }
   ],
-  "totalDurationFrames": 1358,
-  "totalDurationSec": 45.27
+  "totalDurationFrames": 1210,
+  "totalDurationSec": 40.33
 }

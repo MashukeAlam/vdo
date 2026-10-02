@@ -1,0 +1,82 @@
+{
+  "title": "How Stripe Stops Double Charges",
+  "aspectRatio": "9:16",
+  "theme": "titanium-minimal",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "What happens when your internet disconnects right after clicking pay? Why doesn't Stripe charge your credit card twice?",
+      "props": {
+        "title": "How Stripe Stops Double Charges",
+        "subtitle": "The Architecture of Idempotency Keys",
+        "badge": "DISTRIBUTED SYSTEMS",
+        "tags": ["Stripe", "SystemDesign", "APIs", "Fintech"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "In distributed networks, timeouts happen constantly. Without idempotency, automatic client retries can accidentally create multiple duplicate charges.",
+      "props": {
+        "title": "Handling Network Timeouts",
+        "leftTitle": "Without Idempotency",
+        "leftPoints": [
+          "Network drops response after credit card charge",
+          "Client automatically retries HTTP POST request",
+          "Customer is charged twice for a single order"
+        ],
+        "rightTitle": "With Idempotency Key",
+        "rightPoints": [
+          "Client generates unique UUID in request header",
+          "Server atomically locks key & caches output",
+          "Retries return cached receipt with zero double charge"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "CodeExplainer",
+      "narration": "When Stripe receives an idempotency key, it acquires an atomic lock in the database. If a retry arrives, Stripe simply replays the original cached response.",
+      "props": {
+        "language": "typescript",
+        "filename": "stripe_charge.ts",
+        "code": "// 1. Client sends request with unique idempotency key\nconst charge = await stripe.charges.create({\n  amount: 2000,\n  currency: 'usd',\n  source: 'tok_visa',\n}, {\n  idempotencyKey: 'checkout_session_9281a',\n});\n\n// 2. Server checks atomic lock:\n// If key completed -> replays original response!\n// If key in-flight -> locks to prevent duplicate execution",
+        "highlightLines": [7, 11, 12],
+        "lineNotes": [
+          { "line": 7, "note": "Unique client-generated token" },
+          { "line": 11, "note": "Replays cached result on network retry" },
+          { "line": 12, "note": "Atomic lock blocks race conditions" }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "This simple pattern guarantees exactly-once processing even over unreliable networks, saving millions in customer chargebacks.",
+      "props": {
+        "title": "Idempotency Architecture Rules",
+        "items": [
+          "Generate unique keys client-side before sending HTTP request",
+          "Acquire atomic distributed lock (Redis or DB) upon arrival",
+          "Validate request payload hash to prevent key tampering",
+          "Persist final HTTP response with 24-hour expiration TTL"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily system design breakdowns, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Design Resilient Systems",
+        "subtitle": "Daily Engineering & API Architecture Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

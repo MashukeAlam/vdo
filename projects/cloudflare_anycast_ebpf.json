@@ -1,0 +1,93 @@
+{
+  "title": "How Cloudflare Handles 100M Requests/Sec",
+  "aspectRatio": "9:16",
+  "theme": "cloud-cyan",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "How does Cloudflare protect the internet from massive DDoS attacks and route millions of requests per second? The secret is Anycast and eBPF.",
+      "props": {
+        "title": "How Cloudflare Handles 100M Requests/Sec",
+        "subtitle": "BGP Anycast Routing & eBPF Packet Filtering",
+        "badge": "NETWORKING & SECURITY",
+        "tags": ["Cloudflare", "Networking", "eBPF", "DDoS"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "In standard Unicast, one IP points to one server. In BGP Anycast, hundreds of edge data centers advertise the exact same IP address globally.",
+      "props": {
+        "title": "Unicast vs BGP Anycast",
+        "leftTitle": "Standard Unicast",
+        "leftPoints": [
+          "1 IP address routes to 1 physical data center",
+          "DDoS floods overwhelm single target server",
+          "High latency for users far from origin"
+        ],
+        "rightTitle": "BGP Anycast",
+        "rightPoints": [
+          "Same IP broadcasted by 300+ global cities",
+          "Attack traffic naturally dispersed across globe",
+          "Users route to closest local edge in under 10ms"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "At the edge server, incoming packets hit Linux eBPF programs directly inside the network card, dropping attack floods in nanoseconds before the kernel even wakes up.",
+      "props": {
+        "title": "eBPF XDP Wire-Speed Filtering",
+        "activeStepIndex": 1,
+        "steps": [
+          {
+            "title": "Network Card (NIC)",
+            "desc": "100 Gbps optical fiber ingress"
+          },
+          {
+            "title": "eBPF / XDP Hook",
+            "desc": "Executes in driver before Linux network stack"
+          },
+          {
+            "title": "Instant Drop / Pass",
+            "desc": "Discards malicious packets in sub-microsecond"
+          },
+          {
+            "title": "User Space Proxy",
+            "desc": "Passes clean HTTP requests to edge workers"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "By combining global BGP routing with kernel-bypass packet filtering, Cloudflare absorbs massive terabit attacks with near-zero latency penalty.",
+      "props": {
+        "title": "Why Anycast + eBPF Dominates",
+        "items": [
+          "No single point of failure across 300+ data centers",
+          "DDoS floods are distributed and absorbed locally",
+          "eBPF XDP drops millions of packets at wire speed",
+          "Sub-10ms response times for 95% of world population"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily networking deep dives, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master Edge Architecture",
+        "subtitle": "Daily Engineering & Systems Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

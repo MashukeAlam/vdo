@@ -398,3 +398,45 @@ Drop your questions or feedback below! 👇
 🔔 Like & Subscribe for daily software engineering & AI deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-02,How Cloudflare Handles 100M Requests/Sec #Shorts,C:\Projects\Others\vdo\projects\cloudflare_anycast_ebpf.json,Shorts,41.2,DV56gQszMsg,https://www.youtube.com/shorts/DV56gQszMsg,https://youtu.be/DV56gQszMsg,Uploaded (public),Pending (Quota Exceeded),"How Cloudflare Handles 100M Requests/Sec
+
+In this video, we explore How Cloudflare Handles 100M Requests/Sec.
+
+📌 Key Highlights:
+• How does Cloudflare protect the internet from massive DDoS attacks and route millions of r...
+• In standard Unicast, one IP points to one server. In BGP Anycast, hundreds of edge data ce...
+• At the edge server, incoming packets hit Linux eBPF programs directly inside the network c...
+• By combining global BGP routing with kernel-bypass packet filtering, Cloudflare absorbs ma...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on How Cloudflare Handles 100M Requests/Sec?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-02,How Stripe Stops Double Charges #Shorts,C:\Projects\Others\vdo\projects\stripe_idempotency_keys.json,Shorts,35.0,fPonhMa-cg8,https://www.youtube.com/shorts/fPonhMa-cg8,https://youtu.be/fPonhMa-cg8,Uploaded (public),Pending (Quota Exceeded),"How Stripe Stops Double Charges
+
+In this video, we explore How Stripe Stops Double Charges.
+
+📌 Key Highlights:
+• What happens when your internet disconnects right after clicking pay? Why doesn't Stripe c...
+• In distributed networks, timeouts happen constantly. Without idempotency, automatic client...
+• When Stripe receives an idempotency key, it acquires an atomic lock in the database. If a ...
+• This simple pattern guarantees exactly-once processing even over unreliable networks, savi...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on How Stripe Stops Double Charges?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
