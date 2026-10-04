@@ -440,3 +440,171 @@ Drop your questions or feedback below! 👇
 🔔 Like & Subscribe for daily software engineering & AI deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-04,Why Modern Databases Abandoned B-Trees #Shorts,C:\Projects\Others\vdo\projects\lsm_trees_vs_btrees.json,Shorts,36.9,c0YMFTirgtg,https://www.youtube.com/shorts/c0YMFTirgtg,https://youtu.be/c0YMFTirgtg,Uploaded (public),Pending (Quota Exceeded),"Why Modern Databases Abandoned B-Trees
+
+In this video, we explore Why Modern Databases Abandoned B-Trees.
+
+📌 Key Highlights:
+• Why did RocksDB, Cassandra, and ClickHouse abandon traditional B-Trees? The answer comes d...
+• B-Trees perform random in-place writes directly on disk. Under heavy write traffic, this c...
+• LSM-Trees fix this by absorbing all writes sequentially into an in-memory MemTable, then f...
+• You get ten times higher write throughput, zero in-place disk overwrites, and maximum long...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on Why Modern Databases Abandoned B-Trees?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-04,Why Tailwind CSS v4 Ditched PostCSS for Rust #Shorts,C:\Projects\Others\vdo\projects\tailwind_v4_rust_oxide.json,Shorts,35.0,xNYcq0YqYaY,https://www.youtube.com/shorts/xNYcq0YqYaY,https://youtu.be/xNYcq0YqYaY,Uploaded (public),Pending (Quota Exceeded),"Why Tailwind CSS v4 Ditched PostCSS for Rust
+
+In this video, we explore Why Tailwind CSS v4 Ditched PostCSS for Rust.
+
+📌 Key Highlights:
+• Tailwind CSS version 4 was completely rewritten from scratch. PostCSS and tailwind config ...
+• Under version 3, Tailwind relied on JavaScript, PostCSS plugins, and heavy node modules, t...
+• Version 4 replaces JavaScript with Oxide, a standalone Rust engine powered by Lightning CS...
+• You get zero configuration files, native CSS theme variables, and instant compilation that...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on Why Tailwind CSS v4 Ditched PostCSS for Rust?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-04,How GitHub Survived a 1.35 Tbps DDoS #Shorts,C:\Projects\Others\vdo\projects\github_ddos_memcached.json,Shorts,40.8,dkb20Oag3n0,https://www.youtube.com/shorts/dkb20Oag3n0,https://youtu.be/dkb20Oag3n0,Uploaded (public),Pending (Quota Exceeded),"How GitHub Survived a 1.35 Tbps DDoS
+
+In this video, we explore How GitHub Survived a 1.35 Tbps DDoS.
+
+📌 Key Highlights:
+• In 2018, GitHub was hit with the largest DDoS attack in internet history: 1.35 terabits pe...
+• Attackers abused open Memcached servers listening on UDP port 11211, sending tiny requests...
+• Standard attacks generate small replies. Memcached UDP amplified a one-byte request into o...
+• GitHub's automated monitoring rerouted BGP traffic to Akamai Prolexic scrubbers, filtering...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on How GitHub Survived a 1.35 Tbps DDoS?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-04,Mixture of Experts: Why MoE Beats Dense AI #Shorts,C:\Projects\Others\vdo\projects\mixture_of_experts_moe.json,Shorts,38.5,_WqWdh9KrSk,https://www.youtube.com/shorts/_WqWdh9KrSk,https://youtu.be/_WqWdh9KrSk,Uploaded (public),Pending (Quota Exceeded),"Mixture of Experts: Why MoE Beats Dense AI
+
+In this video, we explore Mixture of Experts: Why MoE Beats Dense AI.
+
+📌 Key Highlights:
+• Why did DeepSeek, Mixtral, and GPT-4 switch from dense models to Mixture of Experts? Here ...
+• Dense models activate all hundreds of billions of parameters for every single token, requi...
+• A lightweight router dynamically picks only the top two best experts per token, slashing i...
+• You get the reasoning power of a massive frontier model with the speed and inference cost ...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on Mixture of Experts: Why MoE Beats Dense AI?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-04,Consistent Hashing: The Distributed Secret #Shorts,C:\Projects\Others\vdo\projects\consistent_hashing.json,Shorts,39.6,1EbfG6rx7y0,https://www.youtube.com/shorts/1EbfG6rx7y0,https://youtu.be/1EbfG6rx7y0,Uploaded (public),Pending (Quota Exceeded),"Consistent Hashing: The Distributed Secret
+
+In this video, we explore Consistent Hashing: The Distributed Secret.
+
+📌 Key Highlights:
+• What happens when you add a new database node to a cluster? If you use simple modulo hashi...
+• With modulo hashing, changing the number of servers forces nearly one hundred percent of k...
+• Consistent hashing maps nodes and keys onto a virtual ring. Adding or removing a server on...
+• Discord, DynamoDB, and Memcached use virtual nodes on the ring to distribute load evenly w...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on Consistent Hashing: The Distributed Secret?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-04,Why Rust Has No Garbage Collector #Shorts,C:\Projects\Others\vdo\projects\rust_ownership_memory.json,Shorts,41.2,J1H56kcmSLM,https://www.youtube.com/shorts/J1H56kcmSLM,https://youtu.be/J1H56kcmSLM,Uploaded (public),Pending (Quota Exceeded),"Why Rust Has No Garbage Collector
+
+In this video, we explore Why Rust Has No Garbage Collector.
+
+📌 Key Highlights:
+• How can Rust guarantee complete memory safety without the latency pauses of a garbage coll...
+• Languages like Java and Go scan memory at runtime, causing unpredictable latency spikes. C...
+• Rust enforces strict ownership rules at compile time. Every value has one owner, and memor...
+• You get the blazing speed of C++, zero memory leaks, and predictable sub-millisecond tail ...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on Why Rust Has No Garbage Collector?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-04,Raft Consensus: How Clusters Stay in Sync #Shorts,C:\Projects\Others\vdo\projects\raft_consensus_algorithm.json,Shorts,38.1,-pO0xhMYwhI,https://www.youtube.com/shorts/-pO0xhMYwhI,https://youtu.be/-pO0xhMYwhI,Uploaded (public),Pending (Quota Exceeded),"Raft Consensus: How Clusters Stay in Sync
+
+In this video, we explore Raft Consensus: How Clusters Stay in Sync.
+
+📌 Key Highlights:
+• How do thousands of servers in a cluster agree on truth when nodes crash and networks spli...
+• Raft breaks distributed consensus into three simple states: Follower, Candidate, and Leade...
+• Older Paxos algorithms were notoriously complex and impossible to implement correctly. Raf...
+• etcd, CockroachDB, and Apache Kafka KRaft use Raft quorums to guarantee zero data loss eve...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on Raft Consensus: How Clusters Stay in Sync?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-04,HNSW: How AI Searches 1B Vectors in 5ms #Shorts,C:\Projects\Others\vdo\projects\vector_search_hnsw.json,Shorts,36.5,bYyIwILhGLM,https://www.youtube.com/shorts/bYyIwILhGLM,https://youtu.be/bYyIwILhGLM,Uploaded (public),Pending (Quota Exceeded),"HNSW: How AI Searches 1B Vectors in 5ms
+
+In this video, we explore HNSW: How AI Searches 1B Vectors in 5ms.
+
+📌 Key Highlights:
+• How do vector databases search through one billion embeddings in under five milliseconds? ...
+• Brute force search compares your query vector against every single vector in the database,...
+• HNSW builds a multi-layer graph inspired by skip lists. Top layers take giant leaps across...
+• Pinecone, Qdrant, and Milvus use HNSW to deliver sub-ten millisecond retrieval for retriev...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on HNSW: How AI Searches 1B Vectors in 5ms?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"

@@ -1,0 +1,93 @@
+{
+  "title": "HNSW: How AI Searches 1B Vectors in 5ms",
+  "aspectRatio": "9:16",
+  "theme": "cyberpunk-ai",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "How do vector databases search through one billion embeddings in under five milliseconds? The algorithm is HNSW.",
+      "props": {
+        "title": "HNSW: 1 Billion Vectors in 5ms",
+        "subtitle": "Hierarchical Navigable Small World Graphs",
+        "badge": "VECTOR SEARCH",
+        "tags": ["AI", "VectorDB", "RAG", "Embeddings"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "Brute force search compares your query vector against every single vector in the database, taking several minutes as datasets grow.",
+      "props": {
+        "title": "Exact KNN vs HNSW Graph",
+        "leftTitle": "Brute Force KNN",
+        "leftPoints": [
+          "O(N * D) full linear scan of database",
+          "Calculates dot-product for every item",
+          "Takes several seconds to minutes on large scale"
+        ],
+        "rightTitle": "HNSW Graph Index",
+        "rightPoints": [
+          "Logarithmic O(log N) approximate search",
+          "Multi-layer hierarchical skip-graph",
+          "Returns nearest neighbors in 2 to 5 milliseconds"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "HNSW builds a multi-layer graph inspired by skip lists. Top layers take giant leaps across vector space, while lower layers zoom into nearest neighbors.",
+      "props": {
+        "title": "HNSW Multi-Layer Traversal",
+        "activeStepIndex": 1,
+        "steps": [
+          {
+            "title": "Layer 2: Sparse Highway",
+            "desc": "Long-distance jumps across semantic clusters"
+          },
+          {
+            "title": "Layer 1: Neighborhood",
+            "desc": "Transitions to denser sub-graph"
+          },
+          {
+            "title": "Layer 0: Dense Base",
+            "desc": "Greedy search converges on exact nearest vectors"
+          },
+          {
+            "title": "Top-K Results",
+            "desc": "Returns relevant context chunks for LLM RAG"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "Pinecone, Qdrant, and Milvus use HNSW to deliver sub-ten millisecond retrieval for retrieval augmented generation at massive scale.",
+      "props": {
+        "title": "Why Vector DBs Rely On HNSW",
+        "items": [
+          "Delivers 99%+ recall accuracy at extreme speed",
+          "Logarithmic O(log N) search scaling with dataset size",
+          "Underpins Pinecone, Qdrant, pgvector, and Weaviate",
+          "Powers lightning-fast RAG pipelines for frontier LLMs"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily AI search breakthroughs, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Build Frontier AI Systems",
+        "subtitle": "Daily AI & Vector Search Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

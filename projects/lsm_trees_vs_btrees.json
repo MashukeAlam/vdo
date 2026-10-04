@@ -1,0 +1,93 @@
+{
+  "title": "Why Modern Databases Abandoned B-Trees",
+  "aspectRatio": "9:16",
+  "theme": "terminal-matrix",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Why did RocksDB, Cassandra, and ClickHouse abandon traditional B-Trees? The answer comes down to the SSD write cliff.",
+      "props": {
+        "title": "Why Modern Databases Abandoned B-Trees",
+        "subtitle": "The LSM-Tree Storage Engine Revolution",
+        "badge": "DATABASE INTERNALS",
+        "tags": ["Databases", "LSMTree", "BTree", "StorageEngines"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "B-Trees perform random in-place writes directly on disk. Under heavy write traffic, this causes massive disk seeking, page locks, and catastrophic write amplification.",
+      "props": {
+        "title": "B-Tree vs LSM-Tree",
+        "leftTitle": "Classic B-Tree",
+        "leftPoints": [
+          "Random in-place updates to disk pages",
+          "Causes severe SSD write amplification",
+          "Heavy locking on leaf node page splits"
+        ],
+        "rightTitle": "LSM-Tree Engine",
+        "rightPoints": [
+          "100% sequential appends in RAM",
+          "Flushes immutable SSTables in bulk",
+          "10x higher write ingestion throughput"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "LSM-Trees fix this by absorbing all writes sequentially into an in-memory MemTable, then flushing immutable sorted string tables to disk in bulk.",
+      "props": {
+        "title": "LSM-Tree Write Pipeline",
+        "activeStepIndex": 1,
+        "steps": [
+          {
+            "title": "WAL & MemTable",
+            "desc": "Appends write to memory buffer & crash log"
+          },
+          {
+            "title": "Immutable SSTable",
+            "desc": "Flushes sorted key-value pairs sequentially"
+          },
+          {
+            "title": "Compaction Levels",
+            "desc": "Merges overlapping keys in background"
+          },
+          {
+            "title": "Bloom Filters",
+            "desc": "Enables sub-millisecond point reads"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "You get ten times higher write throughput, zero in-place disk overwrites, and maximum longevity for modern NVMe drives.",
+      "props": {
+        "title": "Why LSM-Trees Dominate",
+        "items": [
+          "Transforms random writes into fast sequential I/O",
+          "Maximizes SSD lifespan by avoiding in-place overwrites",
+          "Powers RocksDB, Cassandra, ScyllaDB & Bigtable",
+          "Background compaction maintains read performance"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily database internals, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master Database Engines",
+        "subtitle": "Daily Systems & Architecture Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

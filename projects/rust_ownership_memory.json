@@ -1,0 +1,82 @@
+{
+  "title": "Why Rust Has No Garbage Collector",
+  "aspectRatio": "9:16",
+  "theme": "terminal-matrix",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "How can Rust guarantee complete memory safety without the latency pauses of a garbage collector? The secret is ownership.",
+      "props": {
+        "title": "Why Rust Has No Garbage Collector",
+        "subtitle": "Compile-Time Memory Safety via Ownership",
+        "badge": "SYSTEMS PROGRAMMING",
+        "tags": ["Rust", "MemorySafety", "Performance", "Compilers"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "Languages like Java and Go scan memory at runtime, causing unpredictable latency spikes. C and C++ allow manual memory management, causing crashes and security exploits.",
+      "props": {
+        "title": "Memory Management Strategies",
+        "leftTitle": "Runtime GC (Go / Java)",
+        "leftPoints": [
+          "Runtime tracks pointers on heap",
+          "Periodic stop-the-world latency pauses",
+          "Significant CPU & memory overhead"
+        ],
+        "rightTitle": "Rust Ownership Model",
+        "rightPoints": [
+          "Borrow checker validates safety at compile time",
+          "Deterministic RAII stack deallocation",
+          "Zero runtime GC overhead or latency pauses"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "CodeExplainer",
+      "narration": "Rust enforces strict ownership rules at compile time. Every value has one owner, and memory is automatically freed the exact moment the owner goes out of scope.",
+      "props": {
+        "language": "rust",
+        "filename": "ownership.rs",
+        "code": "fn process() {\n    let data = String::from(\"hello\"); // data allocated on heap\n    consume(data); // ownership moves into consume()\n    \n    // println!(\"{}\", data); // ❌ COMPILE ERROR! Value moved!\n} // deallocated automatically here via Drop",
+        "highlightLines": [2, 3, 5, 6],
+        "lineNotes": [
+          { "line": 2, "note": "data owns the heap allocation" },
+          { "line": 3, "note": "Ownership moves to consume function" },
+          { "line": 5, "note": "Compiler rejects use-after-free at compile time" }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "You get the blazing speed of C++, zero memory leaks, and predictable sub-millisecond tail latency without any runtime overhead.",
+      "props": {
+        "title": "Why Systems Engineers Love Rust",
+        "items": [
+          "Zero-cost abstractions with bare-metal C performance",
+          "No data races in multi-threaded concurrent code",
+          "Eliminates 70% of typical CVE security vulnerabilities",
+          "Adopted across Linux kernel, Windows, Android & Cloudflare"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily systems programming deep dives, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master Systems Programming",
+        "subtitle": "Daily Rust & Low-Level Engineering Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

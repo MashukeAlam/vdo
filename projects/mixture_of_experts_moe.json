@@ -1,0 +1,93 @@
+{
+  "title": "Mixture of Experts: Why MoE Beats Dense AI",
+  "aspectRatio": "9:16",
+  "theme": "cyberpunk-ai",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Why did DeepSeek, Mixtral, and GPT-4 switch from dense models to Mixture of Experts? Here is the secret architecture.",
+      "props": {
+        "title": "Mixture of Experts: The MoE Secret",
+        "subtitle": "How AI Gets 10x Cheaper Without Losing Intelligence",
+        "badge": "AI ARCHITECTURE",
+        "tags": ["AI", "MoE", "DeepSeek", "LLMs"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "Dense models activate all hundreds of billions of parameters for every single token, requiring massive GPU power. MoE routes each token to specialized sub-networks.",
+      "props": {
+        "title": "Dense vs Mixture of Experts",
+        "leftTitle": "Standard Dense LLM",
+        "leftPoints": [
+          "100% of parameters active on every token",
+          "Massive GPU VRAM & FLOPS compute wall",
+          "High token latency on multi-billion models"
+        ],
+        "rightTitle": "Sparse MoE Model",
+        "rightPoints": [
+          "Only 2 of 8 (or 16) experts fire per token",
+          "Computes like a tiny model, learns like a giant",
+          "Up to 80% reduction in GPU inference cost"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "A lightweight router dynamically picks only the top two best experts per token, slashing inference compute by up to eighty percent.",
+      "props": {
+        "title": "MoE Token Routing Pipeline",
+        "activeStepIndex": 1,
+        "steps": [
+          {
+            "title": "Input Token Embedding",
+            "desc": "Token enters attention & feed-forward block"
+          },
+          {
+            "title": "Top-K Gating Router",
+            "desc": "Calculates softmax probability scores for experts"
+          },
+          {
+            "title": "Specialized Experts",
+            "desc": "Only Top-2 neural feed-forward nets execute"
+          },
+          {
+            "title": "Weighted Combination",
+            "desc": "Sums outputs into final high-accuracy token"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "You get the reasoning power of a massive frontier model with the speed and inference cost of a tiny lightweight model.",
+      "props": {
+        "title": "Why MoE Conquered AI",
+        "items": [
+          "Powers Mixtral 8x7B, DeepSeek V3 & GPT-4 architecture",
+          "Trains on larger datasets with much lower electrical power",
+          "Drastically lowers per-token API inference pricing",
+          "Enables open weights models to rival proprietary giants"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily AI breakthroughs, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Understand Frontier AI",
+        "subtitle": "Daily AI & Deep Learning Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

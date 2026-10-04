@@ -1,0 +1,93 @@
+{
+  "title": "Raft Consensus: How Clusters Stay in Sync",
+  "aspectRatio": "9:16",
+  "theme": "cloud-cyan",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "How do thousands of servers in a cluster agree on truth when nodes crash and networks split? The answer is Raft.",
+      "props": {
+        "title": "Raft Consensus Explained",
+        "subtitle": "How Kubernetes & etcd Agree on Distributed State",
+        "badge": "DISTRIBUTED CONSENSUS",
+        "tags": ["Kubernetes", "Raft", "DistributedSystems", "etcd"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ArchitectureFlow",
+      "narration": "Raft breaks distributed consensus into three simple states: Follower, Candidate, and Leader. Heartbeats maintain leadership while randomized timers trigger instant elections.",
+      "props": {
+        "title": "Raft Consensus Protocol",
+        "activeStepIndex": 2,
+        "steps": [
+          {
+            "title": "Follower State",
+            "desc": "Listens for leader heartbeats & appends log entries"
+          },
+          {
+            "title": "Election Timeout",
+            "desc": "Randomized timer triggers candidate election"
+          },
+          {
+            "title": "Leader Quorum",
+            "desc": "Majority votes elect new cluster leader"
+          },
+          {
+            "title": "Log Replication",
+            "desc": "Leader replicates writes to majority of nodes"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ComparisonCard",
+      "narration": "Older Paxos algorithms were notoriously complex and impossible to implement correctly. Raft proved that distributed consensus could be understandable and rock solid.",
+      "props": {
+        "title": "Paxos vs Raft",
+        "leftTitle": "Classic Multi-Paxos",
+        "leftPoints": [
+          "Notoriously complex state machine transitions",
+          "Difficult to implement without edge-case bugs",
+          "Decentralized leaderless confusion"
+        ],
+        "rightTitle": "Raft Consensus Protocol",
+        "rightPoints": [
+          "Decomposed into distinct understandable phases",
+          "Strong leader coordinates all log writes",
+          "Formal mathematical proofs of correctness"
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "etcd, CockroachDB, and Apache Kafka KRaft use Raft quorums to guarantee zero data loss even during hardware failures.",
+      "props": {
+        "title": "Why Modern Clouds Depend on Raft",
+        "items": [
+          "Guarantees linearizable consistency across cluster partitions",
+          "Tolerates minority node failures with automatic recovery",
+          "Powers the Kubernetes control plane through etcd",
+          "Replaced ZooKeeper inside Apache Kafka KRaft"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily distributed systems deep dives, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master Cloud Infrastructure",
+        "subtitle": "Daily Distributed Systems & Cloud Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

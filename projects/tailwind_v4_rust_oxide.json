@@ -1,0 +1,81 @@
+{
+  "title": "Why Tailwind CSS v4 Ditched PostCSS for Rust",
+  "aspectRatio": "9:16",
+  "theme": "cloud-cyan",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Tailwind CSS version 4 was completely rewritten from scratch. PostCSS and tailwind config are officially dead.",
+      "props": {
+        "title": "Why Tailwind v4 Ditched PostCSS for Rust",
+        "subtitle": "The Oxide Engine & 100x Faster Builds",
+        "badge": "FRONTEND TOOLING",
+        "tags": ["TailwindCSS", "Rust", "WebDev", "Performance"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "Under version 3, Tailwind relied on JavaScript, PostCSS plugins, and heavy node modules, taking several seconds to compile large design systems.",
+      "props": {
+        "title": "Tailwind v3 vs Tailwind v4",
+        "leftTitle": "Tailwind v3 (JavaScript)",
+        "leftPoints": [
+          "Requires PostCSS & heavy node_modules",
+          "Complex tailwind.config.js setup",
+          "Full build takes 3 to 10 seconds"
+        ],
+        "rightTitle": "Tailwind v4 (Rust Oxide)",
+        "rightPoints": [
+          "Single unified Rust compiler binary",
+          "Zero-config CSS-first @theme directive",
+          "Sub-100ms builds powered by Lightning CSS"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "CodeExplainer",
+      "narration": "Version 4 replaces JavaScript with Oxide, a standalone Rust engine powered by Lightning CSS, cutting build times down to milliseconds.",
+      "props": {
+        "language": "css",
+        "filename": "global.css",
+        "code": "/* Tailwind v4: No config file needed! */\n@import \"tailwindcss\";\n\n@theme {\n  --color-primary: #06b6d4;\n  --font-display: 'Inter', sans-serif;\n}\n\n/* Compiles in under 25ms with Rust Oxide */",
+        "highlightLines": [2, 4, 5],
+        "lineNotes": [
+          { "line": 2, "note": "One import replaces all PostCSS plugins" },
+          { "line": 4, "note": "Native CSS variables define the design theme" }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "You get zero configuration files, native CSS theme variables, and instant compilation that keeps up with typing speed.",
+      "props": {
+        "title": "Key Wins in Tailwind v4",
+        "items": [
+          "10x to 100x faster incremental rebuilds in Rust",
+          "Zero JavaScript dependency overhead during bundling",
+          "CSS-first theme configuration via native @theme",
+          "Automatic 35% smaller production bundle sizes"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily frontend engineering breakthroughs, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Modernize Your Stack",
+        "subtitle": "Daily Frontend & Tooling Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

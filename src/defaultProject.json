@@ -1,7 +1,7 @@
 {
-  "title": "How Stripe Stops Double Charges",
+  "title": "HNSW: How AI Searches 1B Vectors in 5ms",
   "aspectRatio": "9:16",
-  "theme": "titanium-minimal",
+  "theme": "cyberpunk-ai",
   "bgm": true,
   "engine": "kokoro",
   "voice": "am_adam",
@@ -9,111 +9,106 @@
     {
       "id": "scene_1",
       "type": "TitleCard",
-      "narration": "What happens when your internet disconnects right after clicking pay? Why doesn't Stripe charge your credit card twice?",
+      "narration": "How do vector databases search through one billion embeddings in under five milliseconds? The algorithm is HNSW.",
       "props": {
-        "title": "How Stripe Stops Double Charges",
-        "subtitle": "The Architecture of Idempotency Keys",
-        "badge": "DISTRIBUTED SYSTEMS",
+        "title": "HNSW: 1 Billion Vectors in 5ms",
+        "subtitle": "Hierarchical Navigable Small World Graphs",
+        "badge": "VECTOR SEARCH",
         "tags": [
-          "Stripe",
-          "SystemDesign",
-          "APIs",
-          "Fintech"
+          "AI",
+          "VectorDB",
+          "RAG",
+          "Embeddings"
         ]
       },
       "audioFile": "audio/scene_1.mp3",
-      "durationSec": 6.48,
-      "durationInFrames": 194,
+      "durationSec": 7.61,
+      "durationInFrames": 228,
       "words": [
         {
-          "word": "What",
+          "word": "How",
           "start": 0.05,
-          "end": 0.288
+          "end": 0.275
         },
         {
-          "word": "happens",
-          "start": 0.288,
-          "end": 0.706
+          "word": "do",
+          "start": 0.275,
+          "end": 0.426
         },
         {
-          "word": "when",
-          "start": 0.706,
-          "end": 0.944
+          "word": "vector",
+          "start": 0.426,
+          "end": 0.876
         },
         {
-          "word": "your",
-          "start": 0.944,
-          "end": 1.183
+          "word": "databases",
+          "start": 0.876,
+          "end": 1.552
         },
         {
-          "word": "internet",
-          "start": 1.183,
-          "end": 1.659
+          "word": "search",
+          "start": 1.552,
+          "end": 2.003
         },
         {
-          "word": "disconnects",
-          "start": 1.659,
-          "end": 2.315
+          "word": "through",
+          "start": 2.003,
+          "end": 2.529
         },
         {
-          "word": "right",
-          "start": 2.315,
-          "end": 2.613
+          "word": "one",
+          "start": 2.529,
+          "end": 2.754
         },
         {
-          "word": "after",
-          "start": 2.613,
-          "end": 2.911
+          "word": "billion",
+          "start": 2.754,
+          "end": 3.28
         },
         {
-          "word": "clicking",
-          "start": 2.911,
-          "end": 3.388
+          "word": "embeddings",
+          "start": 3.28,
+          "end": 4.031
         },
         {
-          "word": "pay?",
-          "start": 3.388,
-          "end": 3.626
+          "word": "in",
+          "start": 4.031,
+          "end": 4.181
         },
         {
-          "word": "Why",
-          "start": 3.626,
-          "end": 3.805
+          "word": "under",
+          "start": 4.181,
+          "end": 4.557
         },
         {
-          "word": "doesn't",
-          "start": 3.805,
-          "end": 4.223
+          "word": "five",
+          "start": 4.557,
+          "end": 4.857
         },
         {
-          "word": "Stripe",
-          "start": 4.223,
-          "end": 4.58
+          "word": "milliseconds?",
+          "start": 4.857,
+          "end": 5.834
         },
         {
-          "word": "charge",
-          "start": 4.58,
-          "end": 4.938
+          "word": "The",
+          "start": 5.834,
+          "end": 6.059
         },
         {
-          "word": "your",
-          "start": 4.938,
-          "end": 5.176
+          "word": "algorithm",
+          "start": 6.059,
+          "end": 6.735
         },
         {
-          "word": "credit",
-          "start": 5.176,
-          "end": 5.534
+          "word": "is",
+          "start": 6.735,
+          "end": 6.885
         },
         {
-          "word": "card",
-          "start": 5.534,
-          "end": 5.772
-        },
-        {
-          "word": "twice?",
-          "start": 5.772,
-          "end": 6.13
+          "word": "HNSW.",
+          "start": 6.885,
+          "end": 7.261
         }
       ],
       "startFrame": 0
@@ -121,467 +116,490 @@
     {
       "id": "scene_2",
       "type": "ComparisonCard",
-      "narration": "In distributed networks, timeouts happen constantly. Without idempotency, automatic client retries can accidentally create multiple duplicate charges.",
+      "narration": "Brute force search compares your query vector against every single vector in the database, taking several minutes as datasets grow.",
       "props": {
-        "title": "Handling Network Timeouts",
-        "leftTitle": "Without Idempotency",
+        "title": "Exact KNN vs HNSW Graph",
+        "leftTitle": "Brute Force KNN",
         "leftPoints": [
-          "Network drops response after credit card charge",
-          "Client automatically retries HTTP POST request",
-          "Customer is charged twice for a single order"
+          "O(N * D) full linear scan of database",
+          "Calculates dot-product for every item",
+          "Takes several seconds to minutes on large scale"
         ],
-        "rightTitle": "With Idempotency Key",
+        "rightTitle": "HNSW Graph Index",
         "rightPoints": [
-          "Client generates unique UUID in request header",
-          "Server atomically locks key & caches output",
-          "Retries return cached receipt with zero double charge"
+          "Logarithmic O(log N) approximate search",
+          "Multi-layer hierarchical skip-graph",
+          "Returns nearest neighbors in 2 to 5 milliseconds"
         ]
       },
       "audioFile": "audio/scene_2.mp3",
-      "durationSec": 9.89,
-      "durationInFrames": 297,
+      "durationSec": 7.5,
+      "durationInFrames": 225,
       "words": [
         {
-          "word": "In",
+          "word": "Brute",
           "start": 0.05,
-          "end": 0.192
+          "end": 0.367
         },
         {
-          "word": "distributed",
-          "start": 0.192,
-          "end": 0.971
+          "word": "force",
+          "start": 0.367,
+          "end": 0.684
         },
         {
-          "word": "networks,",
-          "start": 0.971,
-          "end": 1.609
+          "word": "search",
+          "start": 0.684,
+          "end": 1.065
         },
         {
-          "word": "timeouts",
-          "start": 1.609,
-          "end": 2.175
+          "word": "compares",
+          "start": 1.065,
+          "end": 1.572
         },
         {
-          "word": "happen",
-          "start": 2.175,
-          "end": 2.6
+          "word": "your",
+          "start": 1.572,
+          "end": 1.826
         },
         {
-          "word": "constantly.",
-          "start": 2.6,
-          "end": 3.38
+          "word": "query",
+          "start": 1.826,
+          "end": 2.143
         },
         {
-          "word": "Without",
-          "start": 3.38,
-          "end": 3.876
+          "word": "vector",
+          "start": 2.143,
+          "end": 2.524
         },
         {
-          "word": "idempotency,",
-          "start": 3.876,
-          "end": 4.726
+          "word": "against",
+          "start": 2.524,
+          "end": 2.968
         },
         {
-          "word": "automatic",
-          "start": 4.726,
-          "end": 5.363
+          "word": "every",
+          "start": 2.968,
+          "end": 3.285
         },
         {
-          "word": "client",
-          "start": 5.363,
-          "end": 5.789
+          "word": "single",
+          "start": 3.285,
+          "end": 3.665
         },
         {
-          "word": "retries",
-          "start": 5.789,
-          "end": 6.284
+          "word": "vector",
+          "start": 3.665,
+          "end": 4.046
         },
         {
-          "word": "can",
-          "start": 6.284,
-          "end": 6.497
+          "word": "in",
+          "start": 4.046,
+          "end": 4.173
         },
         {
-          "word": "accidentally",
-          "start": 6.497,
-          "end": 7.347
+          "word": "the",
+          "start": 4.173,
+          "end": 4.363
         },
         {
-          "word": "create",
-          "start": 7.347,
-          "end": 7.772
+          "word": "database,",
+          "start": 4.363,
+          "end": 4.934
         },
         {
-          "word": "multiple",
-          "start": 7.772,
-          "end": 8.339
+          "word": "taking",
+          "start": 4.934,
+          "end": 5.315
         },
         {
-          "word": "duplicate",
-          "start": 8.339,
-          "end": 8.977
+          "word": "several",
+          "start": 5.315,
+          "end": 5.759
         },
         {
-          "word": "charges.",
-          "start": 8.977,
-          "end": 9.543
+          "word": "minutes",
+          "start": 5.759,
+          "end": 6.203
+        },
+        {
+          "word": "as",
+          "start": 6.203,
+          "end": 6.329
+        },
+        {
+          "word": "datasets",
+          "start": 6.329,
+          "end": 6.837
+        },
+        {
+          "word": "grow.",
+          "start": 6.837,
+          "end": 7.154
         }
       ],
-      "startFrame": 194
+      "startFrame": 228
     },
     {
       "id": "scene_3",
-      "type": "CodeExplainer",
-      "narration": "When Stripe receives an idempotency key, it acquires an atomic lock in the database. If a retry arrives, Stripe simply replays the original cached response.",
+      "type": "ArchitectureFlow",
+      "narration": "HNSW builds a multi-layer graph inspired by skip lists. Top layers take giant leaps across vector space, while lower layers zoom into nearest neighbors.",
       "props": {
-        "language": "typescript",
-        "filename": "stripe_charge.ts",
-        "code": "// 1. Client sends request with unique idempotency key\nconst charge = await stripe.charges.create({\n  amount: 2000,\n  currency: 'usd',\n  source: 'tok_visa',\n}, {\n  idempotencyKey: 'checkout_session_9281a',\n});\n\n// 2. Server checks atomic lock:\n// If key completed -> replays original response!\n// If key in-flight -> locks to prevent duplicate execution",
-        "highlightLines": [
-          7,
-          11,
-          12
-        ],
-        "lineNotes": [
+        "title": "HNSW Multi-Layer Traversal",
+        "activeStepIndex": 1,
+        "steps": [
           {
-            "line": 7,
-            "note": "Unique client-generated token"
+            "title": "Layer 2: Sparse Highway",
+            "desc": "Long-distance jumps across semantic clusters"
           },
           {
-            "line": 11,
-            "note": "Replays cached result on network retry"
+            "title": "Layer 1: Neighborhood",
+            "desc": "Transitions to denser sub-graph"
           },
           {
-            "line": 12,
-            "note": "Atomic lock blocks race conditions"
+            "title": "Layer 0: Dense Base",
+            "desc": "Greedy search converges on exact nearest vectors"
+          },
+          {
+            "title": "Top-K Results",
+            "desc": "Returns relevant context chunks for LLM RAG"
           }
         ]
       },
       "audioFile": "audio/scene_3.mp3",
-      "durationSec": 9.85,
-      "durationInFrames": 296,
+      "durationSec": 10.15,
+      "durationInFrames": 304,
       "words": [
         {
-          "word": "When",
+          "word": "HNSW",
           "start": 0.05,
-          "end": 0.336
+          "end": 0.352
         },
         {
-          "word": "Stripe",
-          "start": 0.336,
-          "end": 0.766
-        },
-        {
-          "word": "receives",
-          "start": 0.766,
-          "end": 1.339
-        },
-        {
-          "word": "an",
-          "start": 1.339,
-          "end": 1.482
-        },
-        {
-          "word": "idempotency",
-          "start": 1.482,
-          "end": 2.269
-        },
-        {
-          "word": "key,",
-          "start": 2.269,
-          "end": 2.556
-        },
-        {
-          "word": "it",
-          "start": 2.556,
-          "end": 2.699
-        },
-        {
-          "word": "acquires",
-          "start": 2.699,
-          "end": 3.272
-        },
-        {
-          "word": "an",
-          "start": 3.272,
-          "end": 3.415
-        },
-        {
-          "word": "atomic",
-          "start": 3.415,
-          "end": 3.845
-        },
-        {
-          "word": "lock",
-          "start": 3.845,
-          "end": 4.131
-        },
-        {
-          "word": "in",
-          "start": 4.131,
-          "end": 4.274
-        },
-        {
-          "word": "the",
-          "start": 4.274,
-          "end": 4.489
-        },
-        {
-          "word": "database.",
-          "start": 4.489,
-          "end": 5.133
-        },
-        {
-          "word": "If",
-          "start": 5.133,
-          "end": 5.277
+          "word": "builds",
+          "start": 0.352,
+          "end": 0.806
         },
         {
           "word": "a",
-          "start": 5.277,
-          "end": 5.348
+          "start": 0.806,
+          "end": 0.881
         },
         {
-          "word": "retry",
-          "start": 5.348,
-          "end": 5.706
+          "word": "multi-layer",
+          "start": 0.881,
+          "end": 1.713
         },
         {
-          "word": "arrives,",
-          "start": 5.706,
-          "end": 6.279
+          "word": "graph",
+          "start": 1.713,
+          "end": 2.091
         },
         {
-          "word": "Stripe",
-          "start": 6.279,
-          "end": 6.708
+          "word": "inspired",
+          "start": 2.091,
+          "end": 2.695
         },
         {
-          "word": "simply",
-          "start": 6.708,
-          "end": 7.138
+          "word": "by",
+          "start": 2.695,
+          "end": 2.846
         },
         {
-          "word": "replays",
-          "start": 7.138,
-          "end": 7.639
+          "word": "skip",
+          "start": 2.846,
+          "end": 3.149
         },
         {
-          "word": "the",
-          "start": 7.639,
-          "end": 7.854
+          "word": "lists.",
+          "start": 3.149,
+          "end": 3.602
         },
         {
-          "word": "original",
-          "start": 7.854,
-          "end": 8.427
+          "word": "Top",
+          "start": 3.602,
+          "end": 3.829
         },
         {
-          "word": "cached",
-          "start": 8.427,
-          "end": 8.856
+          "word": "layers",
+          "start": 3.829,
+          "end": 4.282
         },
         {
-          "word": "response.",
-          "start": 8.856,
-          "end": 9.501
+          "word": "take",
+          "start": 4.282,
+          "end": 4.585
+        },
+        {
+          "word": "giant",
+          "start": 4.585,
+          "end": 4.962
+        },
+        {
+          "word": "leaps",
+          "start": 4.962,
+          "end": 5.34
+        },
+        {
+          "word": "across",
+          "start": 5.34,
+          "end": 5.794
+        },
+        {
+          "word": "vector",
+          "start": 5.794,
+          "end": 6.247
+        },
+        {
+          "word": "space,",
+          "start": 6.247,
+          "end": 6.701
+        },
+        {
+          "word": "while",
+          "start": 6.701,
+          "end": 7.079
+        },
+        {
+          "word": "lower",
+          "start": 7.079,
+          "end": 7.456
+        },
+        {
+          "word": "layers",
+          "start": 7.456,
+          "end": 7.91
+        },
+        {
+          "word": "zoom",
+          "start": 7.91,
+          "end": 8.212
+        },
+        {
+          "word": "into",
+          "start": 8.212,
+          "end": 8.515
+        },
+        {
+          "word": "nearest",
+          "start": 8.515,
+          "end": 9.044
+        },
+        {
+          "word": "neighbors.",
+          "start": 9.044,
+          "end": 9.799
         }
       ],
-      "startFrame": 491
+      "startFrame": 453
     },
     {
       "id": "scene_4",
       "type": "SummaryList",
-      "narration": "This simple pattern guarantees exactly-once processing even over unreliable networks, saving millions in customer chargebacks.",
+      "narration": "Pinecone, Qdrant, and Milvus use HNSW to deliver sub-ten millisecond retrieval for retrieval augmented generation at massive scale.",
       "props": {
-        "title": "Idempotency Architecture Rules",
+        "title": "Why Vector DBs Rely On HNSW",
         "items": [
-          "Generate unique keys client-side before sending HTTP request",
-          "Acquire atomic distributed lock (Redis or DB) upon arrival",
-          "Validate request payload hash to prevent key tampering",
-          "Persist final HTTP response with 24-hour expiration TTL"
+          "Delivers 99%+ recall accuracy at extreme speed",
+          "Logarithmic O(log N) search scaling with dataset size",
+          "Underpins Pinecone, Qdrant, pgvector, and Weaviate",
+          "Powers lightning-fast RAG pipelines for frontier LLMs"
         ]
       },
       "audioFile": "audio/scene_4.mp3",
-      "durationSec": 8.17,
-      "durationInFrames": 245,
+      "durationSec": 9.42,
+      "durationInFrames": 283,
       "words": [
         {
-          "word": "This",
+          "word": "Pinecone,",
           "start": 0.05,
-          "end": 0.327
+          "end": 0.762
         },
         {
-          "word": "simple",
-          "start": 0.327,
-          "end": 0.743
+          "word": "Qdrant,",
+          "start": 0.762,
+          "end": 1.317
         },
         {
-          "word": "pattern",
-          "start": 0.743,
-          "end": 1.229
+          "word": "and",
+          "start": 1.317,
+          "end": 1.554
         },
         {
-          "word": "guarantees",
-          "start": 1.229,
-          "end": 1.922
+          "word": "Milvus",
+          "start": 1.554,
+          "end": 2.029
         },
         {
-          "word": "exactly-once",
-          "start": 1.922,
-          "end": 2.754
+          "word": "use",
+          "start": 2.029,
+          "end": 2.266
         },
         {
-          "word": "processing",
-          "start": 2.754,
-          "end": 3.447
+          "word": "HNSW",
+          "start": 2.266,
+          "end": 2.583
         },
         {
-          "word": "even",
-          "start": 3.447,
-          "end": 3.725
+          "word": "to",
+          "start": 2.583,
+          "end": 2.741
         },
         {
-          "word": "over",
-          "start": 3.725,
-          "end": 4.002
+          "word": "deliver",
+          "start": 2.741,
+          "end": 3.295
         },
         {
-          "word": "unreliable",
-          "start": 4.002,
-          "end": 4.695
+          "word": "sub-ten",
+          "start": 3.295,
+          "end": 3.85
         },
         {
-          "word": "networks,",
-          "start": 4.695,
-          "end": 5.319
+          "word": "millisecond",
+          "start": 3.85,
+          "end": 4.72
         },
         {
-          "word": "saving",
-          "start": 5.319,
-          "end": 5.735
+          "word": "retrieval",
+          "start": 4.72,
+          "end": 5.433
         },
         {
-          "word": "millions",
-          "start": 5.735,
-          "end": 6.29
+          "word": "for",
+          "start": 5.433,
+          "end": 5.67
         },
         {
-          "word": "in",
-          "start": 6.29,
-          "end": 6.429
+          "word": "retrieval",
+          "start": 5.67,
+          "end": 6.383
         },
         {
-          "word": "customer",
-          "start": 6.429,
-          "end": 6.983
+          "word": "augmented",
+          "start": 6.383,
+          "end": 7.095
         },
         {
-          "word": "chargebacks.",
-          "start": 6.983,
-          "end": 7.815
+          "word": "generation",
+          "start": 7.095,
+          "end": 7.887
+        },
+        {
+          "word": "at",
+          "start": 7.887,
+          "end": 8.045
+        },
+        {
+          "word": "massive",
+          "start": 8.045,
+          "end": 8.599
+        },
+        {
+          "word": "scale.",
+          "start": 8.599,
+          "end": 9.074
         }
       ],
-      "startFrame": 787
+      "startFrame": 757
     },
     {
       "id": "scene_5",
       "type": "OutroCard",
-      "narration": "Drop a like, subscribe for daily system design breakdowns, and follow me on Twitter at mashukjim.",
+      "narration": "Drop a like, subscribe for daily AI search breakthroughs, and follow me on Twitter at mashukjim.",
       "props": {
-        "title": "Design Resilient Systems",
-        "subtitle": "Daily Engineering & API Architecture Deep Dives",
+        "title": "Build Frontier AI Systems",
+        "subtitle": "Daily AI & Vector Search Deep Dives",
         "twitterHandle": "@mashukjim",
         "youtubePrompt": "Like & Subscribe"
       },
       "audioFile": "audio/scene_5.mp3",
-      "durationSec": 5.95,
-      "durationInFrames": 178,
+      "durationSec": 5.82,
+      "durationInFrames": 175,
       "words": [
         {
           "word": "Drop",
           "start": 0.05,
-          "end": 0.321
+          "end": 0.318
         },
         {
           "word": "a",
-          "start": 0.321,
-          "end": 0.388
+          "start": 0.318,
+          "end": 0.384
         },
         {
           "word": "like,",
-          "start": 0.388,
-          "end": 0.726
+          "start": 0.384,
+          "end": 0.719
         },
         {
           "word": "subscribe",
-          "start": 0.726,
-          "end": 1.335
+          "start": 0.719,
+          "end": 1.321
         },
         {
           "word": "for",
-          "start": 1.335,
-          "end": 1.538
+          "start": 1.321,
+          "end": 1.522
         },
         {
           "word": "daily",
-          "start": 1.538,
-          "end": 1.876
+          "start": 1.522,
+          "end": 1.856
         },
         {
-          "word": "system",
-          "start": 1.876,
-          "end": 2.282
+          "word": "AI",
+          "start": 1.856,
+          "end": 1.99
         },
         {
-          "word": "design",
-          "start": 2.282,
-          "end": 2.688
+          "word": "search",
+          "start": 1.99,
+          "end": 2.391
         },
         {
-          "word": "breakdowns,",
-          "start": 2.688,
-          "end": 3.432
+          "word": "breakthroughs,",
+          "start": 2.391,
+          "end": 3.328
         },
         {
           "word": "and",
-          "start": 3.432,
-          "end": 3.635
+          "start": 3.328,
+          "end": 3.529
         },
         {
           "word": "follow",
-          "start": 3.635,
-          "end": 4.041
+          "start": 3.529,
+          "end": 3.93
         },
         {
           "word": "me",
-          "start": 4.041,
-          "end": 4.176
+          "start": 3.93,
+          "end": 4.064
         },
         {
           "word": "on",
-          "start": 4.176,
-          "end": 4.311
+          "start": 4.064,
+          "end": 4.198
         },
         {
           "word": "Twitter",
-          "start": 4.311,
-          "end": 4.785
+          "start": 4.198,
+          "end": 4.666
         },
         {
           "word": "at",
-          "start": 4.785,
-          "end": 4.92
+          "start": 4.666,
+          "end": 4.8
         },
         {
           "word": "mashukjim.",
-          "start": 4.92,
-          "end": 5.597
+          "start": 4.8,
+          "end": 5.469
         }
       ],
-      "startFrame": 1032
+      "startFrame": 1040
     }
   ],
-  "totalDurationFrames": 1210,
-  "totalDurationSec": 40.33
+  "totalDurationFrames": 1215,
+  "totalDurationSec": 40.5
 }

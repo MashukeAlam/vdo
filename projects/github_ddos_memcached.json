@@ -1,0 +1,93 @@
+{
+  "title": "How GitHub Survived a 1.35 Tbps DDoS",
+  "aspectRatio": "9:16",
+  "theme": "incident-amber",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "In 2018, GitHub was hit with the largest DDoS attack in internet history: 1.35 terabits per second. Here is how they survived.",
+      "props": {
+        "title": "How GitHub Survived a 1.35 Tbps DDoS",
+        "subtitle": "The 51,000x Memcached Amplification Attack",
+        "badge": "INCIDENT BREAKDOWN",
+        "tags": ["Security", "Networking", "DDoS", "GitHub"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ArchitectureFlow",
+      "narration": "Attackers abused open Memcached servers listening on UDP port 11211, sending tiny requests with GitHub's spoofed IP to unleash a fifty-thousand times amplification flood.",
+      "props": {
+        "title": "Memcached Amplification Attack",
+        "activeStepIndex": 1,
+        "steps": [
+          {
+            "title": "Spoofed UDP Packet",
+            "desc": "Attacker sends 1-byte request faking GitHub IP"
+          },
+          {
+            "title": "Open Memcached (11211)",
+            "desc": "100k exposed servers amplify payload 51,000x"
+          },
+          {
+            "title": "1.35 Tbps Ingress Flood",
+            "desc": "126.9 million packets/sec slam GitHub edge"
+          },
+          {
+            "title": "BGP Route Scrubbing",
+            "desc": "Reroutes traffic through Akamai Prolexic"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ComparisonCard",
+      "narration": "Standard attacks generate small replies. Memcached UDP amplified a one-byte request into over fifty kilobytes of malicious traffic directed straight at GitHub's edge.",
+      "props": {
+        "title": "Why Memcached Was Deadly",
+        "leftTitle": "Standard TCP Attack",
+        "leftPoints": [
+          "Handshake prevents IP spoofing",
+          "1x request produces 1x response size",
+          "Bandwidth limited by botnet egress"
+        ],
+        "rightTitle": "Memcached UDP Amplification",
+        "rightPoints": [
+          "Stateless UDP allows faking target victim IP",
+          "51,000x payload amplification factor",
+          "100 Mbps uplink creates 5 Terabits of flood"
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "GitHub's automated monitoring rerouted BGP traffic to Akamai Prolexic scrubbers, filtering the flood and restoring full service in just eight minutes.",
+      "props": {
+        "title": "Key Incident Takeaways",
+        "items": [
+          "Automated telemetry triggered BGP shift within seconds",
+          "Never expose UDP on caching layers like Memcached",
+          "ISPs implemented source-address anti-spoofing (BCP 38)",
+          "Back online in 8 minutes with zero data corruption"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily networking disaster breakdowns, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Stay Incident Resilient",
+        "subtitle": "Daily Security & Networking Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

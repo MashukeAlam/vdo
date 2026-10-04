@@ -1,0 +1,81 @@
+{
+  "title": "Consistent Hashing: The Distributed Secret",
+  "aspectRatio": "9:16",
+  "theme": "titanium-minimal",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "What happens when you add a new database node to a cluster? If you use simple modulo hashing, your entire cache collapses.",
+      "props": {
+        "title": "Consistent Hashing Explained",
+        "subtitle": "How Discord & Dynamo Rebalance With Zero Downtime",
+        "badge": "DISTRIBUTED SYSTEMS",
+        "tags": ["SystemDesign", "DistributedSystems", "Hashing", "Databases"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "With modulo hashing, changing the number of servers forces nearly one hundred percent of keys to remap, triggering massive cache stampedes.",
+      "props": {
+        "title": "Modulo Hashing vs Hash Ring",
+        "leftTitle": "Naive Modulo (hash % N)",
+        "leftPoints": [
+          "Adding 1 node changes N to N+1",
+          "Remaps almost 100% of cached keys",
+          "Overwhelms primary database with cache misses"
+        ],
+        "rightTitle": "Consistent Hashing Ring",
+        "rightPoints": [
+          "Keys & servers mapped to 360-degree ring",
+          "Only moves K / N keys when nodes scale",
+          "Remaining 95%+ of cache keys stay intact"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "CodeExplainer",
+      "narration": "Consistent hashing maps nodes and keys onto a virtual ring. Adding or removing a server only moves a tiny fraction of data to neighboring nodes.",
+      "props": {
+        "language": "python",
+        "filename": "hash_ring.py",
+        "code": "import bisect, hashlib\n\nclass HashRing:\n    def __init__(self, nodes, replicas=100):\n        self.ring = [] # sorted virtual node hashes\n        self.nodes = {}\n        # Add each node multiple times to balance load\n        for n in nodes:\n            for i in range(replicas):\n                h = int(hashlib.md5(f'{n}:{i}'.encode()).hexdigest(), 16)\n                self.ring.append(h)\n                self.nodes[h] = n\n        self.ring.sort()\n\n    def get_node(self, key):\n        h = int(hashlib.md5(key.encode()).hexdigest(), 16)\n        idx = bisect.bisect_right(self.ring, h) % len(self.ring)\n        return self.nodes[self.ring[idx]]",
+        "highlightLines": [15, 16],
+        "lineNotes": [
+          { "line": 15, "note": "Binary search on sorted virtual ring" },
+          { "line": 16, "note": "O(log N) lookup time for any key" }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "Discord, DynamoDB, and Memcached use virtual nodes on the ring to distribute load evenly with zero downtime rebalancing.",
+      "props": {
+        "title": "Why Distributed Systems Rely On It",
+        "items": [
+          "Virtual node replication ensures uniform data distribution",
+          "Smooth scale-out during Black Friday traffic surges",
+          "Eliminates cascading database outage stampedes",
+          "Powers Amazon Dynamo, Discord Guilds & Apache Cassandra"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily distributed systems deep dives, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Architect High Scale Systems",
+        "subtitle": "Daily System Design & Distributed Systems Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}
