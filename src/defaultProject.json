@@ -1,7 +1,7 @@
 {
-  "title": "How 4-Bit Quantization Runs 70B AI on a Laptop",
+  "title": "Jev AI Primitives: Stop Parsing LLM JSON",
   "aspectRatio": "9:16",
-  "theme": "cyberpunk-ai",
+  "theme": "cloud-cyan",
   "bgm": true,
   "engine": "kokoro",
   "voice": "am_adam",
@@ -9,136 +9,116 @@
     {
       "id": "scene_1",
       "type": "TitleCard",
-      "narration": "How can you run a massive seventy-billion parameter AI model on a regular laptop without crashing your memory? The magic is four-bit quantization.",
+      "narration": "Still writing hundred-line prompts just to get clean JSON from an AI? Meet the three typed primitives powering Jev.",
       "props": {
-        "title": "Run 70B AI on a Laptop",
-        "subtitle": "How 4-Bit Quantization Slashes VRAM by 75%",
-        "badge": "LOCAL AI REVOLUTION",
+        "title": "Jev AI Primitives: Stop Prompting JSON",
+        "subtitle": "Choice, Score & Noul: Type-Safe AI Decision Primitives",
+        "badge": "TYPE-SAFE AI GUIDE",
         "tags": [
-          "AI",
-          "LLMs",
-          "Quantization",
-          "llama.cpp"
+          "JevAI",
+          "TypeScript",
+          "AIArchitecture",
+          "APIs"
         ]
       },
       "audioFile": "audio/scene_1.mp3",
-      "durationSec": 8.98,
-      "durationInFrames": 269,
+      "durationSec": 7.31,
+      "durationInFrames": 219,
       "words": [
         {
-          "word": "How",
+          "word": "Still",
           "start": 0.05,
-          "end": 0.257
+          "end": 0.406
         },
         {
-          "word": "can",
-          "start": 0.257,
-          "end": 0.465
+          "word": "writing",
+          "start": 0.406,
+          "end": 0.905
         },
         {
-          "word": "you",
-          "start": 0.465,
-          "end": 0.672
+          "word": "hundred-line",
+          "start": 0.905,
+          "end": 1.76
         },
         {
-          "word": "run",
-          "start": 0.672,
-          "end": 0.88
+          "word": "prompts",
+          "start": 1.76,
+          "end": 2.259
         },
         {
-          "word": "a",
-          "start": 0.88,
-          "end": 0.949
+          "word": "just",
+          "start": 2.259,
+          "end": 2.544
         },
         {
-          "word": "massive",
-          "start": 0.949,
-          "end": 1.433
+          "word": "to",
+          "start": 2.544,
+          "end": 2.687
         },
         {
-          "word": "seventy-billion",
-          "start": 1.433,
-          "end": 2.471
+          "word": "get",
+          "start": 2.687,
+          "end": 2.9
         },
         {
-          "word": "parameter",
-          "start": 2.471,
-          "end": 3.093
+          "word": "clean",
+          "start": 2.9,
+          "end": 3.257
         },
         {
-          "word": "AI",
-          "start": 3.093,
-          "end": 3.231
+          "word": "JSON",
+          "start": 3.257,
+          "end": 3.542
         },
         {
-          "word": "model",
-          "start": 3.231,
-          "end": 3.577
+          "word": "from",
+          "start": 3.542,
+          "end": 3.827
         },
         {
-          "word": "on",
-          "start": 3.577,
-          "end": 3.716
+          "word": "an",
+          "start": 3.827,
+          "end": 3.969
         },
         {
-          "word": "a",
-          "start": 3.716,
-          "end": 3.785
+          "word": "AI?",
+          "start": 3.969,
+          "end": 4.183
         },
         {
-          "word": "regular",
-          "start": 3.785,
-          "end": 4.269
+          "word": "Meet",
+          "start": 4.183,
+          "end": 4.468
         },
         {
-          "word": "laptop",
-          "start": 4.269,
-          "end": 4.684
+          "word": "the",
+          "start": 4.468,
+          "end": 4.682
         },
         {
-          "word": "without",
-          "start": 4.684,
-          "end": 5.168
+          "word": "three",
+          "start": 4.682,
+          "end": 5.038
         },
         {
-          "word": "crashing",
-          "start": 5.168,
-          "end": 5.721
+          "word": "typed",
+          "start": 5.038,
+          "end": 5.394
         },
         {
-          "word": "your",
-          "start": 5.721,
-          "end": 5.998
+          "word": "primitives",
+          "start": 5.394,
+          "end": 6.107
         },
         {
-          "word": "memory?",
-          "start": 5.998,
-          "end": 6.482
+          "word": "powering",
+          "start": 6.107,
+          "end": 6.677
         },
         {
-          "word": "The",
-          "start": 6.482,
-          "end": 6.689
-        },
-        {
-          "word": "magic",
-          "start": 6.689,
-          "end": 7.035
-        },
-        {
-          "word": "is",
-          "start": 7.035,
-          "end": 7.174
-        },
-        {
-          "word": "four-bit",
-          "start": 7.174,
-          "end": 7.727
-        },
-        {
-          "word": "quantization.",
-          "start": 7.727,
-          "end": 8.626
+          "word": "Jev.",
+          "start": 6.677,
+          "end": 6.962
         }
       ],
       "startFrame": 0
@@ -146,434 +126,426 @@
     {
       "id": "scene_2",
       "type": "ComparisonCard",
-      "narration": "Standard models store weights in sixteen-bit floating point, requiring over one hundred forty gigabytes of VRAM. Four-bit quantization packs those weights into four-bit integers.",
+      "narration": "Instead of praying an LLM follows your schema, Jev exposes three native primitives: Choice for categorical selections, Score for ordered ratings, and Noul for binary truth.",
       "props": {
-        "title": "16-Bit Float vs 4-Bit Integer",
-        "leftTitle": "Full Precision FP16",
+        "title": "Prompt Engineering vs Primitives",
+        "leftTitle": "Fragile LLM JSON Prompt",
         "leftPoints": [
-          "Requires 140 GB VRAM for 70B model",
-          "Demands two $15,000 datacenter GPUs",
-          "Memory bandwidth bottleneck limits speed"
+          "Wastes hundreds of prompt tokens on schema formatting",
+          "Occasional JSON syntax & markdown parsing crashes",
+          "Uncalibrated hallucinated confidence scores"
         ],
-        "rightTitle": "Quantized INT4 (GGUF/AWQ)",
+        "rightTitle": "Jev Typed Primitives",
         "rightPoints": [
-          "Shrinks 70B model to under 38 GB VRAM",
-          "Runs locally on Apple Silicon or RTX GPU",
-          "3x faster memory transfer speed"
+          "Choice: Selects category with full distribution",
+          "Score: Evaluates ordered low/medium/high scales",
+          "Noul: Exact binary truth probability via RLCD"
         ]
       },
       "audioFile": "audio/scene_2.mp3",
-      "durationSec": 10.49,
-      "durationInFrames": 315,
+      "durationSec": 10.79,
+      "durationInFrames": 324,
       "words": [
         {
-          "word": "Standard",
+          "word": "Instead",
           "start": 0.05,
-          "end": 0.571
-        },
-        {
-          "word": "models",
-          "start": 0.571,
-          "end": 0.961
-        },
-        {
-          "word": "store",
-          "start": 0.961,
-          "end": 1.287
-        },
-        {
-          "word": "weights",
-          "start": 1.287,
-          "end": 1.743
-        },
-        {
-          "word": "in",
-          "start": 1.743,
-          "end": 1.873
-        },
-        {
-          "word": "sixteen-bit",
-          "start": 1.873,
-          "end": 2.589
-        },
-        {
-          "word": "floating",
-          "start": 2.589,
-          "end": 3.11
-        },
-        {
-          "word": "point,",
-          "start": 3.11,
-          "end": 3.5
-        },
-        {
-          "word": "requiring",
-          "start": 3.5,
-          "end": 4.086
-        },
-        {
-          "word": "over",
-          "start": 4.086,
-          "end": 4.347
-        },
-        {
-          "word": "one",
-          "start": 4.347,
-          "end": 4.542
-        },
-        {
-          "word": "hundred",
-          "start": 4.542,
-          "end": 4.998
-        },
-        {
-          "word": "forty",
-          "start": 4.998,
-          "end": 5.323
-        },
-        {
-          "word": "gigabytes",
-          "start": 5.323,
-          "end": 5.909
+          "end": 0.545
         },
         {
           "word": "of",
-          "start": 5.909,
-          "end": 6.039
+          "start": 0.545,
+          "end": 0.686
         },
         {
-          "word": "VRAM.",
-          "start": 6.039,
-          "end": 6.365
+          "word": "praying",
+          "start": 0.686,
+          "end": 1.181
         },
         {
-          "word": "Four-bit",
-          "start": 6.365,
-          "end": 6.886
+          "word": "an",
+          "start": 1.181,
+          "end": 1.322
         },
         {
-          "word": "quantization",
-          "start": 6.886,
-          "end": 7.667
+          "word": "LLM",
+          "start": 1.322,
+          "end": 1.534
         },
         {
-          "word": "packs",
-          "start": 7.667,
-          "end": 7.992
+          "word": "follows",
+          "start": 1.534,
+          "end": 2.029
         },
         {
-          "word": "those",
-          "start": 7.992,
-          "end": 8.318
+          "word": "your",
+          "start": 2.029,
+          "end": 2.312
         },
         {
-          "word": "weights",
-          "start": 8.318,
-          "end": 8.774
+          "word": "schema,",
+          "start": 2.312,
+          "end": 2.806
         },
         {
-          "word": "into",
-          "start": 8.774,
-          "end": 9.034
+          "word": "Jev",
+          "start": 2.806,
+          "end": 3.018
         },
         {
-          "word": "four-bit",
-          "start": 9.034,
-          "end": 9.555
+          "word": "exposes",
+          "start": 3.018,
+          "end": 3.513
         },
         {
-          "word": "integers.",
-          "start": 9.555,
-          "end": 10.141
+          "word": "three",
+          "start": 3.513,
+          "end": 3.866
+        },
+        {
+          "word": "native",
+          "start": 3.866,
+          "end": 4.291
+        },
+        {
+          "word": "primitives:",
+          "start": 4.291,
+          "end": 5.068
+        },
+        {
+          "word": "Choice",
+          "start": 5.068,
+          "end": 5.492
+        },
+        {
+          "word": "for",
+          "start": 5.492,
+          "end": 5.704
+        },
+        {
+          "word": "categorical",
+          "start": 5.704,
+          "end": 6.481
+        },
+        {
+          "word": "selections,",
+          "start": 6.481,
+          "end": 7.259
+        },
+        {
+          "word": "Score",
+          "start": 7.259,
+          "end": 7.612
+        },
+        {
+          "word": "for",
+          "start": 7.612,
+          "end": 7.824
+        },
+        {
+          "word": "ordered",
+          "start": 7.824,
+          "end": 8.319
+        },
+        {
+          "word": "ratings,",
+          "start": 8.319,
+          "end": 8.884
+        },
+        {
+          "word": "and",
+          "start": 8.884,
+          "end": 9.096
+        },
+        {
+          "word": "Noul",
+          "start": 9.096,
+          "end": 9.379
+        },
+        {
+          "word": "for",
+          "start": 9.379,
+          "end": 9.591
+        },
+        {
+          "word": "binary",
+          "start": 9.591,
+          "end": 10.015
+        },
+        {
+          "word": "truth.",
+          "start": 10.015,
+          "end": 10.439
         }
       ],
-      "startFrame": 269
+      "startFrame": 219
     },
     {
       "id": "scene_3",
-      "type": "ArchitectureFlow",
-      "narration": "By grouping weights into blocks with shared scale factors, quantization protects critical outlier activations while cutting memory bandwidth requirements by seventy-five percent.",
+      "type": "CodeExplainer",
+      "narration": "In TypeScript, you evaluate raw application state directly. Jev returns guaranteed types and mathematically calibrated confidence scores trained via reinforcement learning.",
       "props": {
-        "title": "Weight Quantization Pipeline",
-        "activeStepIndex": 1,
-        "steps": [
+        "language": "typescript",
+        "filename": "fraud_router.ts",
+        "code": "import { JevClient, Choice, Score, Noul } from '@typesafe-ai/sdk';\n\nconst decision = await client.evaluate({\n  state: { action: \"Transfer $50,000 to offshore account\" },\n  questions: {\n    category: Choice([\"transfer\", \"balance\", \"auth\"]),\n    risk: Score([\"low\", \"medium\", \"critical\"]),\n    requiresMFA: Noul() // Calibrated probability 0.0 - 1.0\n  }\n});\n\nif (decision.requiresMFA > 0.85) {\n  await triggerStepUpAuth();\n}",
+        "highlightLines": [
+          6,
+          7,
+          8,
+          12
+        ],
+        "lineNotes": [
           {
-            "title": "16-Bit Float Tensor",
-            "desc": "Original weights in continuous FP16 range"
+            "line": 6,
+            "note": "Choice: multi-class distribution"
           },
           {
-            "title": "Block Scaling",
-            "desc": "Divides weights into 32 or 128 element chunks"
+            "line": 7,
+            "note": "Score: ordered ranking evaluation"
           },
           {
-            "title": "4-Bit Discretization",
-            "desc": "Maps floats to 16 discrete integer levels"
+            "line": 8,
+            "note": "Noul: binary truth probability via RLCD"
           },
           {
-            "title": "Ultra-Fast Inference",
-            "desc": "Integer math accelerates memory bandwidth"
+            "line": 12,
+            "note": "Zero schema parsing errors in production"
           }
         ]
       },
       "audioFile": "audio/scene_3.mp3",
-      "durationSec": 10.53,
-      "durationInFrames": 316,
+      "durationSec": 10.98,
+      "durationInFrames": 329,
       "words": [
         {
-          "word": "By",
+          "word": "In",
           "start": 0.05,
-          "end": 0.179
+          "end": 0.189
         },
         {
-          "word": "grouping",
-          "start": 0.179,
-          "end": 0.695
+          "word": "TypeScript,",
+          "start": 0.189,
+          "end": 0.955
         },
         {
-          "word": "weights",
-          "start": 0.695,
-          "end": 1.147
+          "word": "you",
+          "start": 0.955,
+          "end": 1.164
         },
         {
-          "word": "into",
-          "start": 1.147,
-          "end": 1.405
+          "word": "evaluate",
+          "start": 1.164,
+          "end": 1.721
         },
         {
-          "word": "blocks",
-          "start": 1.405,
-          "end": 1.793
+          "word": "raw",
+          "start": 1.721,
+          "end": 1.93
         },
         {
-          "word": "with",
-          "start": 1.793,
-          "end": 2.051
+          "word": "application",
+          "start": 1.93,
+          "end": 2.695
         },
         {
-          "word": "shared",
-          "start": 2.051,
-          "end": 2.438
+          "word": "state",
+          "start": 2.695,
+          "end": 3.043
         },
         {
-          "word": "scale",
-          "start": 2.438,
-          "end": 2.761
+          "word": "directly.",
+          "start": 3.043,
+          "end": 3.67
         },
         {
-          "word": "factors,",
-          "start": 2.761,
-          "end": 3.277
+          "word": "Jev",
+          "start": 3.67,
+          "end": 3.879
         },
         {
-          "word": "quantization",
-          "start": 3.277,
-          "end": 4.052
+          "word": "returns",
+          "start": 3.879,
+          "end": 4.366
         },
         {
-          "word": "protects",
-          "start": 4.052,
-          "end": 4.568
+          "word": "guaranteed",
+          "start": 4.366,
+          "end": 5.062
         },
         {
-          "word": "critical",
-          "start": 4.568,
-          "end": 5.084
+          "word": "types",
+          "start": 5.062,
+          "end": 5.41
         },
         {
-          "word": "outlier",
-          "start": 5.084,
-          "end": 5.536
+          "word": "and",
+          "start": 5.41,
+          "end": 5.619
         },
         {
-          "word": "activations",
-          "start": 5.536,
-          "end": 6.246
+          "word": "mathematically",
+          "start": 5.619,
+          "end": 6.594
         },
         {
-          "word": "while",
-          "start": 6.246,
-          "end": 6.569
+          "word": "calibrated",
+          "start": 6.594,
+          "end": 7.29
         },
         {
-          "word": "cutting",
-          "start": 6.569,
-          "end": 7.021
+          "word": "confidence",
+          "start": 7.29,
+          "end": 7.986
         },
         {
-          "word": "memory",
-          "start": 7.021,
-          "end": 7.408
+          "word": "scores",
+          "start": 7.986,
+          "end": 8.404
         },
         {
-          "word": "bandwidth",
-          "start": 7.408,
-          "end": 7.989
+          "word": "trained",
+          "start": 8.404,
+          "end": 8.891
         },
         {
-          "word": "requirements",
-          "start": 7.989,
-          "end": 8.763
+          "word": "via",
+          "start": 8.891,
+          "end": 9.1
         },
         {
-          "word": "by",
-          "start": 8.763,
-          "end": 8.892
+          "word": "reinforcement",
+          "start": 9.1,
+          "end": 10.005
         },
         {
-          "word": "seventy-five",
-          "start": 8.892,
-          "end": 9.667
-        },
-        {
-          "word": "percent.",
-          "start": 9.667,
-          "end": 10.183
+          "word": "learning.",
+          "start": 10.005,
+          "end": 10.631
         }
       ],
-      "startFrame": 584
+      "startFrame": 543
     },
     {
       "id": "scene_4",
       "type": "SummaryList",
-      "narration": "Tools like GGUF and llama.cpp run these compressed models directly on Apple Silicon or consumer GPUs with virtually zero loss in reasoning quality.",
+      "narration": "Whether routing agent tools, moderating content, or triaging tickets, Jev gives you deterministic speed without the fragile prompt boilerplate.",
       "props": {
-        "title": "Why Quantization Wins",
+        "title": "Production Advantages",
         "items": [
-          "Retains 99%+ of baseline intelligence and perplexity",
-          "Enables private offline AI on consumer hardware",
-          "Powers Ollama, llama.cpp, vLLM, and LM Studio",
-          "Massively cuts cloud hosting costs for production inference"
+          "Strict TypeScript & Python type guarantees",
+          "RLCD ensures 90% confidence equals 90% real-world accuracy",
+          "Ideal for agent tool gating & semantic security filters",
+          "Eliminates slow retry loops and schema validation bloat"
         ]
       },
       "audioFile": "audio/scene_4.mp3",
-      "durationSec": 10.7,
-      "durationInFrames": 321,
+      "durationSec": 8.87,
+      "durationInFrames": 266,
       "words": [
         {
-          "word": "Tools",
+          "word": "Whether",
           "start": 0.05,
-          "end": 0.462
+          "end": 0.524
         },
         {
-          "word": "like",
-          "start": 0.462,
-          "end": 0.792
+          "word": "routing",
+          "start": 0.524,
+          "end": 0.999
         },
         {
-          "word": "GGUF",
-          "start": 0.792,
-          "end": 1.122
+          "word": "agent",
+          "start": 0.999,
+          "end": 1.337
         },
         {
-          "word": "and",
-          "start": 1.122,
-          "end": 1.369
+          "word": "tools,",
+          "start": 1.337,
+          "end": 1.744
         },
         {
-          "word": "llama.cpp",
-          "start": 1.369,
-          "end": 2.111
+          "word": "moderating",
+          "start": 1.744,
+          "end": 2.421
         },
         {
-          "word": "run",
-          "start": 2.111,
-          "end": 2.358
-        },
-        {
-          "word": "these",
-          "start": 2.358,
-          "end": 2.77
-        },
-        {
-          "word": "compressed",
-          "start": 2.77,
-          "end": 3.595
-        },
-        {
-          "word": "models",
-          "start": 3.595,
-          "end": 4.089
-        },
-        {
-          "word": "directly",
-          "start": 4.089,
-          "end": 4.749
-        },
-        {
-          "word": "on",
-          "start": 4.749,
-          "end": 4.913
-        },
-        {
-          "word": "Apple",
-          "start": 4.913,
-          "end": 5.326
-        },
-        {
-          "word": "Silicon",
-          "start": 5.326,
-          "end": 5.903
+          "word": "content,",
+          "start": 2.421,
+          "end": 2.963
         },
         {
           "word": "or",
-          "start": 5.903,
-          "end": 6.068
+          "start": 2.963,
+          "end": 3.099
         },
         {
-          "word": "consumer",
-          "start": 6.068,
-          "end": 6.727
+          "word": "triaging",
+          "start": 3.099,
+          "end": 3.641
         },
         {
-          "word": "GPUs",
-          "start": 6.727,
-          "end": 7.057
+          "word": "tickets,",
+          "start": 3.641,
+          "end": 4.183
         },
         {
-          "word": "with",
-          "start": 7.057,
-          "end": 7.386
+          "word": "Jev",
+          "start": 4.183,
+          "end": 4.386
         },
         {
-          "word": "virtually",
-          "start": 7.386,
-          "end": 8.128
+          "word": "gives",
+          "start": 4.386,
+          "end": 4.725
         },
         {
-          "word": "zero",
-          "start": 8.128,
-          "end": 8.458
+          "word": "you",
+          "start": 4.725,
+          "end": 4.928
         },
         {
-          "word": "loss",
-          "start": 8.458,
-          "end": 8.788
+          "word": "deterministic",
+          "start": 4.928,
+          "end": 5.809
         },
         {
-          "word": "in",
-          "start": 8.788,
-          "end": 8.953
+          "word": "speed",
+          "start": 5.809,
+          "end": 6.148
         },
         {
-          "word": "reasoning",
-          "start": 8.953,
-          "end": 9.695
+          "word": "without",
+          "start": 6.148,
+          "end": 6.622
         },
         {
-          "word": "quality.",
-          "start": 9.695,
-          "end": 10.354
+          "word": "the",
+          "start": 6.622,
+          "end": 6.825
+        },
+        {
+          "word": "fragile",
+          "start": 6.825,
+          "end": 7.3
+        },
+        {
+          "word": "prompt",
+          "start": 7.3,
+          "end": 7.706
+        },
+        {
+          "word": "boilerplate.",
+          "start": 7.706,
+          "end": 8.519
         }
       ],
-      "startFrame": 900
+      "startFrame": 872
     },
     {
       "id": "scene_5",
       "type": "OutroCard",
       "narration": "Drop a like, subscribe for daily AI engineering breakthroughs, and follow me on Twitter at mashukjim.",
       "props": {
-        "title": "Run AI Anywhere",
-        "subtitle": "Daily AI & GPU Engineering Deep Dives",
+        "title": "Level Up Your AI Stack",
+        "subtitle": "Daily AI & Software Architecture Deep Dives",
         "twitterHandle": "@mashukjim",
         "youtubePrompt": "Like & Subscribe"
       },
@@ -662,9 +634,9 @@
           "end": 5.831
         }
       ],
-      "startFrame": 1221
+      "startFrame": 1138
     }
   ],
-  "totalDurationFrames": 1406,
-  "totalDurationSec": 46.87
+  "totalDurationFrames": 1323,
+  "totalDurationSec": 44.1
 }

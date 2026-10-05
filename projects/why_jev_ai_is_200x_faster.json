@@ -1,0 +1,93 @@
+{
+  "title": "Why Jev AI Is 200x Faster Than GPT-4",
+  "aspectRatio": "9:16",
+  "theme": "cyberpunk-ai",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Why are engineering teams replacing GPT-4 with Jev AI for software decisions? The secret is System One intelligence.",
+      "props": {
+        "title": "Why Jev AI Is 200x Faster Than GPT-4",
+        "subtitle": "System One Decision Models vs Autoregressive LLMs",
+        "badge": "TRENDING AI ARCHITECTURE",
+        "tags": ["JevAI", "TypeSafeAI", "LLMs", "MachineLearning"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "Generative LLMs waste seconds predicting tokens one by one just to answer a simple yes or no question. Jev eliminates text generation entirely.",
+      "props": {
+        "title": "Generative LLM vs Jev System 1",
+        "leftTitle": "Generative LLM (GPT-4 / Claude)",
+        "leftPoints": [
+          "Token-by-token autoregressive generation",
+          "High latency: 800ms to 3000ms per call",
+          "Uncalibrated confidence & JSON parsing fails"
+        ],
+        "rightTitle": "Jev Foundation Model",
+        "rightPoints": [
+          "Non-autoregressive single forward pass",
+          "Ultra-fast latency: 60ms to 80ms execution",
+          "Mathematically calibrated probability distributions"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "Built by OpenAI alumni, Jev performs a single-pass forward evaluation, returning perfectly calibrated probability distributions in eighty milliseconds.",
+      "props": {
+        "title": "Jev Non-Autoregressive Pipeline",
+        "activeStepIndex": 1,
+        "steps": [
+          {
+            "title": "Raw Application State",
+            "desc": "Receives JSON payload, text, or database row"
+          },
+          {
+            "title": "Single-Pass Forward Pass",
+            "desc": "Evaluates all typed questions simultaneously"
+          },
+          {
+            "title": "RLCD Calibration",
+            "desc": "Guarantees confidence matches empirical accuracy"
+          },
+          {
+            "title": "Typed Decision Tensor",
+            "desc": "Instant sub-80ms deterministic execution"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "You get two hundred times faster decisions, four hundred times lower cost, and zero JSON parsing errors in production.",
+      "props": {
+        "title": "Why Developers Switch to Jev",
+        "items": [
+          "200x faster than standard conversational LLMs",
+          "400x cheaper per evaluation than frontier models",
+          "Created by InstructGPT & RLHF co-creator Diogo Almeida",
+          "Integrated via OpenRouter, Vercel AI Gateway & SDKs"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily AI breakthroughs, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master Next-Gen AI",
+        "subtitle": "Daily AI & Machine Learning Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

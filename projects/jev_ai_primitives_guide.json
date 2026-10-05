@@ -1,0 +1,83 @@
+{
+  "title": "Jev AI Primitives: Stop Parsing LLM JSON",
+  "aspectRatio": "9:16",
+  "theme": "cloud-cyan",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Still writing hundred-line prompts just to get clean JSON from an AI? Meet the three typed primitives powering Jev.",
+      "props": {
+        "title": "Jev AI Primitives: Stop Prompting JSON",
+        "subtitle": "Choice, Score & Noul: Type-Safe AI Decision Primitives",
+        "badge": "TYPE-SAFE AI GUIDE",
+        "tags": ["JevAI", "TypeScript", "AIArchitecture", "APIs"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "Instead of praying an LLM follows your schema, Jev exposes three native primitives: Choice for categorical selections, Score for ordered ratings, and Noul for binary truth.",
+      "props": {
+        "title": "Prompt Engineering vs Primitives",
+        "leftTitle": "Fragile LLM JSON Prompt",
+        "leftPoints": [
+          "Wastes hundreds of prompt tokens on schema formatting",
+          "Occasional JSON syntax & markdown parsing crashes",
+          "Uncalibrated hallucinated confidence scores"
+        ],
+        "rightTitle": "Jev Typed Primitives",
+        "rightPoints": [
+          "Choice: Selects category with full distribution",
+          "Score: Evaluates ordered low/medium/high scales",
+          "Noul: Exact binary truth probability via RLCD"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "CodeExplainer",
+      "narration": "In TypeScript, you evaluate raw application state directly. Jev returns guaranteed types and mathematically calibrated confidence scores trained via reinforcement learning.",
+      "props": {
+        "language": "typescript",
+        "filename": "fraud_router.ts",
+        "code": "import { JevClient, Choice, Score, Noul } from '@typesafe-ai/sdk';\n\nconst decision = await client.evaluate({\n  state: { action: \"Transfer $50,000 to offshore account\" },\n  questions: {\n    category: Choice([\"transfer\", \"balance\", \"auth\"]),\n    risk: Score([\"low\", \"medium\", \"critical\"]),\n    requiresMFA: Noul() // Calibrated probability 0.0 - 1.0\n  }\n});\n\nif (decision.requiresMFA > 0.85) {\n  await triggerStepUpAuth();\n}",
+        "highlightLines": [6, 7, 8, 12],
+        "lineNotes": [
+          { "line": 6, "note": "Choice: multi-class distribution" },
+          { "line": 7, "note": "Score: ordered ranking evaluation" },
+          { "line": 8, "note": "Noul: binary truth probability via RLCD" },
+          { "line": 12, "note": "Zero schema parsing errors in production" }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "Whether routing agent tools, moderating content, or triaging tickets, Jev gives you deterministic speed without the fragile prompt boilerplate.",
+      "props": {
+        "title": "Production Advantages",
+        "items": [
+          "Strict TypeScript & Python type guarantees",
+          "RLCD ensures 90% confidence equals 90% real-world accuracy",
+          "Ideal for agent tool gating & semantic security filters",
+          "Eliminates slow retry loops and schema validation bloat"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily AI engineering breakthroughs, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Level Up Your AI Stack",
+        "subtitle": "Daily AI & Software Architecture Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}
