@@ -1,0 +1,93 @@
+{
+  "title": "How 4-Bit Quantization Runs 70B AI on a Laptop",
+  "aspectRatio": "9:16",
+  "theme": "cyberpunk-ai",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "How can you run a massive seventy-billion parameter AI model on a regular laptop without crashing your memory? The magic is four-bit quantization.",
+      "props": {
+        "title": "Run 70B AI on a Laptop",
+        "subtitle": "How 4-Bit Quantization Slashes VRAM by 75%",
+        "badge": "LOCAL AI REVOLUTION",
+        "tags": ["AI", "LLMs", "Quantization", "llama.cpp"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "Standard models store weights in sixteen-bit floating point, requiring over one hundred forty gigabytes of VRAM. Four-bit quantization packs those weights into four-bit integers.",
+      "props": {
+        "title": "16-Bit Float vs 4-Bit Integer",
+        "leftTitle": "Full Precision FP16",
+        "leftPoints": [
+          "Requires 140 GB VRAM for 70B model",
+          "Demands two $15,000 datacenter GPUs",
+          "Memory bandwidth bottleneck limits speed"
+        ],
+        "rightTitle": "Quantized INT4 (GGUF/AWQ)",
+        "rightPoints": [
+          "Shrinks 70B model to under 38 GB VRAM",
+          "Runs locally on Apple Silicon or RTX GPU",
+          "3x faster memory transfer speed"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "By grouping weights into blocks with shared scale factors, quantization protects critical outlier activations while cutting memory bandwidth requirements by seventy-five percent.",
+      "props": {
+        "title": "Weight Quantization Pipeline",
+        "activeStepIndex": 1,
+        "steps": [
+          {
+            "title": "16-Bit Float Tensor",
+            "desc": "Original weights in continuous FP16 range"
+          },
+          {
+            "title": "Block Scaling",
+            "desc": "Divides weights into 32 or 128 element chunks"
+          },
+          {
+            "title": "4-Bit Discretization",
+            "desc": "Maps floats to 16 discrete integer levels"
+          },
+          {
+            "title": "Ultra-Fast Inference",
+            "desc": "Integer math accelerates memory bandwidth"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "Tools like GGUF and llama.cpp run these compressed models directly on Apple Silicon or consumer GPUs with virtually zero loss in reasoning quality.",
+      "props": {
+        "title": "Why Quantization Wins",
+        "items": [
+          "Retains 99%+ of baseline intelligence and perplexity",
+          "Enables private offline AI on consumer hardware",
+          "Powers Ollama, llama.cpp, vLLM, and LM Studio",
+          "Massively cuts cloud hosting costs for production inference"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily AI engineering breakthroughs, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Run AI Anywhere",
+        "subtitle": "Daily AI & GPU Engineering Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

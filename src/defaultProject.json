@@ -1,5 +1,5 @@
 {
-  "title": "HNSW: How AI Searches 1B Vectors in 5ms",
+  "title": "How 4-Bit Quantization Runs 70B AI on a Laptop",
   "aspectRatio": "9:16",
   "theme": "cyberpunk-ai",
   "bgm": true,
@@ -9,106 +9,136 @@
     {
       "id": "scene_1",
       "type": "TitleCard",
-      "narration": "How do vector databases search through one billion embeddings in under five milliseconds? The algorithm is HNSW.",
+      "narration": "How can you run a massive seventy-billion parameter AI model on a regular laptop without crashing your memory? The magic is four-bit quantization.",
       "props": {
-        "title": "HNSW: 1 Billion Vectors in 5ms",
-        "subtitle": "Hierarchical Navigable Small World Graphs",
-        "badge": "VECTOR SEARCH",
+        "title": "Run 70B AI on a Laptop",
+        "subtitle": "How 4-Bit Quantization Slashes VRAM by 75%",
+        "badge": "LOCAL AI REVOLUTION",
         "tags": [
           "AI",
-          "VectorDB",
-          "RAG",
-          "Embeddings"
+          "LLMs",
+          "Quantization",
+          "llama.cpp"
         ]
       },
       "audioFile": "audio/scene_1.mp3",
-      "durationSec": 7.61,
-      "durationInFrames": 228,
+      "durationSec": 8.98,
+      "durationInFrames": 269,
       "words": [
         {
           "word": "How",
           "start": 0.05,
-          "end": 0.275
+          "end": 0.257
         },
         {
-          "word": "do",
-          "start": 0.275,
-          "end": 0.426
+          "word": "can",
+          "start": 0.257,
+          "end": 0.465
         },
         {
-          "word": "vector",
-          "start": 0.426,
-          "end": 0.876
+          "word": "you",
+          "start": 0.465,
+          "end": 0.672
         },
         {
-          "word": "databases",
-          "start": 0.876,
-          "end": 1.552
+          "word": "run",
+          "start": 0.672,
+          "end": 0.88
         },
         {
-          "word": "search",
-          "start": 1.552,
-          "end": 2.003
+          "word": "a",
+          "start": 0.88,
+          "end": 0.949
         },
         {
-          "word": "through",
-          "start": 2.003,
-          "end": 2.529
+          "word": "massive",
+          "start": 0.949,
+          "end": 1.433
         },
         {
-          "word": "one",
-          "start": 2.529,
-          "end": 2.754
+          "word": "seventy-billion",
+          "start": 1.433,
+          "end": 2.471
         },
         {
-          "word": "billion",
-          "start": 2.754,
-          "end": 3.28
+          "word": "parameter",
+          "start": 2.471,
+          "end": 3.093
         },
         {
-          "word": "embeddings",
-          "start": 3.28,
-          "end": 4.031
+          "word": "AI",
+          "start": 3.093,
+          "end": 3.231
         },
         {
-          "word": "in",
-          "start": 4.031,
-          "end": 4.181
+          "word": "model",
+          "start": 3.231,
+          "end": 3.577
         },
         {
-          "word": "under",
-          "start": 4.181,
-          "end": 4.557
+          "word": "on",
+          "start": 3.577,
+          "end": 3.716
         },
         {
-          "word": "five",
-          "start": 4.557,
-          "end": 4.857
+          "word": "a",
+          "start": 3.716,
+          "end": 3.785
         },
         {
-          "word": "milliseconds?",
-          "start": 4.857,
-          "end": 5.834
+          "word": "regular",
+          "start": 3.785,
+          "end": 4.269
+        },
+        {
+          "word": "laptop",
+          "start": 4.269,
+          "end": 4.684
+        },
+        {
+          "word": "without",
+          "start": 4.684,
+          "end": 5.168
+        },
+        {
+          "word": "crashing",
+          "start": 5.168,
+          "end": 5.721
+        },
+        {
+          "word": "your",
+          "start": 5.721,
+          "end": 5.998
+        },
+        {
+          "word": "memory?",
+          "start": 5.998,
+          "end": 6.482
         },
         {
           "word": "The",
-          "start": 5.834,
-          "end": 6.059
+          "start": 6.482,
+          "end": 6.689
         },
         {
-          "word": "algorithm",
-          "start": 6.059,
-          "end": 6.735
+          "word": "magic",
+          "start": 6.689,
+          "end": 7.035
         },
         {
           "word": "is",
-          "start": 6.735,
-          "end": 6.885
+          "start": 7.035,
+          "end": 7.174
         },
         {
-          "word": "HNSW.",
-          "start": 6.885,
-          "end": 7.261
+          "word": "four-bit",
+          "start": 7.174,
+          "end": 7.727
+        },
+        {
+          "word": "quantization.",
+          "start": 7.727,
+          "end": 8.626
         }
       ],
       "startFrame": 0
@@ -116,490 +146,525 @@
     {
       "id": "scene_2",
       "type": "ComparisonCard",
-      "narration": "Brute force search compares your query vector against every single vector in the database, taking several minutes as datasets grow.",
+      "narration": "Standard models store weights in sixteen-bit floating point, requiring over one hundred forty gigabytes of VRAM. Four-bit quantization packs those weights into four-bit integers.",
       "props": {
-        "title": "Exact KNN vs HNSW Graph",
-        "leftTitle": "Brute Force KNN",
+        "title": "16-Bit Float vs 4-Bit Integer",
+        "leftTitle": "Full Precision FP16",
         "leftPoints": [
-          "O(N * D) full linear scan of database",
-          "Calculates dot-product for every item",
-          "Takes several seconds to minutes on large scale"
+          "Requires 140 GB VRAM for 70B model",
+          "Demands two $15,000 datacenter GPUs",
+          "Memory bandwidth bottleneck limits speed"
         ],
-        "rightTitle": "HNSW Graph Index",
+        "rightTitle": "Quantized INT4 (GGUF/AWQ)",
         "rightPoints": [
-          "Logarithmic O(log N) approximate search",
-          "Multi-layer hierarchical skip-graph",
-          "Returns nearest neighbors in 2 to 5 milliseconds"
+          "Shrinks 70B model to under 38 GB VRAM",
+          "Runs locally on Apple Silicon or RTX GPU",
+          "3x faster memory transfer speed"
         ]
       },
       "audioFile": "audio/scene_2.mp3",
-      "durationSec": 7.5,
-      "durationInFrames": 225,
+      "durationSec": 10.49,
+      "durationInFrames": 315,
       "words": [
         {
-          "word": "Brute",
+          "word": "Standard",
           "start": 0.05,
-          "end": 0.367
+          "end": 0.571
         },
         {
-          "word": "force",
-          "start": 0.367,
-          "end": 0.684
+          "word": "models",
+          "start": 0.571,
+          "end": 0.961
         },
         {
-          "word": "search",
-          "start": 0.684,
-          "end": 1.065
+          "word": "store",
+          "start": 0.961,
+          "end": 1.287
         },
         {
-          "word": "compares",
-          "start": 1.065,
-          "end": 1.572
-        },
-        {
-          "word": "your",
-          "start": 1.572,
-          "end": 1.826
-        },
-        {
-          "word": "query",
-          "start": 1.826,
-          "end": 2.143
-        },
-        {
-          "word": "vector",
-          "start": 2.143,
-          "end": 2.524
-        },
-        {
-          "word": "against",
-          "start": 2.524,
-          "end": 2.968
-        },
-        {
-          "word": "every",
-          "start": 2.968,
-          "end": 3.285
-        },
-        {
-          "word": "single",
-          "start": 3.285,
-          "end": 3.665
-        },
-        {
-          "word": "vector",
-          "start": 3.665,
-          "end": 4.046
+          "word": "weights",
+          "start": 1.287,
+          "end": 1.743
         },
         {
           "word": "in",
-          "start": 4.046,
-          "end": 4.173
+          "start": 1.743,
+          "end": 1.873
         },
         {
-          "word": "the",
-          "start": 4.173,
-          "end": 4.363
+          "word": "sixteen-bit",
+          "start": 1.873,
+          "end": 2.589
         },
         {
-          "word": "database,",
-          "start": 4.363,
-          "end": 4.934
+          "word": "floating",
+          "start": 2.589,
+          "end": 3.11
         },
         {
-          "word": "taking",
-          "start": 4.934,
-          "end": 5.315
+          "word": "point,",
+          "start": 3.11,
+          "end": 3.5
         },
         {
-          "word": "several",
-          "start": 5.315,
-          "end": 5.759
+          "word": "requiring",
+          "start": 3.5,
+          "end": 4.086
         },
         {
-          "word": "minutes",
-          "start": 5.759,
-          "end": 6.203
+          "word": "over",
+          "start": 4.086,
+          "end": 4.347
         },
         {
-          "word": "as",
-          "start": 6.203,
-          "end": 6.329
+          "word": "one",
+          "start": 4.347,
+          "end": 4.542
         },
         {
-          "word": "datasets",
-          "start": 6.329,
-          "end": 6.837
+          "word": "hundred",
+          "start": 4.542,
+          "end": 4.998
         },
         {
-          "word": "grow.",
-          "start": 6.837,
-          "end": 7.154
+          "word": "forty",
+          "start": 4.998,
+          "end": 5.323
+        },
+        {
+          "word": "gigabytes",
+          "start": 5.323,
+          "end": 5.909
+        },
+        {
+          "word": "of",
+          "start": 5.909,
+          "end": 6.039
+        },
+        {
+          "word": "VRAM.",
+          "start": 6.039,
+          "end": 6.365
+        },
+        {
+          "word": "Four-bit",
+          "start": 6.365,
+          "end": 6.886
+        },
+        {
+          "word": "quantization",
+          "start": 6.886,
+          "end": 7.667
+        },
+        {
+          "word": "packs",
+          "start": 7.667,
+          "end": 7.992
+        },
+        {
+          "word": "those",
+          "start": 7.992,
+          "end": 8.318
+        },
+        {
+          "word": "weights",
+          "start": 8.318,
+          "end": 8.774
+        },
+        {
+          "word": "into",
+          "start": 8.774,
+          "end": 9.034
+        },
+        {
+          "word": "four-bit",
+          "start": 9.034,
+          "end": 9.555
+        },
+        {
+          "word": "integers.",
+          "start": 9.555,
+          "end": 10.141
         }
       ],
-      "startFrame": 228
+      "startFrame": 269
     },
     {
       "id": "scene_3",
       "type": "ArchitectureFlow",
-      "narration": "HNSW builds a multi-layer graph inspired by skip lists. Top layers take giant leaps across vector space, while lower layers zoom into nearest neighbors.",
+      "narration": "By grouping weights into blocks with shared scale factors, quantization protects critical outlier activations while cutting memory bandwidth requirements by seventy-five percent.",
       "props": {
-        "title": "HNSW Multi-Layer Traversal",
+        "title": "Weight Quantization Pipeline",
         "activeStepIndex": 1,
         "steps": [
           {
-            "title": "Layer 2: Sparse Highway",
-            "desc": "Long-distance jumps across semantic clusters"
+            "title": "16-Bit Float Tensor",
+            "desc": "Original weights in continuous FP16 range"
           },
           {
-            "title": "Layer 1: Neighborhood",
-            "desc": "Transitions to denser sub-graph"
+            "title": "Block Scaling",
+            "desc": "Divides weights into 32 or 128 element chunks"
           },
           {
-            "title": "Layer 0: Dense Base",
-            "desc": "Greedy search converges on exact nearest vectors"
+            "title": "4-Bit Discretization",
+            "desc": "Maps floats to 16 discrete integer levels"
           },
           {
-            "title": "Top-K Results",
-            "desc": "Returns relevant context chunks for LLM RAG"
+            "title": "Ultra-Fast Inference",
+            "desc": "Integer math accelerates memory bandwidth"
           }
         ]
       },
       "audioFile": "audio/scene_3.mp3",
-      "durationSec": 10.15,
-      "durationInFrames": 304,
+      "durationSec": 10.53,
+      "durationInFrames": 316,
       "words": [
         {
-          "word": "HNSW",
+          "word": "By",
           "start": 0.05,
-          "end": 0.352
+          "end": 0.179
         },
         {
-          "word": "builds",
-          "start": 0.352,
-          "end": 0.806
+          "word": "grouping",
+          "start": 0.179,
+          "end": 0.695
         },
         {
-          "word": "a",
-          "start": 0.806,
-          "end": 0.881
-        },
-        {
-          "word": "multi-layer",
-          "start": 0.881,
-          "end": 1.713
-        },
-        {
-          "word": "graph",
-          "start": 1.713,
-          "end": 2.091
-        },
-        {
-          "word": "inspired",
-          "start": 2.091,
-          "end": 2.695
-        },
-        {
-          "word": "by",
-          "start": 2.695,
-          "end": 2.846
-        },
-        {
-          "word": "skip",
-          "start": 2.846,
-          "end": 3.149
-        },
-        {
-          "word": "lists.",
-          "start": 3.149,
-          "end": 3.602
-        },
-        {
-          "word": "Top",
-          "start": 3.602,
-          "end": 3.829
-        },
-        {
-          "word": "layers",
-          "start": 3.829,
-          "end": 4.282
-        },
-        {
-          "word": "take",
-          "start": 4.282,
-          "end": 4.585
-        },
-        {
-          "word": "giant",
-          "start": 4.585,
-          "end": 4.962
-        },
-        {
-          "word": "leaps",
-          "start": 4.962,
-          "end": 5.34
-        },
-        {
-          "word": "across",
-          "start": 5.34,
-          "end": 5.794
-        },
-        {
-          "word": "vector",
-          "start": 5.794,
-          "end": 6.247
-        },
-        {
-          "word": "space,",
-          "start": 6.247,
-          "end": 6.701
-        },
-        {
-          "word": "while",
-          "start": 6.701,
-          "end": 7.079
-        },
-        {
-          "word": "lower",
-          "start": 7.079,
-          "end": 7.456
-        },
-        {
-          "word": "layers",
-          "start": 7.456,
-          "end": 7.91
-        },
-        {
-          "word": "zoom",
-          "start": 7.91,
-          "end": 8.212
+          "word": "weights",
+          "start": 0.695,
+          "end": 1.147
         },
         {
           "word": "into",
-          "start": 8.212,
-          "end": 8.515
+          "start": 1.147,
+          "end": 1.405
         },
         {
-          "word": "nearest",
-          "start": 8.515,
-          "end": 9.044
+          "word": "blocks",
+          "start": 1.405,
+          "end": 1.793
         },
         {
-          "word": "neighbors.",
-          "start": 9.044,
-          "end": 9.799
+          "word": "with",
+          "start": 1.793,
+          "end": 2.051
+        },
+        {
+          "word": "shared",
+          "start": 2.051,
+          "end": 2.438
+        },
+        {
+          "word": "scale",
+          "start": 2.438,
+          "end": 2.761
+        },
+        {
+          "word": "factors,",
+          "start": 2.761,
+          "end": 3.277
+        },
+        {
+          "word": "quantization",
+          "start": 3.277,
+          "end": 4.052
+        },
+        {
+          "word": "protects",
+          "start": 4.052,
+          "end": 4.568
+        },
+        {
+          "word": "critical",
+          "start": 4.568,
+          "end": 5.084
+        },
+        {
+          "word": "outlier",
+          "start": 5.084,
+          "end": 5.536
+        },
+        {
+          "word": "activations",
+          "start": 5.536,
+          "end": 6.246
+        },
+        {
+          "word": "while",
+          "start": 6.246,
+          "end": 6.569
+        },
+        {
+          "word": "cutting",
+          "start": 6.569,
+          "end": 7.021
+        },
+        {
+          "word": "memory",
+          "start": 7.021,
+          "end": 7.408
+        },
+        {
+          "word": "bandwidth",
+          "start": 7.408,
+          "end": 7.989
+        },
+        {
+          "word": "requirements",
+          "start": 7.989,
+          "end": 8.763
+        },
+        {
+          "word": "by",
+          "start": 8.763,
+          "end": 8.892
+        },
+        {
+          "word": "seventy-five",
+          "start": 8.892,
+          "end": 9.667
+        },
+        {
+          "word": "percent.",
+          "start": 9.667,
+          "end": 10.183
         }
       ],
-      "startFrame": 453
+      "startFrame": 584
     },
     {
       "id": "scene_4",
       "type": "SummaryList",
-      "narration": "Pinecone, Qdrant, and Milvus use HNSW to deliver sub-ten millisecond retrieval for retrieval augmented generation at massive scale.",
+      "narration": "Tools like GGUF and llama.cpp run these compressed models directly on Apple Silicon or consumer GPUs with virtually zero loss in reasoning quality.",
       "props": {
-        "title": "Why Vector DBs Rely On HNSW",
+        "title": "Why Quantization Wins",
         "items": [
-          "Delivers 99%+ recall accuracy at extreme speed",
-          "Logarithmic O(log N) search scaling with dataset size",
-          "Underpins Pinecone, Qdrant, pgvector, and Weaviate",
-          "Powers lightning-fast RAG pipelines for frontier LLMs"
+          "Retains 99%+ of baseline intelligence and perplexity",
+          "Enables private offline AI on consumer hardware",
+          "Powers Ollama, llama.cpp, vLLM, and LM Studio",
+          "Massively cuts cloud hosting costs for production inference"
         ]
       },
       "audioFile": "audio/scene_4.mp3",
-      "durationSec": 9.42,
-      "durationInFrames": 283,
+      "durationSec": 10.7,
+      "durationInFrames": 321,
       "words": [
         {
-          "word": "Pinecone,",
+          "word": "Tools",
           "start": 0.05,
-          "end": 0.762
+          "end": 0.462
         },
         {
-          "word": "Qdrant,",
-          "start": 0.762,
-          "end": 1.317
+          "word": "like",
+          "start": 0.462,
+          "end": 0.792
+        },
+        {
+          "word": "GGUF",
+          "start": 0.792,
+          "end": 1.122
         },
         {
           "word": "and",
-          "start": 1.317,
-          "end": 1.554
+          "start": 1.122,
+          "end": 1.369
         },
         {
-          "word": "Milvus",
-          "start": 1.554,
-          "end": 2.029
+          "word": "llama.cpp",
+          "start": 1.369,
+          "end": 2.111
         },
         {
-          "word": "use",
-          "start": 2.029,
-          "end": 2.266
+          "word": "run",
+          "start": 2.111,
+          "end": 2.358
         },
         {
-          "word": "HNSW",
-          "start": 2.266,
-          "end": 2.583
+          "word": "these",
+          "start": 2.358,
+          "end": 2.77
         },
         {
-          "word": "to",
-          "start": 2.583,
-          "end": 2.741
+          "word": "compressed",
+          "start": 2.77,
+          "end": 3.595
         },
         {
-          "word": "deliver",
-          "start": 2.741,
-          "end": 3.295
+          "word": "models",
+          "start": 3.595,
+          "end": 4.089
         },
         {
-          "word": "sub-ten",
-          "start": 3.295,
-          "end": 3.85
+          "word": "directly",
+          "start": 4.089,
+          "end": 4.749
         },
         {
-          "word": "millisecond",
-          "start": 3.85,
-          "end": 4.72
+          "word": "on",
+          "start": 4.749,
+          "end": 4.913
         },
         {
-          "word": "retrieval",
-          "start": 4.72,
-          "end": 5.433
+          "word": "Apple",
+          "start": 4.913,
+          "end": 5.326
         },
         {
-          "word": "for",
-          "start": 5.433,
-          "end": 5.67
+          "word": "Silicon",
+          "start": 5.326,
+          "end": 5.903
         },
         {
-          "word": "retrieval",
-          "start": 5.67,
-          "end": 6.383
+          "word": "or",
+          "start": 5.903,
+          "end": 6.068
         },
         {
-          "word": "augmented",
-          "start": 6.383,
-          "end": 7.095
+          "word": "consumer",
+          "start": 6.068,
+          "end": 6.727
         },
         {
-          "word": "generation",
-          "start": 7.095,
-          "end": 7.887
+          "word": "GPUs",
+          "start": 6.727,
+          "end": 7.057
         },
         {
-          "word": "at",
-          "start": 7.887,
-          "end": 8.045
+          "word": "with",
+          "start": 7.057,
+          "end": 7.386
         },
         {
-          "word": "massive",
-          "start": 8.045,
-          "end": 8.599
+          "word": "virtually",
+          "start": 7.386,
+          "end": 8.128
         },
         {
-          "word": "scale.",
-          "start": 8.599,
-          "end": 9.074
+          "word": "zero",
+          "start": 8.128,
+          "end": 8.458
+        },
+        {
+          "word": "loss",
+          "start": 8.458,
+          "end": 8.788
+        },
+        {
+          "word": "in",
+          "start": 8.788,
+          "end": 8.953
+        },
+        {
+          "word": "reasoning",
+          "start": 8.953,
+          "end": 9.695
+        },
+        {
+          "word": "quality.",
+          "start": 9.695,
+          "end": 10.354
         }
       ],
-      "startFrame": 757
+      "startFrame": 900
     },
     {
       "id": "scene_5",
       "type": "OutroCard",
-      "narration": "Drop a like, subscribe for daily AI search breakthroughs, and follow me on Twitter at mashukjim.",
+      "narration": "Drop a like, subscribe for daily AI engineering breakthroughs, and follow me on Twitter at mashukjim.",
       "props": {
-        "title": "Build Frontier AI Systems",
-        "subtitle": "Daily AI & Vector Search Deep Dives",
+        "title": "Run AI Anywhere",
+        "subtitle": "Daily AI & GPU Engineering Deep Dives",
         "twitterHandle": "@mashukjim",
         "youtubePrompt": "Like & Subscribe"
       },
       "audioFile": "audio/scene_5.mp3",
-      "durationSec": 5.82,
-      "durationInFrames": 175,
+      "durationSec": 6.18,
+      "durationInFrames": 185,
       "words": [
         {
           "word": "Drop",
           "start": 0.05,
-          "end": 0.318
+          "end": 0.319
         },
         {
           "word": "a",
-          "start": 0.318,
-          "end": 0.384
+          "start": 0.319,
+          "end": 0.386
         },
         {
           "word": "like,",
-          "start": 0.384,
-          "end": 0.719
+          "start": 0.386,
+          "end": 0.722
         },
         {
           "word": "subscribe",
-          "start": 0.719,
-          "end": 1.321
+          "start": 0.722,
+          "end": 1.327
         },
         {
           "word": "for",
-          "start": 1.321,
-          "end": 1.522
+          "start": 1.327,
+          "end": 1.529
         },
         {
           "word": "daily",
-          "start": 1.522,
-          "end": 1.856
+          "start": 1.529,
+          "end": 1.865
         },
         {
           "word": "AI",
-          "start": 1.856,
-          "end": 1.99
+          "start": 1.865,
+          "end": 2.0
         },
         {
-          "word": "search",
-          "start": 1.99,
-          "end": 2.391
+          "word": "engineering",
+          "start": 2.0,
+          "end": 2.739
         },
         {
           "word": "breakthroughs,",
-          "start": 2.391,
-          "end": 3.328
+          "start": 2.739,
+          "end": 3.68
         },
         {
           "word": "and",
-          "start": 3.328,
-          "end": 3.529
+          "start": 3.68,
+          "end": 3.882
         },
         {
           "word": "follow",
-          "start": 3.529,
-          "end": 3.93
+          "start": 3.882,
+          "end": 4.285
         },
         {
           "word": "me",
-          "start": 3.93,
-          "end": 4.064
+          "start": 4.285,
+          "end": 4.42
         },
         {
           "word": "on",
-          "start": 4.064,
-          "end": 4.198
+          "start": 4.42,
+          "end": 4.554
         },
         {
           "word": "Twitter",
-          "start": 4.198,
-          "end": 4.666
+          "start": 4.554,
+          "end": 5.025
         },
         {
           "word": "at",
-          "start": 4.666,
-          "end": 4.8
+          "start": 5.025,
+          "end": 5.159
         },
         {
           "word": "mashukjim.",
-          "start": 4.8,
-          "end": 5.469
+          "start": 5.159,
+          "end": 5.831
         }
       ],
-      "startFrame": 1040
+      "startFrame": 1221
     }
   ],
-  "totalDurationFrames": 1215,
-  "totalDurationSec": 40.5
+  "totalDurationFrames": 1406,
+  "totalDurationSec": 46.87
 }

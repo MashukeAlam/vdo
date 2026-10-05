@@ -608,3 +608,45 @@ Drop your questions or feedback below! 👇
 🔔 Like & Subscribe for daily software engineering & AI deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-05,Why Discord Replaced Cassandra with ScyllaDB #Shorts,C:\Projects\Others\vdo\projects\discord_cassandra_to_scylladb.json,Shorts,40.4,lXBwoxVxk6c,https://www.youtube.com/shorts/lXBwoxVxk6c,https://youtu.be/lXBwoxVxk6c,Uploaded (public),Pending (Quota Exceeded),"Why Discord Replaced Cassandra with ScyllaDB
+
+In this video, we explore Why Discord Replaced Cassandra with ScyllaDB.
+
+📌 Key Highlights:
+• When Discord scaled to trillions of messages, their database hit a catastrophic performanc...
+• Apache Cassandra is written in Java. As data grew, JVM garbage collection pauses caused ma...
+• ScyllaDB is a C++ rewrite utilizing the Seastar framework. Each CPU core operates independ...
+• Discord cut P99 latency from several seconds down to fifteen milliseconds, and reduced the...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on Why Discord Replaced Cassandra with ScyllaDB?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-05,How 4-Bit Quantization Runs 70B AI on a Laptop #Shorts,C:\Projects\Others\vdo\projects\llm_4bit_quantization.json,Shorts,41.5,qknxLdg38jg,https://www.youtube.com/shorts/qknxLdg38jg,https://youtu.be/qknxLdg38jg,Uploaded (public),Pending (Quota Exceeded),"How 4-Bit Quantization Runs 70B AI on a Laptop
+
+In this video, we explore How 4-Bit Quantization Runs 70B AI on a Laptop.
+
+📌 Key Highlights:
+• How can you run a massive seventy-billion parameter AI model on a regular laptop without c...
+• Standard models store weights in sixteen-bit floating point, requiring over one hundred fo...
+• By grouping weights into blocks with shared scale factors, quantization protects critical ...
+• Tools like GGUF and llama.cpp run these compressed models directly on Apple Silicon or con...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on How 4-Bit Quantization Runs 70B AI on a Laptop?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"

@@ -1,0 +1,93 @@
+{
+  "title": "Why Discord Replaced Cassandra with ScyllaDB",
+  "aspectRatio": "9:16",
+  "theme": "incident-amber",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "When Discord scaled to trillions of messages, their database hit a catastrophic performance wall. Here is why they replaced Cassandra with ScyllaDB.",
+      "props": {
+        "title": "Why Discord Replaced Cassandra",
+        "subtitle": "How ScyllaDB Tamed Trillions of Messages",
+        "badge": "DATABASE ARCHITECTURE",
+        "tags": ["Discord", "ScyllaDB", "Cassandra", "Databases"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "Apache Cassandra is written in Java. As data grew, JVM garbage collection pauses caused massive latency spikes and dangerous compaction storms.",
+      "props": {
+        "title": "Cassandra vs ScyllaDB",
+        "leftTitle": "Apache Cassandra (Java)",
+        "leftPoints": [
+          "JVM Stop-the-World GC pauses",
+          "Compaction storms choke read I/O",
+          "Unpredictable P99 latency spikes of seconds"
+        ],
+        "rightTitle": "ScyllaDB (C++ Seastar)",
+        "rightPoints": [
+          "Native C++ with zero runtime GC",
+          "Thread-per-core asynchronous engine",
+          "Rock-solid 15ms P99 latency at scale"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "ScyllaDB is a C++ rewrite utilizing the Seastar framework. Each CPU core operates independently with its own memory and network queues, eliminating cross-thread locks.",
+      "props": {
+        "title": "Seastar Thread-Per-Core Model",
+        "activeStepIndex": 1,
+        "steps": [
+          {
+            "title": "CPU Core Pinning",
+            "desc": "Each thread pinned 1:1 to physical CPU core"
+          },
+          {
+            "title": "Shared-Nothing Memory",
+            "desc": "No cross-thread locks or mutex contention"
+          },
+          {
+            "title": "Direct Kernel I/O",
+            "desc": "Asynchronous disk operations bypass OS cache"
+          },
+          {
+            "title": "Uniform Sub-15ms Reads",
+            "desc": "Delivers millions of messages instantly"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "Discord cut P99 latency from several seconds down to fifteen milliseconds, and reduced their cluster from one hundred seventy-seven nodes to seventy-two.",
+      "props": {
+        "title": "Discord's Massive Wins",
+        "items": [
+          "P99 read latency plummeted from seconds to 15ms",
+          "Cluster shrank from 177 Cassandra nodes to 72 Scylla nodes",
+          "Eliminated JVM garbage collection maintenance nightmares",
+          "Handles trillions of messages with lower cloud infrastructure cost"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily system architecture breakdowns, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master High-Scale Architecture",
+        "subtitle": "Daily Systems & Database Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}
