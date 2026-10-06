@@ -1,0 +1,93 @@
+{
+  "title": "Push vs Pull Deployments: The CI/CD Trap",
+  "aspectRatio": "9:16",
+  "theme": "terminal-matrix",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Storing cluster admin credentials inside GitHub Actions or Jenkins is a security disaster waiting to happen. Here is why push deployments fail.",
+      "props": {
+        "title": "Push vs Pull Deployments",
+        "subtitle": "Why Traditional CI/CD Fails at Scale",
+        "badge": "SECURITY & DEVOPS",
+        "tags": ["DevOps", "CI/CD", "Kubernetes", "Security"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "In push pipelines, external CI runners push changes into your cluster, exposing your firewall and leaking secrets during pipeline breaches.",
+      "props": {
+        "title": "Push vs Pull Architecture",
+        "leftTitle": "Push-Based CI/CD",
+        "leftPoints": [
+          "CI runner holds admin kubeconfig tokens",
+          "Must open inbound firewall ports to cluster",
+          "One leaked CI secret compromises entire cluster"
+        ],
+        "rightTitle": "Pull-Based GitOps",
+        "rightPoints": [
+          "In-cluster agent pulls desired state from Git",
+          "Zero inbound firewall openings required",
+          "Secrets decrypted inside cluster boundary"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "Pull deployments invert this model. An in-cluster operator periodically pulls desired state from Git, keeping all cluster ports closed to the public internet.",
+      "props": {
+        "title": "Pull Deployment Pipeline",
+        "activeStepIndex": 2,
+        "steps": [
+          {
+            "title": "CI Build Stage",
+            "desc": "Builds & tests container image only"
+          },
+          {
+            "title": "Git Manifest Update",
+            "desc": "CI commits new image tag to Git repo"
+          },
+          {
+            "title": "In-Cluster GitOps Agent",
+            "desc": "Polls Git over outbound connection"
+          },
+          {
+            "title": "Local Apply",
+            "desc": "Synchronizes cluster with zero external access"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "You eliminate credential leaks, survive CI runner outages, and guarantee your cluster continuously heals configuration drift.",
+      "props": {
+        "title": "Why Pull Wins at Scale",
+        "items": [
+          "Zero cluster admin credentials stored in third-party CI",
+          "All inbound network firewall ports remain closed",
+          "Survives CI runner network interruptions cleanly",
+          "Standardized Git commit audit trail for all changes"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily cloud architecture deep dives, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Secure Your Deployments",
+        "subtitle": "Daily Cloud & DevOps Architecture Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

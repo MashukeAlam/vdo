@@ -1,0 +1,93 @@
+{
+  "title": "ArgoCD vs Flux: Self-Healing Kubernetes",
+  "aspectRatio": "9:16",
+  "theme": "cloud-cyan",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "What happens when an engineer accidentally deletes a critical Kubernetes deployment at 2 AM? Reconciliation loops fix it before anyone notices.",
+      "props": {
+        "title": "ArgoCD vs Flux",
+        "subtitle": "How Reconciliation Loops Prevent Production Outages",
+        "badge": "GITOPS ARCHITECTURE",
+        "tags": ["Kubernetes", "GitOps", "ArgoCD", "FluxCD"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "ArgoCD gives you a visual dashboard and enterprise multi-tenancy. Flux provides lightweight, composable controllers that feel native to Kubernetes.",
+      "props": {
+        "title": "ArgoCD vs Flux Architecture",
+        "leftTitle": "ArgoCD (Application Focus)",
+        "leftPoints": [
+          "Rich interactive web UI & multi-tenant RBAC",
+          "Centralized application controller manager",
+          "Great for teams needing visual audit visibility"
+        ],
+        "rightTitle": "Flux (Kubernetes Native)",
+        "rightPoints": [
+          "Modular micro-controllers (Source, Kustomize, Helm)",
+          "Pure GitOps with zero central UI overhead",
+          "Lower memory footprint & native CRD architecture"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "Both continuously compare live cluster state against your Git repository. The moment drift occurs, the operator automatically forces live infrastructure back in sync.",
+      "props": {
+        "title": "The Self-Healing Loop",
+        "activeStepIndex": 2,
+        "steps": [
+          {
+            "title": "Git Source of Truth",
+            "desc": "Desired YAML state committed to repository"
+          },
+          {
+            "title": "Continuous Polling",
+            "desc": "Operator detects configuration drift"
+          },
+          {
+            "title": "Reconciliation Engine",
+            "desc": "Diffs live cluster objects against Git specs"
+          },
+          {
+            "title": "Automatic Remediation",
+            "desc": "Overwrites unauthorized changes in seconds"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "No manual kubectl panic, zero configuration drift, and instant rollback by simply reverting a commit.",
+      "props": {
+        "title": "Why GitOps Wins",
+        "items": [
+          "Automated self-healing reverses accidental manual deletes",
+          "Eliminates configuration drift between staging & prod",
+          "Instant disaster recovery via git revert",
+          "Zero human kubectl cluster write access required"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily DevOps breakthroughs, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Automate Kubernetes",
+        "subtitle": "Daily DevOps & Cloud Native Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "title": "Why You Should NEVER SSH Into Production",
+  "aspectRatio": "9:16",
+  "theme": "incident-amber",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "The most dangerous command in software engineering is typing SSH into a live production server. Here is why modern engineering banned it.",
+      "props": {
+        "title": "Never SSH Into Production",
+        "subtitle": "Why Immutable Infrastructure Replaced Snowflake Servers",
+        "badge": "SRE & RELIABILITY",
+        "tags": ["DevOps", "Infrastructure", "SRE", "Cloud"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "When you edit configuration files or patch dependencies directly on a server, you create untracked snowflake infrastructure that cannot be reproduced during a disaster.",
+      "props": {
+        "title": "Mutable vs Immutable",
+        "leftTitle": "Mutable (Snowflake Servers)",
+        "leftPoints": [
+          "Manual SSH edits drift from Git config",
+          "One-off hotfixes break disaster recovery",
+          "Open SSH port 22 expands attack surface"
+        ],
+        "rightTitle": "Immutable Infrastructure",
+        "rightPoints": [
+          "100% disposable images (AMI / Container)",
+          "Never modified after initial launch",
+          "Destroy broken nodes, spin up new copies"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "Immutable infrastructure treats servers like cattle, not pets. You never modify running machines; you deploy a completely new image and terminate the old one.",
+      "props": {
+        "title": "Immutable Rollout Pipeline",
+        "activeStepIndex": 2,
+        "steps": [
+          {
+            "title": "Git Commit",
+            "desc": "Versioned declarative infrastructure spec"
+          },
+          {
+            "title": "Bake Image",
+            "desc": "Builds read-only immutable AMI or container"
+          },
+          {
+            "title": "Launch New Node",
+            "desc": "Traffic routed after passing health checks"
+          },
+          {
+            "title": "Destroy Old Node",
+            "desc": "Zero leftover configuration drift or malware"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "Disable port twenty-two, eliminate configuration drift forever, and sleep peacefully knowing any broken server can be destroyed and rebuilt in seconds.",
+      "props": {
+        "title": "Rules of Immutable Infra",
+        "items": [
+          "Close port 22 completely across production VPCs",
+          "Treat servers like cattle, never pets",
+          "Diagnose bugs with centralized logs and telemetry",
+          "Automate zero-downtime rolling instance replacements"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily DevOps engineering deep dives, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Build Bulletproof Infra",
+        "subtitle": "Daily Cloud & Reliability Engineering Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

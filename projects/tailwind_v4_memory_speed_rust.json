@@ -1,0 +1,93 @@
+{
+  "title": "Tailwind v4: Parsing CSS at Memory Speed",
+  "aspectRatio": "9:16",
+  "theme": "titanium-minimal",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "How does Tailwind CSS version 4 compile massive production stylesheets in under twenty milliseconds? The secret is low-level memory engineering.",
+      "props": {
+        "title": "Tailwind v4 Memory Speed",
+        "subtitle": "How Rust Oxide & Lightning CSS Parse at Memory Bus Limits",
+        "badge": "COMPILER INTERNALS",
+        "tags": ["TailwindCSS", "Rust", "Compilers", "Performance"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "Traditional PostCSS toolchains parse CSS by allocating thousands of JavaScript objects on the heap, thrashing CPU caches and memory bandwidth.",
+      "props": {
+        "title": "PostCSS vs Oxide Engine",
+        "leftTitle": "PostCSS (JavaScript)",
+        "leftPoints": [
+          "Allocates JS objects for every CSS token",
+          "Random pointer dereferences trash CPU cache",
+          "JavaScript regex engine bottlenecks parsing"
+        ],
+        "rightTitle": "Oxide Engine (Rust)",
+        "rightPoints": [
+          "Zero-allocation SIMD string scanning",
+          "Arena allocation keeps AST in L1/L2 cache",
+          "Linear memory bandwidth saturation"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "Tailwind's new Rust Oxide engine pairs with Lightning CSS, scanning source code with SIMD instructions and allocating syntax trees into contiguous memory arenas.",
+      "props": {
+        "title": "Memory-Speed CSS Pipeline",
+        "activeStepIndex": 1,
+        "steps": [
+          {
+            "title": "SIMD Tokenizer",
+            "desc": "Scans classnames across 16 bytes per CPU cycle"
+          },
+          {
+            "title": "Arena Allocator",
+            "desc": "Bumps memory pointers without heap overhead"
+          },
+          {
+            "title": "Lightning CSS AST",
+            "desc": "Transforms rules in compact contiguous buffer"
+          },
+          {
+            "title": "Zero-Copy Output",
+            "desc": "Streams final CSS directly into dev server"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "Parsing speeds now saturate hardware memory bandwidth, delivering instantaneous rebuilds and cutting memory usage in half.",
+      "props": {
+        "title": "The Memory Advantage",
+        "items": [
+          "10x to 100x faster than traditional PostCSS pipelines",
+          "50% reduction in peak RAM memory consumption",
+          "Instant sub-10ms hot reload feedback while coding",
+          "Zero-config design tokens via native @theme directives"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily compiler and frontend deep dives, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master Compiler Engineering",
+        "subtitle": "Daily Frontend & Compiler Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

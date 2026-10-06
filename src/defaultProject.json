@@ -1,7 +1,7 @@
 {
-  "title": "Jev AI Primitives: Stop Parsing LLM JSON",
+  "title": "Why You Should NEVER SSH Into Production",
   "aspectRatio": "9:16",
-  "theme": "cloud-cyan",
+  "theme": "incident-amber",
   "bgm": true,
   "engine": "kokoro",
   "voice": "am_adam",
@@ -9,116 +9,131 @@
     {
       "id": "scene_1",
       "type": "TitleCard",
-      "narration": "Still writing hundred-line prompts just to get clean JSON from an AI? Meet the three typed primitives powering Jev.",
+      "narration": "The most dangerous command in software engineering is typing SSH into a live production server. Here is why modern engineering banned it.",
       "props": {
-        "title": "Jev AI Primitives: Stop Prompting JSON",
-        "subtitle": "Choice, Score & Noul: Type-Safe AI Decision Primitives",
-        "badge": "TYPE-SAFE AI GUIDE",
+        "title": "Never SSH Into Production",
+        "subtitle": "Why Immutable Infrastructure Replaced Snowflake Servers",
+        "badge": "SRE & RELIABILITY",
         "tags": [
-          "JevAI",
-          "TypeScript",
-          "AIArchitecture",
-          "APIs"
+          "DevOps",
+          "Infrastructure",
+          "SRE",
+          "Cloud"
         ]
       },
       "audioFile": "audio/scene_1.mp3",
-      "durationSec": 7.31,
-      "durationInFrames": 219,
+      "durationSec": 8.53,
+      "durationInFrames": 256,
       "words": [
         {
-          "word": "Still",
+          "word": "The",
           "start": 0.05,
-          "end": 0.406
+          "end": 0.26
         },
         {
-          "word": "writing",
-          "start": 0.406,
-          "end": 0.905
+          "word": "most",
+          "start": 0.26,
+          "end": 0.54
         },
         {
-          "word": "hundred-line",
-          "start": 0.905,
-          "end": 1.76
+          "word": "dangerous",
+          "start": 0.54,
+          "end": 1.171
         },
         {
-          "word": "prompts",
-          "start": 1.76,
-          "end": 2.259
+          "word": "command",
+          "start": 1.171,
+          "end": 1.662
         },
         {
-          "word": "just",
-          "start": 2.259,
-          "end": 2.544
+          "word": "in",
+          "start": 1.662,
+          "end": 1.802
         },
         {
-          "word": "to",
-          "start": 2.544,
-          "end": 2.687
+          "word": "software",
+          "start": 1.802,
+          "end": 2.362
         },
         {
-          "word": "get",
-          "start": 2.687,
-          "end": 2.9
+          "word": "engineering",
+          "start": 2.362,
+          "end": 3.133
         },
         {
-          "word": "clean",
-          "start": 2.9,
-          "end": 3.257
+          "word": "is",
+          "start": 3.133,
+          "end": 3.273
         },
         {
-          "word": "JSON",
-          "start": 3.257,
-          "end": 3.542
+          "word": "typing",
+          "start": 3.273,
+          "end": 3.694
         },
         {
-          "word": "from",
-          "start": 3.542,
-          "end": 3.827
+          "word": "SSH",
+          "start": 3.694,
+          "end": 3.904
         },
         {
-          "word": "an",
-          "start": 3.827,
-          "end": 3.969
+          "word": "into",
+          "start": 3.904,
+          "end": 4.184
         },
         {
-          "word": "AI?",
-          "start": 3.969,
-          "end": 4.183
+          "word": "a",
+          "start": 4.184,
+          "end": 4.254
         },
         {
-          "word": "Meet",
-          "start": 4.183,
-          "end": 4.468
+          "word": "live",
+          "start": 4.254,
+          "end": 4.534
         },
         {
-          "word": "the",
-          "start": 4.468,
-          "end": 4.682
+          "word": "production",
+          "start": 4.534,
+          "end": 5.235
         },
         {
-          "word": "three",
-          "start": 4.682,
-          "end": 5.038
+          "word": "server.",
+          "start": 5.235,
+          "end": 5.726
         },
         {
-          "word": "typed",
-          "start": 5.038,
-          "end": 5.394
+          "word": "Here",
+          "start": 5.726,
+          "end": 6.006
         },
         {
-          "word": "primitives",
-          "start": 5.394,
-          "end": 6.107
+          "word": "is",
+          "start": 6.006,
+          "end": 6.146
         },
         {
-          "word": "powering",
-          "start": 6.107,
-          "end": 6.677
+          "word": "why",
+          "start": 6.146,
+          "end": 6.356
         },
         {
-          "word": "Jev.",
-          "start": 6.677,
-          "end": 6.962
+          "word": "modern",
+          "start": 6.356,
+          "end": 6.777
+        },
+        {
+          "word": "engineering",
+          "start": 6.777,
+          "end": 7.547
+        },
+        {
+          "word": "banned",
+          "start": 7.547,
+          "end": 7.968
+        },
+        {
+          "word": "it.",
+          "start": 7.968,
+          "end": 8.178
         }
       ],
       "startFrame": 0
@@ -126,517 +141,530 @@
     {
       "id": "scene_2",
       "type": "ComparisonCard",
-      "narration": "Instead of praying an LLM follows your schema, Jev exposes three native primitives: Choice for categorical selections, Score for ordered ratings, and Noul for binary truth.",
+      "narration": "When you edit configuration files or patch dependencies directly on a server, you create untracked snowflake infrastructure that cannot be reproduced during a disaster.",
       "props": {
-        "title": "Prompt Engineering vs Primitives",
-        "leftTitle": "Fragile LLM JSON Prompt",
+        "title": "Mutable vs Immutable",
+        "leftTitle": "Mutable (Snowflake Servers)",
         "leftPoints": [
-          "Wastes hundreds of prompt tokens on schema formatting",
-          "Occasional JSON syntax & markdown parsing crashes",
-          "Uncalibrated hallucinated confidence scores"
+          "Manual SSH edits drift from Git config",
+          "One-off hotfixes break disaster recovery",
+          "Open SSH port 22 expands attack surface"
         ],
-        "rightTitle": "Jev Typed Primitives",
+        "rightTitle": "Immutable Infrastructure",
         "rightPoints": [
-          "Choice: Selects category with full distribution",
-          "Score: Evaluates ordered low/medium/high scales",
-          "Noul: Exact binary truth probability via RLCD"
+          "100% disposable images (AMI / Container)",
+          "Never modified after initial launch",
+          "Destroy broken nodes, spin up new copies"
         ]
       },
       "audioFile": "audio/scene_2.mp3",
-      "durationSec": 10.79,
-      "durationInFrames": 324,
+      "durationSec": 10.02,
+      "durationInFrames": 301,
       "words": [
         {
-          "word": "Instead",
+          "word": "When",
           "start": 0.05,
-          "end": 0.545
+          "end": 0.315
         },
         {
-          "word": "of",
-          "start": 0.545,
-          "end": 0.686
+          "word": "you",
+          "start": 0.315,
+          "end": 0.514
         },
         {
-          "word": "praying",
-          "start": 0.686,
-          "end": 1.181
+          "word": "edit",
+          "start": 0.514,
+          "end": 0.78
         },
         {
-          "word": "an",
-          "start": 1.181,
-          "end": 1.322
+          "word": "configuration",
+          "start": 0.78,
+          "end": 1.642
         },
         {
-          "word": "LLM",
-          "start": 1.322,
-          "end": 1.534
+          "word": "files",
+          "start": 1.642,
+          "end": 1.974
         },
         {
-          "word": "follows",
-          "start": 1.534,
-          "end": 2.029
+          "word": "or",
+          "start": 1.974,
+          "end": 2.107
         },
         {
-          "word": "your",
-          "start": 2.029,
-          "end": 2.312
+          "word": "patch",
+          "start": 2.107,
+          "end": 2.439
         },
         {
-          "word": "schema,",
-          "start": 2.312,
-          "end": 2.806
+          "word": "dependencies",
+          "start": 2.439,
+          "end": 3.235
         },
         {
-          "word": "Jev",
-          "start": 2.806,
-          "end": 3.018
+          "word": "directly",
+          "start": 3.235,
+          "end": 3.766
         },
         {
-          "word": "exposes",
-          "start": 3.018,
-          "end": 3.513
+          "word": "on",
+          "start": 3.766,
+          "end": 3.899
         },
         {
-          "word": "three",
-          "start": 3.513,
-          "end": 3.866
+          "word": "a",
+          "start": 3.899,
+          "end": 3.965
         },
         {
-          "word": "native",
-          "start": 3.866,
-          "end": 4.291
+          "word": "server,",
+          "start": 3.965,
+          "end": 4.429
         },
         {
-          "word": "primitives:",
-          "start": 4.291,
-          "end": 5.068
+          "word": "you",
+          "start": 4.429,
+          "end": 4.628
         },
         {
-          "word": "Choice",
-          "start": 5.068,
-          "end": 5.492
+          "word": "create",
+          "start": 4.628,
+          "end": 5.027
         },
         {
-          "word": "for",
-          "start": 5.492,
-          "end": 5.704
+          "word": "untracked",
+          "start": 5.027,
+          "end": 5.624
         },
         {
-          "word": "categorical",
-          "start": 5.704,
-          "end": 6.481
+          "word": "snowflake",
+          "start": 5.624,
+          "end": 6.221
         },
         {
-          "word": "selections,",
-          "start": 6.481,
-          "end": 7.259
+          "word": "infrastructure",
+          "start": 6.221,
+          "end": 7.15
         },
         {
-          "word": "Score",
-          "start": 7.259,
-          "end": 7.612
+          "word": "that",
+          "start": 7.15,
+          "end": 7.415
         },
         {
-          "word": "for",
-          "start": 7.612,
-          "end": 7.824
+          "word": "cannot",
+          "start": 7.415,
+          "end": 7.813
         },
         {
-          "word": "ordered",
-          "start": 7.824,
-          "end": 8.319
+          "word": "be",
+          "start": 7.813,
+          "end": 7.946
         },
         {
-          "word": "ratings,",
-          "start": 8.319,
-          "end": 8.884
+          "word": "reproduced",
+          "start": 7.946,
+          "end": 8.61
         },
         {
-          "word": "and",
-          "start": 8.884,
-          "end": 9.096
+          "word": "during",
+          "start": 8.61,
+          "end": 9.008
         },
         {
-          "word": "Noul",
-          "start": 9.096,
-          "end": 9.379
+          "word": "a",
+          "start": 9.008,
+          "end": 9.074
         },
         {
-          "word": "for",
-          "start": 9.379,
-          "end": 9.591
-        },
-        {
-          "word": "binary",
-          "start": 9.591,
-          "end": 10.015
-        },
-        {
-          "word": "truth.",
-          "start": 10.015,
-          "end": 10.439
+          "word": "disaster.",
+          "start": 9.074,
+          "end": 9.671
         }
       ],
-      "startFrame": 219
+      "startFrame": 256
     },
     {
       "id": "scene_3",
-      "type": "CodeExplainer",
-      "narration": "In TypeScript, you evaluate raw application state directly. Jev returns guaranteed types and mathematically calibrated confidence scores trained via reinforcement learning.",
+      "type": "ArchitectureFlow",
+      "narration": "Immutable infrastructure treats servers like cattle, not pets. You never modify running machines; you deploy a completely new image and terminate the old one.",
       "props": {
-        "language": "typescript",
-        "filename": "fraud_router.ts",
-        "code": "import { JevClient, Choice, Score, Noul } from '@typesafe-ai/sdk';\n\nconst decision = await client.evaluate({\n  state: { action: \"Transfer $50,000 to offshore account\" },\n  questions: {\n    category: Choice([\"transfer\", \"balance\", \"auth\"]),\n    risk: Score([\"low\", \"medium\", \"critical\"]),\n    requiresMFA: Noul() // Calibrated probability 0.0 - 1.0\n  }\n});\n\nif (decision.requiresMFA > 0.85) {\n  await triggerStepUpAuth();\n}",
-        "highlightLines": [
-          6,
-          7,
-          8,
-          12
-        ],
-        "lineNotes": [
+        "title": "Immutable Rollout Pipeline",
+        "activeStepIndex": 2,
+        "steps": [
           {
-            "line": 6,
-            "note": "Choice: multi-class distribution"
+            "title": "Git Commit",
+            "desc": "Versioned declarative infrastructure spec"
           },
           {
-            "line": 7,
-            "note": "Score: ordered ranking evaluation"
+            "title": "Bake Image",
+            "desc": "Builds read-only immutable AMI or container"
           },
           {
-            "line": 8,
-            "note": "Noul: binary truth probability via RLCD"
+            "title": "Launch New Node",
+            "desc": "Traffic routed after passing health checks"
           },
           {
-            "line": 12,
-            "note": "Zero schema parsing errors in production"
+            "title": "Destroy Old Node",
+            "desc": "Zero leftover configuration drift or malware"
           }
         ]
       },
       "audioFile": "audio/scene_3.mp3",
-      "durationSec": 10.98,
-      "durationInFrames": 329,
+      "durationSec": 9.3,
+      "durationInFrames": 279,
       "words": [
         {
-          "word": "In",
+          "word": "Immutable",
           "start": 0.05,
-          "end": 0.189
+          "end": 0.643
         },
         {
-          "word": "TypeScript,",
-          "start": 0.189,
-          "end": 0.955
+          "word": "infrastructure",
+          "start": 0.643,
+          "end": 1.566
+        },
+        {
+          "word": "treats",
+          "start": 1.566,
+          "end": 1.961
+        },
+        {
+          "word": "servers",
+          "start": 1.961,
+          "end": 2.422
+        },
+        {
+          "word": "like",
+          "start": 2.422,
+          "end": 2.686
+        },
+        {
+          "word": "cattle,",
+          "start": 2.686,
+          "end": 3.147
+        },
+        {
+          "word": "not",
+          "start": 3.147,
+          "end": 3.345
+        },
+        {
+          "word": "pets.",
+          "start": 3.345,
+          "end": 3.674
+        },
+        {
+          "word": "You",
+          "start": 3.674,
+          "end": 3.872
+        },
+        {
+          "word": "never",
+          "start": 3.872,
+          "end": 4.201
+        },
+        {
+          "word": "modify",
+          "start": 4.201,
+          "end": 4.597
+        },
+        {
+          "word": "running",
+          "start": 4.597,
+          "end": 5.058
+        },
+        {
+          "word": "machines;",
+          "start": 5.058,
+          "end": 5.651
         },
         {
           "word": "you",
-          "start": 0.955,
-          "end": 1.164
+          "start": 5.651,
+          "end": 5.849
         },
         {
-          "word": "evaluate",
-          "start": 1.164,
-          "end": 1.721
+          "word": "deploy",
+          "start": 5.849,
+          "end": 6.244
         },
         {
-          "word": "raw",
-          "start": 1.721,
-          "end": 1.93
+          "word": "a",
+          "start": 6.244,
+          "end": 6.31
         },
         {
-          "word": "application",
-          "start": 1.93,
-          "end": 2.695
+          "word": "completely",
+          "start": 6.31,
+          "end": 6.969
         },
         {
-          "word": "state",
-          "start": 2.695,
-          "end": 3.043
+          "word": "new",
+          "start": 6.969,
+          "end": 7.167
         },
         {
-          "word": "directly.",
-          "start": 3.043,
-          "end": 3.67
-        },
-        {
-          "word": "Jev",
-          "start": 3.67,
-          "end": 3.879
-        },
-        {
-          "word": "returns",
-          "start": 3.879,
-          "end": 4.366
-        },
-        {
-          "word": "guaranteed",
-          "start": 4.366,
-          "end": 5.062
-        },
-        {
-          "word": "types",
-          "start": 5.062,
-          "end": 5.41
+          "word": "image",
+          "start": 7.167,
+          "end": 7.496
         },
         {
           "word": "and",
-          "start": 5.41,
-          "end": 5.619
+          "start": 7.496,
+          "end": 7.694
         },
         {
-          "word": "mathematically",
-          "start": 5.619,
-          "end": 6.594
+          "word": "terminate",
+          "start": 7.694,
+          "end": 8.287
         },
         {
-          "word": "calibrated",
-          "start": 6.594,
-          "end": 7.29
+          "word": "the",
+          "start": 8.287,
+          "end": 8.485
         },
         {
-          "word": "confidence",
-          "start": 7.29,
-          "end": 7.986
+          "word": "old",
+          "start": 8.485,
+          "end": 8.682
         },
         {
-          "word": "scores",
-          "start": 7.986,
-          "end": 8.404
-        },
-        {
-          "word": "trained",
-          "start": 8.404,
-          "end": 8.891
-        },
-        {
-          "word": "via",
-          "start": 8.891,
-          "end": 9.1
-        },
-        {
-          "word": "reinforcement",
-          "start": 9.1,
-          "end": 10.005
-        },
-        {
-          "word": "learning.",
-          "start": 10.005,
-          "end": 10.631
+          "word": "one.",
+          "start": 8.682,
+          "end": 8.946
         }
       ],
-      "startFrame": 543
+      "startFrame": 557
     },
     {
       "id": "scene_4",
       "type": "SummaryList",
-      "narration": "Whether routing agent tools, moderating content, or triaging tickets, Jev gives you deterministic speed without the fragile prompt boilerplate.",
+      "narration": "Disable port twenty-two, eliminate configuration drift forever, and sleep peacefully knowing any broken server can be destroyed and rebuilt in seconds.",
       "props": {
-        "title": "Production Advantages",
+        "title": "Rules of Immutable Infra",
         "items": [
-          "Strict TypeScript & Python type guarantees",
-          "RLCD ensures 90% confidence equals 90% real-world accuracy",
-          "Ideal for agent tool gating & semantic security filters",
-          "Eliminates slow retry loops and schema validation bloat"
+          "Close port 22 completely across production VPCs",
+          "Treat servers like cattle, never pets",
+          "Diagnose bugs with centralized logs and telemetry",
+          "Automate zero-downtime rolling instance replacements"
         ]
       },
       "audioFile": "audio/scene_4.mp3",
-      "durationSec": 8.87,
-      "durationInFrames": 266,
+      "durationSec": 9.15,
+      "durationInFrames": 274,
       "words": [
         {
-          "word": "Whether",
+          "word": "Disable",
           "start": 0.05,
-          "end": 0.524
+          "end": 0.517
         },
         {
-          "word": "routing",
-          "start": 0.524,
-          "end": 0.999
+          "word": "port",
+          "start": 0.517,
+          "end": 0.784
         },
         {
-          "word": "agent",
-          "start": 0.999,
-          "end": 1.337
+          "word": "twenty-two,",
+          "start": 0.784,
+          "end": 1.519
         },
         {
-          "word": "tools,",
-          "start": 1.337,
-          "end": 1.744
+          "word": "eliminate",
+          "start": 1.519,
+          "end": 2.12
         },
         {
-          "word": "moderating",
-          "start": 1.744,
-          "end": 2.421
+          "word": "configuration",
+          "start": 2.12,
+          "end": 2.988
         },
         {
-          "word": "content,",
-          "start": 2.421,
-          "end": 2.963
+          "word": "drift",
+          "start": 2.988,
+          "end": 3.322
         },
         {
-          "word": "or",
-          "start": 2.963,
-          "end": 3.099
+          "word": "forever,",
+          "start": 3.322,
+          "end": 3.856
         },
         {
-          "word": "triaging",
-          "start": 3.099,
-          "end": 3.641
+          "word": "and",
+          "start": 3.856,
+          "end": 4.056
         },
         {
-          "word": "tickets,",
-          "start": 3.641,
-          "end": 4.183
+          "word": "sleep",
+          "start": 4.056,
+          "end": 4.39
         },
         {
-          "word": "Jev",
-          "start": 4.183,
-          "end": 4.386
+          "word": "peacefully",
+          "start": 4.39,
+          "end": 5.058
         },
         {
-          "word": "gives",
-          "start": 4.386,
-          "end": 4.725
+          "word": "knowing",
+          "start": 5.058,
+          "end": 5.525
         },
         {
-          "word": "you",
-          "start": 4.725,
-          "end": 4.928
+          "word": "any",
+          "start": 5.525,
+          "end": 5.725
         },
         {
-          "word": "deterministic",
-          "start": 4.928,
-          "end": 5.809
+          "word": "broken",
+          "start": 5.725,
+          "end": 6.126
         },
         {
-          "word": "speed",
-          "start": 5.809,
-          "end": 6.148
+          "word": "server",
+          "start": 6.126,
+          "end": 6.527
         },
         {
-          "word": "without",
-          "start": 6.148,
-          "end": 6.622
+          "word": "can",
+          "start": 6.527,
+          "end": 6.727
         },
         {
-          "word": "the",
-          "start": 6.622,
-          "end": 6.825
+          "word": "be",
+          "start": 6.727,
+          "end": 6.86
         },
         {
-          "word": "fragile",
-          "start": 6.825,
-          "end": 7.3
+          "word": "destroyed",
+          "start": 6.86,
+          "end": 7.461
         },
         {
-          "word": "prompt",
-          "start": 7.3,
-          "end": 7.706
+          "word": "and",
+          "start": 7.461,
+          "end": 7.662
         },
         {
-          "word": "boilerplate.",
-          "start": 7.706,
-          "end": 8.519
+          "word": "rebuilt",
+          "start": 7.662,
+          "end": 8.129
+        },
+        {
+          "word": "in",
+          "start": 8.129,
+          "end": 8.263
+        },
+        {
+          "word": "seconds.",
+          "start": 8.263,
+          "end": 8.797
         }
       ],
-      "startFrame": 872
+      "startFrame": 836
     },
     {
       "id": "scene_5",
       "type": "OutroCard",
-      "narration": "Drop a like, subscribe for daily AI engineering breakthroughs, and follow me on Twitter at mashukjim.",
+      "narration": "Drop a like, subscribe for daily DevOps engineering deep dives, and follow me on Twitter at mashukjim.",
       "props": {
-        "title": "Level Up Your AI Stack",
-        "subtitle": "Daily AI & Software Architecture Deep Dives",
+        "title": "Build Bulletproof Infra",
+        "subtitle": "Daily Cloud & Reliability Engineering Deep Dives",
         "twitterHandle": "@mashukjim",
         "youtubePrompt": "Like & Subscribe"
       },
       "audioFile": "audio/scene_5.mp3",
-      "durationSec": 6.18,
-      "durationInFrames": 185,
+      "durationSec": 6.35,
+      "durationInFrames": 191,
       "words": [
         {
           "word": "Drop",
           "start": 0.05,
-          "end": 0.319
+          "end": 0.327
         },
         {
           "word": "a",
-          "start": 0.319,
-          "end": 0.386
+          "start": 0.327,
+          "end": 0.396
         },
         {
           "word": "like,",
-          "start": 0.386,
-          "end": 0.722
+          "start": 0.396,
+          "end": 0.742
         },
         {
           "word": "subscribe",
-          "start": 0.722,
-          "end": 1.327
+          "start": 0.742,
+          "end": 1.365
         },
         {
           "word": "for",
-          "start": 1.327,
-          "end": 1.529
+          "start": 1.365,
+          "end": 1.573
         },
         {
           "word": "daily",
-          "start": 1.529,
-          "end": 1.865
+          "start": 1.573,
+          "end": 1.919
         },
         {
-          "word": "AI",
-          "start": 1.865,
-          "end": 2.0
+          "word": "DevOps",
+          "start": 1.919,
+          "end": 2.334
         },
         {
           "word": "engineering",
-          "start": 2.0,
-          "end": 2.739
+          "start": 2.334,
+          "end": 3.095
         },
         {
-          "word": "breakthroughs,",
-          "start": 2.739,
-          "end": 3.68
+          "word": "deep",
+          "start": 3.095,
+          "end": 3.372
+        },
+        {
+          "word": "dives,",
+          "start": 3.372,
+          "end": 3.787
         },
         {
           "word": "and",
-          "start": 3.68,
-          "end": 3.882
+          "start": 3.787,
+          "end": 3.995
         },
         {
           "word": "follow",
-          "start": 3.882,
-          "end": 4.285
+          "start": 3.995,
+          "end": 4.41
         },
         {
           "word": "me",
-          "start": 4.285,
-          "end": 4.42
+          "start": 4.41,
+          "end": 4.549
         },
         {
           "word": "on",
-          "start": 4.42,
-          "end": 4.554
+          "start": 4.549,
+          "end": 4.687
         },
         {
           "word": "Twitter",
-          "start": 4.554,
-          "end": 5.025
+          "start": 4.687,
+          "end": 5.171
         },
         {
           "word": "at",
-          "start": 5.025,
-          "end": 5.159
+          "start": 5.171,
+          "end": 5.31
         },
         {
           "word": "mashukjim.",
-          "start": 5.159,
-          "end": 5.831
+          "start": 5.31,
+          "end": 6.002
         }
       ],
-      "startFrame": 1138
+      "startFrame": 1110
     }
   ],
-  "totalDurationFrames": 1323,
-  "totalDurationSec": 44.1
+  "totalDurationFrames": 1301,
+  "totalDurationSec": 43.37
 }

@@ -1,0 +1,82 @@
+{
+  "title": "Why JavaScript Tooling Is Moving to Rust",
+  "aspectRatio": "9:16",
+  "theme": "terminal-matrix",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Why are Webpack, Babel, and ESLint being abandoned for Rust? The answer comes down to Node.js hitting a physical speed limit.",
+      "props": {
+        "title": "Why JS Tooling Moved to Rust",
+        "subtitle": "How Native Compilers Made Web Builds 50x Faster",
+        "badge": "TOOLING REVOLUTION",
+        "tags": ["Rust", "JavaScript", "WebDev", "Performance"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "JavaScript toolchains spend millions of CPU cycles creating millions of tiny AST objects, choking the V8 garbage collector on large codebases.",
+      "props": {
+        "title": "Node.js vs Rust Toolchains",
+        "leftTitle": "JavaScript (Node.js)",
+        "leftPoints": [
+          "Allocates millions of AST objects on V8 heap",
+          "Single-threaded bottleneck on multi-core CPUs",
+          "Constant GC pauses drag build times to minutes"
+        ],
+        "rightTitle": "Native Rust Tooling",
+        "rightPoints": [
+          "Compact contiguous memory AST representation",
+          "Multi-threaded Rayon parallel execution",
+          "Zero garbage collection with bare-metal speed"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "CodeExplainer",
+      "narration": "Rust tools like SWC, Biome, and Turbopack parse files in parallel across all CPU cores with compact memory layouts and zero runtime garbage collection.",
+      "props": {
+        "language": "rust",
+        "filename": "parallel_ast.rs",
+        "code": "// Rayon: parallel multi-core AST traversal\nuse rayon::prelude::*;\n\nfiles.par_iter().for_each(|file| {\n    // Parses in memory arena without GC allocations\n    let ast = parse_module(file.source);\n    transform_ast(&ast);\n});\n// 50x faster than single-threaded V8 loop!",
+        "highlightLines": [4, 6, 7],
+        "lineNotes": [
+          { "line": 4, "note": "Parallel file parsing across all CPU cores" },
+          { "line": 6, "note": "Arena-allocated AST with zero GC overhead" },
+          { "line": 7, "note": "Instant transformations at memory speed" }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "Cold builds drop from minutes to milliseconds, hot reloads feel instantaneous, and single binaries replace hundreds of bloated npm dependencies.",
+      "props": {
+        "title": "The Rust Tooling Roster",
+        "items": [
+          "Biome: Replaces ESLint and Prettier in one binary",
+          "SWC & Turbopack: Powering Next.js builds at 20x speed",
+          "Rolldown & Vite: Replacing Webpack and Rollup with Rust",
+          "Oxlint: 50x faster linting than standard JavaScript linters"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily developer tooling breakdowns, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Supercharge Your Workflow",
+        "subtitle": "Daily Web Development & Rust Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

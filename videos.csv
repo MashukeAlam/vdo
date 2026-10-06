@@ -692,3 +692,66 @@ Drop your questions or feedback below! 👇
 🔔 Like & Subscribe for daily software engineering & AI deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-06,ArgoCD vs Flux: Self-Healing Kubernetes #Shorts,C:\Projects\Others\vdo\projects\argocd_vs_flux_reconciliation.json,Shorts,35.8,qLsgkWvf56s,https://www.youtube.com/shorts/qLsgkWvf56s,https://youtu.be/qLsgkWvf56s,Uploaded (public),Pending (Quota Exceeded),"ArgoCD vs Flux: Self-Healing Kubernetes
+
+In this video, we explore ArgoCD vs Flux: Self-Healing Kubernetes.
+
+📌 Key Highlights:
+• What happens when an engineer accidentally deletes a critical Kubernetes deployment at 2 A...
+• ArgoCD gives you a visual dashboard and enterprise multi-tenancy. Flux provides lightweigh...
+• Both continuously compare live cluster state against your Git repository. The moment drift...
+• No manual kubectl panic, zero configuration drift, and instant rollback by simply revertin...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on ArgoCD vs Flux: Self-Healing Kubernetes?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-06,Push vs Pull Deployments: The CI/CD Trap #Shorts,C:\Projects\Others\vdo\projects\push_vs_pull_deployments.json,Shorts,37.7,qD4BTkZk_QE,https://www.youtube.com/shorts/qD4BTkZk_QE,https://youtu.be/qD4BTkZk_QE,Uploaded (public),Pending (Quota Exceeded),"Push vs Pull Deployments: The CI/CD Trap
+
+In this video, we explore Push vs Pull Deployments: The CI/CD Trap.
+
+📌 Key Highlights:
+• Storing cluster admin credentials inside GitHub Actions or Jenkins is a security disaster ...
+• In push pipelines, external CI runners push changes into your cluster, exposing your firew...
+• Pull deployments invert this model. An in-cluster operator periodically pulls desired stat...
+• You eliminate credential leaks, survive CI runner outages, and guarantee your cluster cont...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on Push vs Pull Deployments: The CI/CD Trap?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-06,Why You Should NEVER SSH Into Production #Shorts,C:\Projects\Others\vdo\projects\immutable_infrastructure_no_ssh.json,Shorts,41.5,6M704C4K2BI,https://www.youtube.com/shorts/6M704C4K2BI,https://youtu.be/6M704C4K2BI,Uploaded (public),Pending (Quota Exceeded),"Why You Should NEVER SSH Into Production
+
+In this video, we explore Why You Should NEVER SSH Into Production.
+
+📌 Key Highlights:
+• The most dangerous command in software engineering is typing SSH into a live production se...
+• When you edit configuration files or patch dependencies directly on a server, you create u...
+• Immutable infrastructure treats servers like cattle, not pets. You never modify running ma...
+• Disable port twenty-two, eliminate configuration drift forever, and sleep peacefully knowi...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on Why You Should NEVER SSH Into Production?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
