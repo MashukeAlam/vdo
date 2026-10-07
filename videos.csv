@@ -755,3 +755,45 @@ Drop your questions or feedback below! 👇
 🔔 Like & Subscribe for daily software engineering & AI deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-07,Why JavaScript Tooling Is Moving to Rust #Shorts,C:\Projects\Others\vdo\projects\js_tooling_rewritten_in_rust.json,Shorts,39.2,c4IueXv-k-s,https://www.youtube.com/shorts/c4IueXv-k-s,https://youtu.be/c4IueXv-k-s,Uploaded (public),Pending (Quota Exceeded),"Why JavaScript Tooling Is Moving to Rust
+
+In this video, we explore Why JavaScript Tooling Is Moving to Rust.
+
+📌 Key Highlights:
+• Why are Webpack, Babel, and ESLint being abandoned for Rust? The answer comes down to Node...
+• JavaScript toolchains spend millions of CPU cycles creating millions of tiny AST objects, ...
+• Rust tools like SWC, Biome, and Turbopack parse files in parallel across all CPU cores wit...
+• Cold builds drop from minutes to milliseconds, hot reloads feel instantaneous, and single ...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on Why JavaScript Tooling Is Moving to Rust?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-07,Tailwind v4: Parsing CSS at Memory Speed #Shorts,C:\Projects\Others\vdo\projects\tailwind_v4_memory_speed_rust.json,Shorts,37.3,UEA0xgKMQvs,https://www.youtube.com/shorts/UEA0xgKMQvs,https://youtu.be/UEA0xgKMQvs,Uploaded (public),Pending (Quota Exceeded),"Tailwind v4: Parsing CSS at Memory Speed
+
+In this video, we explore Tailwind v4: Parsing CSS at Memory Speed.
+
+📌 Key Highlights:
+• How does Tailwind CSS version 4 compile massive production stylesheets in under twenty mil...
+• Traditional PostCSS toolchains parse CSS by allocating thousands of JavaScript objects on ...
+• Tailwind's new Rust Oxide engine pairs with Lightning CSS, scanning source code with SIMD ...
+• Parsing speeds now saturate hardware memory bandwidth, delivering instantaneous rebuilds a...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on Tailwind v4: Parsing CSS at Memory Speed?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
