@@ -1,129 +1,246 @@
 {
-  "title": "Tailwind v4: Parsing CSS at Memory Speed",
-  "aspectRatio": "9:16",
-  "theme": "titanium-minimal",
+  "title": "How Discord Migrated Trillions of Messages from Cassandra to ScyllaDB",
+  "aspectRatio": "16:9",
+  "theme": "incident-amber",
   "bgm": true,
   "engine": "kokoro",
   "voice": "am_adam",
+  "comment": "\ud83d\udcac Have you ever dealt with JVM Garbage Collection latency spikes or Cassandra compaction storms at scale? Would you choose ScyllaDB for write-heavy workloads?\n\nLet's discuss in the comments below! \ud83d\udc47\n\n\ud83d\udd14 Subscribe for in-depth system design & database internals breakdowns!\n\ud83d\udc26 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)\n\ud83d\udcbb Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)",
   "scenes": [
     {
       "id": "scene_1",
       "type": "TitleCard",
-      "narration": "How does Tailwind CSS version 4 compile massive production stylesheets in under twenty milliseconds? The secret is low-level memory engineering.",
+      "narration": "In 2022, Discord faced an existential database crisis: their Apache Cassandra cluster was holding trillions of messages, but latency spikes and JVM garbage collection were threatening the entire platform. Here is the engineering story of how they migrated to ScyllaDB with zero downtime.",
       "props": {
-        "title": "Tailwind v4 Memory Speed",
-        "subtitle": "How Rust Oxide & Lightning CSS Parse at Memory Bus Limits",
-        "badge": "COMPILER INTERNALS",
+        "title": "How Discord Scaled Trillions of Messages",
+        "subtitle": "The Architecture Behind Migrating Cassandra to ScyllaDB",
+        "badge": "SYSTEM DESIGN CASE STUDY",
         "tags": [
-          "TailwindCSS",
-          "Rust",
-          "Compilers",
-          "Performance"
+          "Discord",
+          "ScyllaDB",
+          "Cassandra",
+          "SystemDesign",
+          "DatabaseArchitecture"
         ]
       },
       "audioFile": "audio/scene_1.mp3",
-      "durationSec": 9.38,
-      "durationInFrames": 281,
+      "durationSec": 18.98,
+      "durationInFrames": 569,
       "words": [
         {
-          "word": "How",
+          "word": "In",
           "start": 0.05,
-          "end": 0.266
+          "end": 0.202
         },
         {
-          "word": "does",
-          "start": 0.266,
-          "end": 0.553
+          "word": "2022,",
+          "start": 0.202,
+          "end": 0.581
         },
         {
-          "word": "Tailwind",
-          "start": 0.553,
-          "end": 1.128
+          "word": "Discord",
+          "start": 0.581,
+          "end": 1.112
         },
         {
-          "word": "CSS",
-          "start": 1.128,
-          "end": 1.343
+          "word": "faced",
+          "start": 1.112,
+          "end": 1.491
         },
         {
-          "word": "version",
-          "start": 1.343,
-          "end": 1.846
+          "word": "an",
+          "start": 1.491,
+          "end": 1.643
         },
         {
-          "word": "4",
-          "start": 1.846,
-          "end": 1.918
+          "word": "existential",
+          "start": 1.643,
+          "end": 2.477
         },
         {
-          "word": "compile",
-          "start": 1.918,
-          "end": 2.421
+          "word": "database",
+          "start": 2.477,
+          "end": 3.084
         },
         {
-          "word": "massive",
-          "start": 2.421,
-          "end": 2.924
+          "word": "crisis:",
+          "start": 3.084,
+          "end": 3.615
         },
         {
-          "word": "production",
-          "start": 2.924,
-          "end": 3.643
+          "word": "their",
+          "start": 3.615,
+          "end": 3.994
         },
         {
-          "word": "stylesheets",
-          "start": 3.643,
-          "end": 4.433
+          "word": "Apache",
+          "start": 3.994,
+          "end": 4.449
         },
         {
-          "word": "in",
-          "start": 4.433,
-          "end": 4.577
+          "word": "Cassandra",
+          "start": 4.449,
+          "end": 5.131
         },
         {
-          "word": "under",
-          "start": 4.577,
-          "end": 4.936
+          "word": "cluster",
+          "start": 5.131,
+          "end": 5.662
         },
         {
-          "word": "twenty",
-          "start": 4.936,
-          "end": 5.367
+          "word": "was",
+          "start": 5.662,
+          "end": 5.89
         },
         {
-          "word": "milliseconds?",
-          "start": 5.367,
-          "end": 6.301
+          "word": "holding",
+          "start": 5.89,
+          "end": 6.421
         },
         {
-          "word": "The",
-          "start": 6.301,
-          "end": 6.517
+          "word": "trillions",
+          "start": 6.421,
+          "end": 7.103
         },
         {
-          "word": "secret",
-          "start": 6.517,
-          "end": 6.948
+          "word": "of",
+          "start": 7.103,
+          "end": 7.255
+        },
+        {
+          "word": "messages,",
+          "start": 7.255,
+          "end": 7.938
+        },
+        {
+          "word": "but",
+          "start": 7.938,
+          "end": 8.165
+        },
+        {
+          "word": "latency",
+          "start": 8.165,
+          "end": 8.696
+        },
+        {
+          "word": "spikes",
+          "start": 8.696,
+          "end": 9.151
+        },
+        {
+          "word": "and",
+          "start": 9.151,
+          "end": 9.379
+        },
+        {
+          "word": "JVM",
+          "start": 9.379,
+          "end": 9.606
+        },
+        {
+          "word": "garbage",
+          "start": 9.606,
+          "end": 10.137
+        },
+        {
+          "word": "collection",
+          "start": 10.137,
+          "end": 10.895
+        },
+        {
+          "word": "were",
+          "start": 10.895,
+          "end": 11.199
+        },
+        {
+          "word": "threatening",
+          "start": 11.199,
+          "end": 12.033
+        },
+        {
+          "word": "the",
+          "start": 12.033,
+          "end": 12.261
+        },
+        {
+          "word": "entire",
+          "start": 12.261,
+          "end": 12.716
+        },
+        {
+          "word": "platform.",
+          "start": 12.716,
+          "end": 13.398
+        },
+        {
+          "word": "Here",
+          "start": 13.398,
+          "end": 13.702
         },
         {
           "word": "is",
-          "start": 6.948,
-          "end": 7.091
+          "start": 13.702,
+          "end": 13.853
         },
         {
-          "word": "low-level",
-          "start": 7.091,
-          "end": 7.738
+          "word": "the",
+          "start": 13.853,
+          "end": 14.081
         },
         {
-          "word": "memory",
-          "start": 7.738,
-          "end": 8.169
+          "word": "engineering",
+          "start": 14.081,
+          "end": 14.915
         },
         {
-          "word": "engineering.",
-          "start": 8.169,
-          "end": 9.031
+          "word": "story",
+          "start": 14.915,
+          "end": 15.294
+        },
+        {
+          "word": "of",
+          "start": 15.294,
+          "end": 15.446
+        },
+        {
+          "word": "how",
+          "start": 15.446,
+          "end": 15.673
+        },
+        {
+          "word": "they",
+          "start": 15.673,
+          "end": 15.977
+        },
+        {
+          "word": "migrated",
+          "start": 15.977,
+          "end": 16.584
+        },
+        {
+          "word": "to",
+          "start": 16.584,
+          "end": 16.735
+        },
+        {
+          "word": "ScyllaDB",
+          "start": 16.735,
+          "end": 17.342
+        },
+        {
+          "word": "with",
+          "start": 17.342,
+          "end": 17.645
+        },
+        {
+          "word": "zero",
+          "start": 17.645,
+          "end": 17.949
+        },
+        {
+          "word": "downtime.",
+          "start": 17.949,
+          "end": 18.631
         }
       ],
       "startFrame": 0
@@ -131,485 +248,1380 @@
     {
       "id": "scene_2",
       "type": "ComparisonCard",
-      "narration": "Traditional PostCSS toolchains parse CSS by allocating thousands of JavaScript objects on the heap, thrashing CPU caches and memory bandwidth.",
+      "narration": "Cassandra is built on Java. As Discord's data grew into petabytes, JVM garbage collection pauses caused stop-the-world stalls. When traffic spiked, read queues backed up and node disks were overwhelmed by compaction storms. ScyllaDB offered a drop-in C++ replacement running on the asynchronous Seastar framework, eliminating the JVM entirely.",
       "props": {
-        "title": "PostCSS vs Oxide Engine",
-        "leftTitle": "PostCSS (JavaScript)",
+        "title": "The Root Bottleneck: JVM vs Native C++",
+        "leftTitle": "Apache Cassandra (Java)",
         "leftPoints": [
-          "Allocates JS objects for every CSS token",
-          "Random pointer dereferences trash CPU cache",
-          "JavaScript regex engine bottlenecks parsing"
+          "JVM Stop-the-World GC pauses scan gigabytes of heap",
+          "Heavy thread pool contention on multi-core servers",
+          "Compaction storms choke NVMe disk read/write throughput",
+          "Unpredictable P99 read latency spikes reaching several seconds"
         ],
-        "rightTitle": "Oxide Engine (Rust)",
+        "rightTitle": "ScyllaDB (C++ Seastar)",
         "rightPoints": [
-          "Zero-allocation SIMD string scanning",
-          "Arena allocation keeps AST in L1/L2 cache",
-          "Linear memory bandwidth saturation"
+          "Native C++ with zero runtime garbage collection",
+          "Thread-per-core shared-nothing asynchronous architecture",
+          "Direct Linux kernel asynchronous I/O bypassing OS page cache",
+          "Guaranteed sub-15ms P99 read latency under peak load"
         ]
       },
       "audioFile": "audio/scene_2.mp3",
-      "durationSec": 10.09,
-      "durationInFrames": 303,
+      "durationSec": 22.2,
+      "durationInFrames": 666,
       "words": [
         {
-          "word": "Traditional",
+          "word": "Cassandra",
           "start": 0.05,
-          "end": 0.916
+          "end": 0.715
         },
         {
-          "word": "PostCSS",
-          "start": 0.916,
-          "end": 1.467
+          "word": "is",
+          "start": 0.715,
+          "end": 0.863
         },
         {
-          "word": "toolchains",
-          "start": 1.467,
-          "end": 2.255
-        },
-        {
-          "word": "parse",
-          "start": 2.255,
-          "end": 2.649
-        },
-        {
-          "word": "CSS",
-          "start": 2.649,
-          "end": 2.885
-        },
-        {
-          "word": "by",
-          "start": 2.885,
-          "end": 3.042
-        },
-        {
-          "word": "allocating",
-          "start": 3.042,
-          "end": 3.83
-        },
-        {
-          "word": "thousands",
-          "start": 3.83,
-          "end": 4.538
-        },
-        {
-          "word": "of",
-          "start": 4.538,
-          "end": 4.696
-        },
-        {
-          "word": "JavaScript",
-          "start": 4.696,
-          "end": 5.483
-        },
-        {
-          "word": "objects",
-          "start": 5.483,
-          "end": 6.034
+          "word": "built",
+          "start": 0.863,
+          "end": 1.233
         },
         {
           "word": "on",
-          "start": 6.034,
-          "end": 6.192
+          "start": 1.233,
+          "end": 1.38
         },
         {
-          "word": "the",
-          "start": 6.192,
-          "end": 6.428
+          "word": "Java.",
+          "start": 1.38,
+          "end": 1.75
         },
         {
-          "word": "heap,",
-          "start": 6.428,
-          "end": 6.822
+          "word": "As",
+          "start": 1.75,
+          "end": 1.898
         },
         {
-          "word": "thrashing",
-          "start": 6.822,
-          "end": 7.531
+          "word": "Discord's",
+          "start": 1.898,
+          "end": 2.563
         },
         {
-          "word": "CPU",
-          "start": 7.531,
-          "end": 7.767
+          "word": "data",
+          "start": 2.563,
+          "end": 2.858
         },
         {
-          "word": "caches",
-          "start": 7.767,
-          "end": 8.239
+          "word": "grew",
+          "start": 2.858,
+          "end": 3.154
+        },
+        {
+          "word": "into",
+          "start": 3.154,
+          "end": 3.45
+        },
+        {
+          "word": "petabytes,",
+          "start": 3.45,
+          "end": 4.189
+        },
+        {
+          "word": "JVM",
+          "start": 4.189,
+          "end": 4.411
+        },
+        {
+          "word": "garbage",
+          "start": 4.411,
+          "end": 4.928
+        },
+        {
+          "word": "collection",
+          "start": 4.928,
+          "end": 5.667
+        },
+        {
+          "word": "pauses",
+          "start": 5.667,
+          "end": 6.11
+        },
+        {
+          "word": "caused",
+          "start": 6.11,
+          "end": 6.554
+        },
+        {
+          "word": "stop-the-world",
+          "start": 6.554,
+          "end": 7.589
+        },
+        {
+          "word": "stalls.",
+          "start": 7.589,
+          "end": 8.106
+        },
+        {
+          "word": "When",
+          "start": 8.106,
+          "end": 8.402
+        },
+        {
+          "word": "traffic",
+          "start": 8.402,
+          "end": 8.919
+        },
+        {
+          "word": "spiked,",
+          "start": 8.919,
+          "end": 9.436
+        },
+        {
+          "word": "read",
+          "start": 9.436,
+          "end": 9.732
+        },
+        {
+          "word": "queues",
+          "start": 9.732,
+          "end": 10.175
+        },
+        {
+          "word": "backed",
+          "start": 10.175,
+          "end": 10.619
+        },
+        {
+          "word": "up",
+          "start": 10.619,
+          "end": 10.767
         },
         {
           "word": "and",
-          "start": 8.239,
-          "end": 8.475
+          "start": 10.767,
+          "end": 10.988
         },
         {
-          "word": "memory",
-          "start": 8.475,
-          "end": 8.948
+          "word": "node",
+          "start": 10.988,
+          "end": 11.284
         },
         {
-          "word": "bandwidth.",
-          "start": 8.948,
-          "end": 9.735
+          "word": "disks",
+          "start": 11.284,
+          "end": 11.653
+        },
+        {
+          "word": "were",
+          "start": 11.653,
+          "end": 11.949
+        },
+        {
+          "word": "overwhelmed",
+          "start": 11.949,
+          "end": 12.762
+        },
+        {
+          "word": "by",
+          "start": 12.762,
+          "end": 12.91
+        },
+        {
+          "word": "compaction",
+          "start": 12.91,
+          "end": 13.649
+        },
+        {
+          "word": "storms.",
+          "start": 13.649,
+          "end": 14.166
+        },
+        {
+          "word": "ScyllaDB",
+          "start": 14.166,
+          "end": 14.758
+        },
+        {
+          "word": "offered",
+          "start": 14.758,
+          "end": 15.275
+        },
+        {
+          "word": "a",
+          "start": 15.275,
+          "end": 15.349
+        },
+        {
+          "word": "drop-in",
+          "start": 15.349,
+          "end": 15.866
+        },
+        {
+          "word": "C++",
+          "start": 15.866,
+          "end": 16.088
+        },
+        {
+          "word": "replacement",
+          "start": 16.088,
+          "end": 16.901
+        },
+        {
+          "word": "running",
+          "start": 16.901,
+          "end": 17.418
+        },
+        {
+          "word": "on",
+          "start": 17.418,
+          "end": 17.566
+        },
+        {
+          "word": "the",
+          "start": 17.566,
+          "end": 17.788
+        },
+        {
+          "word": "asynchronous",
+          "start": 17.788,
+          "end": 18.675
+        },
+        {
+          "word": "Seastar",
+          "start": 18.675,
+          "end": 19.192
+        },
+        {
+          "word": "framework,",
+          "start": 19.192,
+          "end": 19.931
+        },
+        {
+          "word": "eliminating",
+          "start": 19.931,
+          "end": 20.744
+        },
+        {
+          "word": "the",
+          "start": 20.744,
+          "end": 20.966
+        },
+        {
+          "word": "JVM",
+          "start": 20.966,
+          "end": 21.188
+        },
+        {
+          "word": "entirely.",
+          "start": 21.188,
+          "end": 21.853
         }
       ],
-      "startFrame": 281
+      "startFrame": 569
     },
     {
       "id": "scene_3",
       "type": "ArchitectureFlow",
-      "narration": "Tailwind's new Rust Oxide engine pairs with Lightning CSS, scanning source code with SIMD instructions and allocating syntax trees into contiguous memory arenas.",
+      "narration": "The secret behind ScyllaDB's speed is the Seastar engine. Instead of sharing a global memory pool with mutex locks, each CPU core runs an isolated shared-nothing thread. ScyllaDB even includes a custom user-space I/O scheduler that dynamically throttles background compactions whenever user traffic surges, preventing disk starvation.",
       "props": {
-        "title": "Memory-Speed CSS Pipeline",
+        "title": "Seastar Shared-Nothing Thread Architecture",
         "activeStepIndex": 1,
         "steps": [
           {
-            "title": "SIMD Tokenizer",
-            "desc": "Scans classnames across 16 bytes per CPU cycle"
+            "title": "Hardware Pinning",
+            "desc": "1 thread bound 1:1 to each physical CPU core"
           },
           {
-            "title": "Arena Allocator",
-            "desc": "Bumps memory pointers without heap overhead"
+            "title": "Shared-Nothing Memory",
+            "desc": "Each core owns an isolated memory arena without locks"
           },
           {
-            "title": "Lightning CSS AST",
-            "desc": "Transforms rules in compact contiguous buffer"
+            "title": "User-Space I/O Scheduler",
+            "desc": "Prioritizes live user queries over background compactions"
           },
           {
-            "title": "Zero-Copy Output",
-            "desc": "Streams final CSS directly into dev server"
+            "title": "Kernel Bypass AIO",
+            "desc": "Direct DMA transfers to NVMe drives via io_uring/libaio"
           }
         ]
       },
       "audioFile": "audio/scene_3.mp3",
-      "durationSec": 10.66,
-      "durationInFrames": 320,
+      "durationSec": 21.43,
+      "durationInFrames": 643,
       "words": [
         {
-          "word": "Tailwind's",
+          "word": "The",
           "start": 0.05,
-          "end": 0.788
+          "end": 0.269
         },
         {
-          "word": "new",
-          "start": 0.788,
-          "end": 1.01
+          "word": "secret",
+          "start": 0.269,
+          "end": 0.707
         },
         {
-          "word": "Rust",
-          "start": 1.01,
-          "end": 1.305
+          "word": "behind",
+          "start": 0.707,
+          "end": 1.146
         },
         {
-          "word": "Oxide",
-          "start": 1.305,
-          "end": 1.674
+          "word": "ScyllaDB's",
+          "start": 1.146,
+          "end": 1.876
         },
         {
-          "word": "engine",
-          "start": 1.674,
-          "end": 2.117
+          "word": "speed",
+          "start": 1.876,
+          "end": 2.241
         },
         {
-          "word": "pairs",
-          "start": 2.117,
-          "end": 2.486
+          "word": "is",
+          "start": 2.241,
+          "end": 2.387
         },
         {
-          "word": "with",
-          "start": 2.486,
-          "end": 2.781
+          "word": "the",
+          "start": 2.387,
+          "end": 2.606
         },
         {
-          "word": "Lightning",
-          "start": 2.781,
-          "end": 3.446
+          "word": "Seastar",
+          "start": 2.606,
+          "end": 3.118
         },
         {
-          "word": "CSS,",
-          "start": 3.446,
-          "end": 3.741
+          "word": "engine.",
+          "start": 3.118,
+          "end": 3.629
         },
         {
-          "word": "scanning",
-          "start": 3.741,
-          "end": 4.332
+          "word": "Instead",
+          "start": 3.629,
+          "end": 4.14
         },
         {
-          "word": "source",
-          "start": 4.332,
-          "end": 4.775
+          "word": "of",
+          "start": 4.14,
+          "end": 4.286
         },
         {
-          "word": "code",
-          "start": 4.775,
-          "end": 5.07
+          "word": "sharing",
+          "start": 4.286,
+          "end": 4.797
         },
         {
-          "word": "with",
-          "start": 5.07,
-          "end": 5.365
+          "word": "a",
+          "start": 4.797,
+          "end": 4.87
         },
         {
-          "word": "SIMD",
-          "start": 5.365,
-          "end": 5.661
-        },
-        {
-          "word": "instructions",
-          "start": 5.661,
-          "end": 6.546
-        },
-        {
-          "word": "and",
-          "start": 6.546,
-          "end": 6.768
-        },
-        {
-          "word": "allocating",
-          "start": 6.768,
-          "end": 7.506
-        },
-        {
-          "word": "syntax",
-          "start": 7.506,
-          "end": 7.949
-        },
-        {
-          "word": "trees",
-          "start": 7.949,
-          "end": 8.318
-        },
-        {
-          "word": "into",
-          "start": 8.318,
-          "end": 8.613
-        },
-        {
-          "word": "contiguous",
-          "start": 8.613,
-          "end": 9.352
+          "word": "global",
+          "start": 4.87,
+          "end": 5.309
         },
         {
           "word": "memory",
-          "start": 9.352,
-          "end": 9.795
+          "start": 5.309,
+          "end": 5.747
         },
         {
-          "word": "arenas.",
-          "start": 9.795,
-          "end": 10.311
+          "word": "pool",
+          "start": 5.747,
+          "end": 6.039
+        },
+        {
+          "word": "with",
+          "start": 6.039,
+          "end": 6.331
+        },
+        {
+          "word": "mutex",
+          "start": 6.331,
+          "end": 6.696
+        },
+        {
+          "word": "locks,",
+          "start": 6.696,
+          "end": 7.135
+        },
+        {
+          "word": "each",
+          "start": 7.135,
+          "end": 7.427
+        },
+        {
+          "word": "CPU",
+          "start": 7.427,
+          "end": 7.646
+        },
+        {
+          "word": "core",
+          "start": 7.646,
+          "end": 7.938
+        },
+        {
+          "word": "runs",
+          "start": 7.938,
+          "end": 8.23
+        },
+        {
+          "word": "an",
+          "start": 8.23,
+          "end": 8.376
+        },
+        {
+          "word": "isolated",
+          "start": 8.376,
+          "end": 8.961
+        },
+        {
+          "word": "shared-nothing",
+          "start": 8.961,
+          "end": 9.983
+        },
+        {
+          "word": "thread.",
+          "start": 9.983,
+          "end": 10.494
+        },
+        {
+          "word": "ScyllaDB",
+          "start": 10.494,
+          "end": 11.079
+        },
+        {
+          "word": "even",
+          "start": 11.079,
+          "end": 11.371
+        },
+        {
+          "word": "includes",
+          "start": 11.371,
+          "end": 11.955
+        },
+        {
+          "word": "a",
+          "start": 11.955,
+          "end": 12.028
+        },
+        {
+          "word": "custom",
+          "start": 12.028,
+          "end": 12.466
+        },
+        {
+          "word": "user-space",
+          "start": 12.466,
+          "end": 13.197
+        },
+        {
+          "word": "I/O",
+          "start": 13.197,
+          "end": 13.416
+        },
+        {
+          "word": "scheduler",
+          "start": 13.416,
+          "end": 14.073
+        },
+        {
+          "word": "that",
+          "start": 14.073,
+          "end": 14.365
+        },
+        {
+          "word": "dynamically",
+          "start": 14.365,
+          "end": 15.169
+        },
+        {
+          "word": "throttles",
+          "start": 15.169,
+          "end": 15.826
+        },
+        {
+          "word": "background",
+          "start": 15.826,
+          "end": 16.556
+        },
+        {
+          "word": "compactions",
+          "start": 16.556,
+          "end": 17.36
+        },
+        {
+          "word": "whenever",
+          "start": 17.36,
+          "end": 17.944
+        },
+        {
+          "word": "user",
+          "start": 17.944,
+          "end": 18.236
+        },
+        {
+          "word": "traffic",
+          "start": 18.236,
+          "end": 18.747
+        },
+        {
+          "word": "surges,",
+          "start": 18.747,
+          "end": 19.259
+        },
+        {
+          "word": "preventing",
+          "start": 19.259,
+          "end": 19.989
+        },
+        {
+          "word": "disk",
+          "start": 19.989,
+          "end": 20.281
+        },
+        {
+          "word": "starvation.",
+          "start": 20.281,
+          "end": 21.085
         }
       ],
-      "startFrame": 584
+      "startFrame": 1235
     },
     {
       "id": "scene_4",
-      "type": "SummaryList",
-      "narration": "Parsing speeds now saturate hardware memory bandwidth, delivering instantaneous rebuilds and cutting memory usage in half.",
+      "type": "CodeExplainer",
+      "narration": "Discord models messages using a compound partition key: channel ID combined with a ten-day time bucket, with message ID as the clustering key. Bucketing ensures partitions never grow beyond a few megabytes, preventing massive gaming communities from blowing up single database nodes.",
       "props": {
-        "title": "The Memory Advantage",
-        "items": [
-          "10x to 100x faster than traditional PostCSS pipelines",
-          "50% reduction in peak RAM memory consumption",
-          "Instant sub-10ms hot reload feedback while coding",
-          "Zero-config design tokens via native @theme directives"
+        "language": "sql",
+        "filename": "discord_messages_schema.cql",
+        "code": "-- Discord's Cassandra & ScyllaDB Wide-Column Schema\nCREATE TABLE messages (\n    channel_id bigint,\n    bucket int,\n    message_id bigint,\n    author_id bigint,\n    content text,\n    PRIMARY KEY ((channel_id, bucket), message_id)\n) WITH CLUSTERING ORDER BY (message_id DESC);\n\n-- Partition Key: (channel_id, bucket)\n-- Clustering Key: message_id (chronological order)\n-- Bucketing prevents hot channels from exceeding partition limits!",
+        "highlightLines": [
+          7,
+          8,
+          10
+        ],
+        "lineNotes": [
+          {
+            "line": 7,
+            "note": "Compound partition key distributes channel traffic"
+          },
+          {
+            "line": 8,
+            "note": "Clustering key orders messages chronologically"
+          },
+          {
+            "line": 10,
+            "note": "Bucketing caps partition size at 10 days"
+          }
         ]
       },
       "audioFile": "audio/scene_4.mp3",
-      "durationSec": 7.74,
-      "durationInFrames": 232,
+      "durationSec": 17.64,
+      "durationInFrames": 529,
       "words": [
         {
-          "word": "Parsing",
+          "word": "Discord",
           "start": 0.05,
-          "end": 0.53
+          "end": 0.549
         },
         {
-          "word": "speeds",
-          "start": 0.53,
-          "end": 0.942
+          "word": "models",
+          "start": 0.549,
+          "end": 0.976
         },
         {
-          "word": "now",
-          "start": 0.942,
-          "end": 1.147
+          "word": "messages",
+          "start": 0.976,
+          "end": 1.546
         },
         {
-          "word": "saturate",
-          "start": 1.147,
-          "end": 1.696
+          "word": "using",
+          "start": 1.546,
+          "end": 1.902
         },
         {
-          "word": "hardware",
-          "start": 1.696,
-          "end": 2.245
+          "word": "a",
+          "start": 1.902,
+          "end": 1.973
         },
         {
-          "word": "memory",
-          "start": 2.245,
-          "end": 2.656
+          "word": "compound",
+          "start": 1.973,
+          "end": 2.543
         },
         {
-          "word": "bandwidth,",
-          "start": 2.656,
-          "end": 3.342
+          "word": "partition",
+          "start": 2.543,
+          "end": 3.184
         },
         {
-          "word": "delivering",
-          "start": 3.342,
-          "end": 4.028
+          "word": "key:",
+          "start": 3.184,
+          "end": 3.469
         },
         {
-          "word": "instantaneous",
-          "start": 4.028,
-          "end": 4.92
+          "word": "channel",
+          "start": 3.469,
+          "end": 3.968
         },
         {
-          "word": "rebuilds",
-          "start": 4.92,
-          "end": 5.468
+          "word": "ID",
+          "start": 3.968,
+          "end": 4.11
         },
         {
-          "word": "and",
-          "start": 5.468,
-          "end": 5.674
+          "word": "combined",
+          "start": 4.11,
+          "end": 4.68
         },
         {
-          "word": "cutting",
-          "start": 5.674,
-          "end": 6.154
+          "word": "with",
+          "start": 4.68,
+          "end": 4.965
         },
         {
-          "word": "memory",
-          "start": 6.154,
-          "end": 6.566
+          "word": "a",
+          "start": 4.965,
+          "end": 5.036
         },
         {
-          "word": "usage",
-          "start": 6.566,
-          "end": 6.909
+          "word": "ten-day",
+          "start": 5.036,
+          "end": 5.535
         },
         {
-          "word": "in",
-          "start": 6.909,
-          "end": 7.046
+          "word": "time",
+          "start": 5.535,
+          "end": 5.82
         },
         {
-          "word": "half.",
-          "start": 7.046,
-          "end": 7.389
+          "word": "bucket,",
+          "start": 5.82,
+          "end": 6.318
+        },
+        {
+          "word": "with",
+          "start": 6.318,
+          "end": 6.603
+        },
+        {
+          "word": "message",
+          "start": 6.603,
+          "end": 7.102
+        },
+        {
+          "word": "ID",
+          "start": 7.102,
+          "end": 7.244
+        },
+        {
+          "word": "as",
+          "start": 7.244,
+          "end": 7.387
+        },
+        {
+          "word": "the",
+          "start": 7.387,
+          "end": 7.6
+        },
+        {
+          "word": "clustering",
+          "start": 7.6,
+          "end": 8.313
+        },
+        {
+          "word": "key.",
+          "start": 8.313,
+          "end": 8.597
+        },
+        {
+          "word": "Bucketing",
+          "start": 8.597,
+          "end": 9.238
+        },
+        {
+          "word": "ensures",
+          "start": 9.238,
+          "end": 9.737
+        },
+        {
+          "word": "partitions",
+          "start": 9.737,
+          "end": 10.449
+        },
+        {
+          "word": "never",
+          "start": 10.449,
+          "end": 10.806
+        },
+        {
+          "word": "grow",
+          "start": 10.806,
+          "end": 11.09
+        },
+        {
+          "word": "beyond",
+          "start": 11.09,
+          "end": 11.518
+        },
+        {
+          "word": "a",
+          "start": 11.518,
+          "end": 11.589
+        },
+        {
+          "word": "few",
+          "start": 11.589,
+          "end": 11.803
+        },
+        {
+          "word": "megabytes,",
+          "start": 11.803,
+          "end": 12.515
+        },
+        {
+          "word": "preventing",
+          "start": 12.515,
+          "end": 13.227
+        },
+        {
+          "word": "massive",
+          "start": 13.227,
+          "end": 13.726
+        },
+        {
+          "word": "gaming",
+          "start": 13.726,
+          "end": 14.153
+        },
+        {
+          "word": "communities",
+          "start": 14.153,
+          "end": 14.937
+        },
+        {
+          "word": "from",
+          "start": 14.937,
+          "end": 15.222
+        },
+        {
+          "word": "blowing",
+          "start": 15.222,
+          "end": 15.72
+        },
+        {
+          "word": "up",
+          "start": 15.72,
+          "end": 15.863
+        },
+        {
+          "word": "single",
+          "start": 15.863,
+          "end": 16.29
+        },
+        {
+          "word": "database",
+          "start": 16.29,
+          "end": 16.86
+        },
+        {
+          "word": "nodes.",
+          "start": 16.86,
+          "end": 17.287
         }
       ],
-      "startFrame": 904
+      "startFrame": 1878
     },
     {
       "id": "scene_5",
-      "type": "OutroCard",
-      "narration": "Drop a like, subscribe for daily compiler and frontend deep dives, and follow me on Twitter at mashukjim.",
+      "type": "ArchitectureFlow",
+      "narration": "To migrate trillions of live messages without dropping a single chat, Discord deployed a custom Rust routing proxy. First, they dual-wrote incoming messages to both Cassandra and ScyllaDB. Next, background workers backfilled historical records. Finally, after validating read consistency in shadow mode, they flipped read traffic to ScyllaDB with zero downtime.",
       "props": {
-        "title": "Master Compiler Engineering",
-        "subtitle": "Daily Frontend & Compiler Deep Dives",
+        "title": "Zero-Downtime Live Migration Strategy",
+        "activeStepIndex": 2,
+        "steps": [
+          {
+            "title": "Dual-Write Gateway",
+            "desc": "Rust service writes new messages to both databases"
+          },
+          {
+            "title": "Background Backfill",
+            "desc": "Migrates historical petabytes without impacting live traffic"
+          },
+          {
+            "title": "Read Verification",
+            "desc": "Compares read responses in shadow mode to detect divergence"
+          },
+          {
+            "title": "Clean Cutover",
+            "desc": "Switches 100% of read traffic to ScyllaDB and decommissions Cassandra"
+          }
+        ]
+      },
+      "audioFile": "audio/scene_5.mp3",
+      "durationSec": 22.22,
+      "durationInFrames": 667,
+      "words": [
+        {
+          "word": "To",
+          "start": 0.05,
+          "end": 0.19
+        },
+        {
+          "word": "migrate",
+          "start": 0.19,
+          "end": 0.682
+        },
+        {
+          "word": "trillions",
+          "start": 0.682,
+          "end": 1.313
+        },
+        {
+          "word": "of",
+          "start": 1.313,
+          "end": 1.453
+        },
+        {
+          "word": "live",
+          "start": 1.453,
+          "end": 1.734
+        },
+        {
+          "word": "messages",
+          "start": 1.734,
+          "end": 2.296
+        },
+        {
+          "word": "without",
+          "start": 2.296,
+          "end": 2.787
+        },
+        {
+          "word": "dropping",
+          "start": 2.787,
+          "end": 3.348
+        },
+        {
+          "word": "a",
+          "start": 3.348,
+          "end": 3.418
+        },
+        {
+          "word": "single",
+          "start": 3.418,
+          "end": 3.839
+        },
+        {
+          "word": "chat,",
+          "start": 3.839,
+          "end": 4.19
+        },
+        {
+          "word": "Discord",
+          "start": 4.19,
+          "end": 4.681
+        },
+        {
+          "word": "deployed",
+          "start": 4.681,
+          "end": 5.243
+        },
+        {
+          "word": "a",
+          "start": 5.243,
+          "end": 5.313
+        },
+        {
+          "word": "custom",
+          "start": 5.313,
+          "end": 5.734
+        },
+        {
+          "word": "Rust",
+          "start": 5.734,
+          "end": 6.015
+        },
+        {
+          "word": "routing",
+          "start": 6.015,
+          "end": 6.506
+        },
+        {
+          "word": "proxy.",
+          "start": 6.506,
+          "end": 6.927
+        },
+        {
+          "word": "First,",
+          "start": 6.927,
+          "end": 7.348
+        },
+        {
+          "word": "they",
+          "start": 7.348,
+          "end": 7.629
+        },
+        {
+          "word": "dual-wrote",
+          "start": 7.629,
+          "end": 8.33
+        },
+        {
+          "word": "incoming",
+          "start": 8.33,
+          "end": 8.892
+        },
+        {
+          "word": "messages",
+          "start": 8.892,
+          "end": 9.453
+        },
+        {
+          "word": "to",
+          "start": 9.453,
+          "end": 9.594
+        },
+        {
+          "word": "both",
+          "start": 9.594,
+          "end": 9.874
+        },
+        {
+          "word": "Cassandra",
+          "start": 9.874,
+          "end": 10.506
+        },
+        {
+          "word": "and",
+          "start": 10.506,
+          "end": 10.716
+        },
+        {
+          "word": "ScyllaDB.",
+          "start": 10.716,
+          "end": 11.348
+        },
+        {
+          "word": "Next,",
+          "start": 11.348,
+          "end": 11.699
+        },
+        {
+          "word": "background",
+          "start": 11.699,
+          "end": 12.401
+        },
+        {
+          "word": "workers",
+          "start": 12.401,
+          "end": 12.892
+        },
+        {
+          "word": "backfilled",
+          "start": 12.892,
+          "end": 13.594
+        },
+        {
+          "word": "historical",
+          "start": 13.594,
+          "end": 14.295
+        },
+        {
+          "word": "records.",
+          "start": 14.295,
+          "end": 14.857
+        },
+        {
+          "word": "Finally,",
+          "start": 14.857,
+          "end": 15.418
+        },
+        {
+          "word": "after",
+          "start": 15.418,
+          "end": 15.769
+        },
+        {
+          "word": "validating",
+          "start": 15.769,
+          "end": 16.471
+        },
+        {
+          "word": "read",
+          "start": 16.471,
+          "end": 16.751
+        },
+        {
+          "word": "consistency",
+          "start": 16.751,
+          "end": 17.523
+        },
+        {
+          "word": "in",
+          "start": 17.523,
+          "end": 17.664
+        },
+        {
+          "word": "shadow",
+          "start": 17.664,
+          "end": 18.085
+        },
+        {
+          "word": "mode,",
+          "start": 18.085,
+          "end": 18.435
+        },
+        {
+          "word": "they",
+          "start": 18.435,
+          "end": 18.716
+        },
+        {
+          "word": "flipped",
+          "start": 18.716,
+          "end": 19.207
+        },
+        {
+          "word": "read",
+          "start": 19.207,
+          "end": 19.488
+        },
+        {
+          "word": "traffic",
+          "start": 19.488,
+          "end": 19.979
+        },
+        {
+          "word": "to",
+          "start": 19.979,
+          "end": 20.12
+        },
+        {
+          "word": "ScyllaDB",
+          "start": 20.12,
+          "end": 20.681
+        },
+        {
+          "word": "with",
+          "start": 20.681,
+          "end": 20.962
+        },
+        {
+          "word": "zero",
+          "start": 20.962,
+          "end": 21.242
+        },
+        {
+          "word": "downtime.",
+          "start": 21.242,
+          "end": 21.874
+        }
+      ],
+      "startFrame": 2407
+    },
+    {
+      "id": "scene_6",
+      "type": "SummaryList",
+      "narration": "The results were extraordinary. P99 read latency plummeted from multi-second spikes down to a rock-solid fifteen milliseconds. Discord shrank their cluster from one hundred seventy-seven Cassandra servers down to seventy-two ScyllaDB nodes, saving millions in infrastructure costs.",
+      "props": {
+        "title": "The Production Results & Architecture Wins",
+        "items": [
+          "P99 read latency plummeted from several seconds to a predictable 15ms",
+          "Cluster footprint reduced from 177 Cassandra nodes to 72 ScyllaDB nodes",
+          "Eliminated 100% of JVM garbage collection maintenance toil and alerts",
+          "Saved millions in cloud compute while handling 2x traffic growth"
+        ]
+      },
+      "audioFile": "audio/scene_6.mp3",
+      "durationSec": 17.94,
+      "durationInFrames": 538,
+      "words": [
+        {
+          "word": "The",
+          "start": 0.05,
+          "end": 0.265
+        },
+        {
+          "word": "results",
+          "start": 0.265,
+          "end": 0.766
+        },
+        {
+          "word": "were",
+          "start": 0.766,
+          "end": 1.052
+        },
+        {
+          "word": "extraordinary.",
+          "start": 1.052,
+          "end": 2.054
+        },
+        {
+          "word": "P99",
+          "start": 2.054,
+          "end": 2.269
+        },
+        {
+          "word": "read",
+          "start": 2.269,
+          "end": 2.555
+        },
+        {
+          "word": "latency",
+          "start": 2.555,
+          "end": 3.056
+        },
+        {
+          "word": "plummeted",
+          "start": 3.056,
+          "end": 3.7
+        },
+        {
+          "word": "from",
+          "start": 3.7,
+          "end": 3.987
+        },
+        {
+          "word": "multi-second",
+          "start": 3.987,
+          "end": 4.846
+        },
+        {
+          "word": "spikes",
+          "start": 4.846,
+          "end": 5.275
+        },
+        {
+          "word": "down",
+          "start": 5.275,
+          "end": 5.561
+        },
+        {
+          "word": "to",
+          "start": 5.561,
+          "end": 5.704
+        },
+        {
+          "word": "a",
+          "start": 5.704,
+          "end": 5.776
+        },
+        {
+          "word": "rock-solid",
+          "start": 5.776,
+          "end": 6.492
+        },
+        {
+          "word": "fifteen",
+          "start": 6.492,
+          "end": 6.993
+        },
+        {
+          "word": "milliseconds.",
+          "start": 6.993,
+          "end": 7.923
+        },
+        {
+          "word": "Discord",
+          "start": 7.923,
+          "end": 8.424
+        },
+        {
+          "word": "shrank",
+          "start": 8.424,
+          "end": 8.854
+        },
+        {
+          "word": "their",
+          "start": 8.854,
+          "end": 9.212
+        },
+        {
+          "word": "cluster",
+          "start": 9.212,
+          "end": 9.713
+        },
+        {
+          "word": "from",
+          "start": 9.713,
+          "end": 9.999
+        },
+        {
+          "word": "one",
+          "start": 9.999,
+          "end": 10.214
+        },
+        {
+          "word": "hundred",
+          "start": 10.214,
+          "end": 10.715
+        },
+        {
+          "word": "seventy-seven",
+          "start": 10.715,
+          "end": 11.645
+        },
+        {
+          "word": "Cassandra",
+          "start": 11.645,
+          "end": 12.289
+        },
+        {
+          "word": "servers",
+          "start": 12.289,
+          "end": 12.79
+        },
+        {
+          "word": "down",
+          "start": 12.79,
+          "end": 13.077
+        },
+        {
+          "word": "to",
+          "start": 13.077,
+          "end": 13.22
+        },
+        {
+          "word": "seventy-two",
+          "start": 13.22,
+          "end": 14.007
+        },
+        {
+          "word": "ScyllaDB",
+          "start": 14.007,
+          "end": 14.58
+        },
+        {
+          "word": "nodes,",
+          "start": 14.58,
+          "end": 15.009
+        },
+        {
+          "word": "saving",
+          "start": 15.009,
+          "end": 15.439
+        },
+        {
+          "word": "millions",
+          "start": 15.439,
+          "end": 16.011
+        },
+        {
+          "word": "in",
+          "start": 16.011,
+          "end": 16.154
+        },
+        {
+          "word": "infrastructure",
+          "start": 16.154,
+          "end": 17.157
+        },
+        {
+          "word": "costs.",
+          "start": 17.157,
+          "end": 17.586
+        }
+      ],
+      "startFrame": 3074
+    },
+    {
+      "id": "scene_7",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for full-length system design breakdowns, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master Distributed Systems",
+        "subtitle": "Subscribe for deep-dive system architecture & database internals",
         "twitterHandle": "@mashukjim",
         "youtubePrompt": "Like & Subscribe"
       },
-      "audioFile": "audio/scene_5.mp3",
-      "durationSec": 6.48,
-      "durationInFrames": 194,
+      "audioFile": "audio/scene_7.mp3",
+      "durationSec": 6.16,
+      "durationInFrames": 185,
       "words": [
         {
           "word": "Drop",
           "start": 0.05,
-          "end": 0.326
+          "end": 0.312
         },
         {
           "word": "a",
-          "start": 0.326,
-          "end": 0.395
+          "start": 0.312,
+          "end": 0.377
         },
         {
           "word": "like,",
-          "start": 0.395,
-          "end": 0.741
+          "start": 0.377,
+          "end": 0.705
         },
         {
           "word": "subscribe",
-          "start": 0.741,
-          "end": 1.363
+          "start": 0.705,
+          "end": 1.294
         },
         {
           "word": "for",
-          "start": 1.363,
-          "end": 1.57
+          "start": 1.294,
+          "end": 1.49
         },
         {
-          "word": "daily",
-          "start": 1.57,
-          "end": 1.915
+          "word": "full-length",
+          "start": 1.49,
+          "end": 2.21
         },
         {
-          "word": "compiler",
-          "start": 1.915,
-          "end": 2.468
+          "word": "system",
+          "start": 2.21,
+          "end": 2.603
         },
         {
-          "word": "and",
-          "start": 2.468,
-          "end": 2.675
+          "word": "design",
+          "start": 2.603,
+          "end": 2.995
         },
         {
-          "word": "frontend",
-          "start": 2.675,
-          "end": 3.228
-        },
-        {
-          "word": "deep",
-          "start": 3.228,
-          "end": 3.505
-        },
-        {
-          "word": "dives,",
-          "start": 3.505,
-          "end": 3.919
+          "word": "breakdowns,",
+          "start": 2.995,
+          "end": 3.715
         },
         {
           "word": "and",
-          "start": 3.919,
-          "end": 4.126
+          "start": 3.715,
+          "end": 3.912
         },
         {
           "word": "follow",
-          "start": 4.126,
-          "end": 4.541
+          "start": 3.912,
+          "end": 4.305
         },
         {
           "word": "me",
-          "start": 4.541,
-          "end": 4.679
+          "start": 4.305,
+          "end": 4.435
         },
         {
           "word": "on",
-          "start": 4.679,
-          "end": 4.817
+          "start": 4.435,
+          "end": 4.566
         },
         {
           "word": "Twitter",
-          "start": 4.817,
-          "end": 5.301
+          "start": 4.566,
+          "end": 5.025
         },
         {
           "word": "at",
-          "start": 5.301,
-          "end": 5.439
+          "start": 5.025,
+          "end": 5.155
         },
         {
           "word": "mashukjim.",
-          "start": 5.439,
-          "end": 6.13
+          "start": 5.155,
+          "end": 5.81
         }
       ],
-      "startFrame": 1136
+      "startFrame": 3612
     }
   ],
-  "totalDurationFrames": 1330,
-  "totalDurationSec": 44.33
+  "totalDurationFrames": 3797,
+  "totalDurationSec": 126.57
 }

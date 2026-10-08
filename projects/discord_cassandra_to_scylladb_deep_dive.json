@@ -1,0 +1,139 @@
+{
+  "title": "How Discord Migrated Trillions of Messages from Cassandra to ScyllaDB",
+  "aspectRatio": "16:9",
+  "theme": "incident-amber",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "comment": "💬 Have you ever dealt with JVM Garbage Collection latency spikes or Cassandra compaction storms at scale? Would you choose ScyllaDB for write-heavy workloads?\n\nLet's discuss in the comments below! 👇\n\n🔔 Subscribe for in-depth system design & database internals breakdowns!\n🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)\n💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "In 2022, Discord faced an existential database crisis: their Apache Cassandra cluster was holding trillions of messages, but latency spikes and JVM garbage collection were threatening the entire platform. Here is the engineering story of how they migrated to ScyllaDB with zero downtime.",
+      "props": {
+        "title": "How Discord Scaled Trillions of Messages",
+        "subtitle": "The Architecture Behind Migrating Cassandra to ScyllaDB",
+        "badge": "SYSTEM DESIGN CASE STUDY",
+        "tags": ["Discord", "ScyllaDB", "Cassandra", "SystemDesign", "DatabaseArchitecture"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "Cassandra is built on Java. As Discord's data grew into petabytes, JVM garbage collection pauses caused stop-the-world stalls. When traffic spiked, read queues backed up and node disks were overwhelmed by compaction storms. ScyllaDB offered a drop-in C++ replacement running on the asynchronous Seastar framework, eliminating the JVM entirely.",
+      "props": {
+        "title": "The Root Bottleneck: JVM vs Native C++",
+        "leftTitle": "Apache Cassandra (Java)",
+        "leftPoints": [
+          "JVM Stop-the-World GC pauses scan gigabytes of heap",
+          "Heavy thread pool contention on multi-core servers",
+          "Compaction storms choke NVMe disk read/write throughput",
+          "Unpredictable P99 read latency spikes reaching several seconds"
+        ],
+        "rightTitle": "ScyllaDB (C++ Seastar)",
+        "rightPoints": [
+          "Native C++ with zero runtime garbage collection",
+          "Thread-per-core shared-nothing asynchronous architecture",
+          "Direct Linux kernel asynchronous I/O bypassing OS page cache",
+          "Guaranteed sub-15ms P99 read latency under peak load"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "The secret behind ScyllaDB's speed is the Seastar engine. Instead of sharing a global memory pool with mutex locks, each CPU core runs an isolated shared-nothing thread. ScyllaDB even includes a custom user-space I/O scheduler that dynamically throttles background compactions whenever user traffic surges, preventing disk starvation.",
+      "props": {
+        "title": "Seastar Shared-Nothing Thread Architecture",
+        "activeStepIndex": 1,
+        "steps": [
+          {
+            "title": "Hardware Pinning",
+            "desc": "1 thread bound 1:1 to each physical CPU core"
+          },
+          {
+            "title": "Shared-Nothing Memory",
+            "desc": "Each core owns an isolated memory arena without locks"
+          },
+          {
+            "title": "User-Space I/O Scheduler",
+            "desc": "Prioritizes live user queries over background compactions"
+          },
+          {
+            "title": "Kernel Bypass AIO",
+            "desc": "Direct DMA transfers to NVMe drives via io_uring/libaio"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "CodeExplainer",
+      "narration": "Discord models messages using a compound partition key: channel ID combined with a ten-day time bucket, with message ID as the clustering key. Bucketing ensures partitions never grow beyond a few megabytes, preventing massive gaming communities from blowing up single database nodes.",
+      "props": {
+        "language": "sql",
+        "filename": "discord_messages_schema.cql",
+        "code": "-- Discord's Cassandra & ScyllaDB Wide-Column Schema\nCREATE TABLE messages (\n    channel_id bigint,\n    bucket int,\n    message_id bigint,\n    author_id bigint,\n    content text,\n    PRIMARY KEY ((channel_id, bucket), message_id)\n) WITH CLUSTERING ORDER BY (message_id DESC);\n\n-- Partition Key: (channel_id, bucket)\n-- Clustering Key: message_id (chronological order)\n-- Bucketing prevents hot channels from exceeding partition limits!",
+        "highlightLines": [7, 8, 10],
+        "lineNotes": [
+          { "line": 7, "note": "Compound partition key distributes channel traffic" },
+          { "line": 8, "note": "Clustering key orders messages chronologically" },
+          { "line": 10, "note": "Bucketing caps partition size at 10 days" }
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "ArchitectureFlow",
+      "narration": "To migrate trillions of live messages without dropping a single chat, Discord deployed a custom Rust routing proxy. First, they dual-wrote incoming messages to both Cassandra and ScyllaDB. Next, background workers backfilled historical records. Finally, after validating read consistency in shadow mode, they flipped read traffic to ScyllaDB with zero downtime.",
+      "props": {
+        "title": "Zero-Downtime Live Migration Strategy",
+        "activeStepIndex": 2,
+        "steps": [
+          {
+            "title": "Dual-Write Gateway",
+            "desc": "Rust service writes new messages to both databases"
+          },
+          {
+            "title": "Background Backfill",
+            "desc": "Migrates historical petabytes without impacting live traffic"
+          },
+          {
+            "title": "Read Verification",
+            "desc": "Compares read responses in shadow mode to detect divergence"
+          },
+          {
+            "title": "Clean Cutover",
+            "desc": "Switches 100% of read traffic to ScyllaDB and decommissions Cassandra"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_6",
+      "type": "SummaryList",
+      "narration": "The results were extraordinary. P99 read latency plummeted from multi-second spikes down to a rock-solid fifteen milliseconds. Discord shrank their cluster from one hundred seventy-seven Cassandra servers down to seventy-two ScyllaDB nodes, saving millions in infrastructure costs.",
+      "props": {
+        "title": "The Production Results & Architecture Wins",
+        "items": [
+          "P99 read latency plummeted from several seconds to a predictable 15ms",
+          "Cluster footprint reduced from 177 Cassandra nodes to 72 ScyllaDB nodes",
+          "Eliminated 100% of JVM garbage collection maintenance toil and alerts",
+          "Saved millions in cloud compute while handling 2x traffic growth"
+        ]
+      }
+    },
+    {
+      "id": "scene_7",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for full-length system design breakdowns, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master Distributed Systems",
+        "subtitle": "Subscribe for deep-dive system architecture & database internals",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

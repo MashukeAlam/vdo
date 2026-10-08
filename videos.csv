@@ -797,3 +797,22 @@ Drop your questions or feedback below! 👇
 🔔 Like & Subscribe for daily software engineering & AI deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-08,How Discord Migrated Trillions of Messages from Cassandra to ScyllaDB,C:\Projects\Others\vdo\projects\discord_cassandra_to_scylladb_deep_dive.json,Landscape,109.6,iD_sOC_fBBA,https://www.youtube.com/shorts/iD_sOC_fBBA,https://youtu.be/iD_sOC_fBBA,Uploaded (public),Pending (Quota Exceeded),"How Discord Migrated Trillions of Messages from Cassandra to ScyllaDB
+
+In this video, we explore How Discord Migrated Trillions of Messages from Cassandra to ScyllaDB.
+
+📌 Key Highlights:
+• In 2022, Discord faced an existential database crisis: their Apache Cassandra cluster was ...
+• Cassandra is built on Java. As Discord's data grew into petabytes, JVM garbage collection ...
+• The secret behind ScyllaDB's speed is the Seastar engine. Instead of sharing a global memo...
+• Discord models messages using a compound partition key: channel ID combined with a ten-day...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)","💬 Have you ever dealt with JVM Garbage Collection latency spikes or Cassandra compaction storms at scale? Would you choose ScyllaDB for write-heavy workloads?
+
+Let's discuss in the comments below! 👇
+
+🔔 Subscribe for in-depth system design & database internals breakdowns!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
