@@ -1,0 +1,93 @@
+{
+  "title": "KV Caching: The Secret to Fast AI Inference",
+  "aspectRatio": "9:16",
+  "theme": "cyberpunk-ai",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Why don't large language models slow to a crawl as conversations get longer? The secret is Key-Value caching.",
+      "props": {
+        "title": "KV Caching Explained",
+        "subtitle": "How AI Generates Text Without Quadratic Slowdowns",
+        "badge": "LLM INFERENCE OPTIMIZATION",
+        "tags": ["AI", "LLMs", "vLLM", "Inference"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "Without a KV cache, the transformer must re-run attention across every single previous word to generate just one new token, quadratic latency.",
+      "props": {
+        "title": "Naive Attention vs KV Caching",
+        "leftTitle": "Without KV Cache",
+        "leftPoints": [
+          "Recomputes attention across all N tokens every step",
+          "Quadratic O(N^2) compute complexity",
+          "Latency explodes as conversations grow longer"
+        ],
+        "rightTitle": "With KV Caching",
+        "rightPoints": [
+          "Stores Key and Value tensors in GPU memory",
+          "Only computes attention for the single new token",
+          "Reduces per-step compute to constant O(1)"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "KV caching saves the computed Key and Value tensors in GPU memory. Each step only computes the new incoming token, slashing generation time by ten times.",
+      "props": {
+        "title": "KV Cache In-Memory Flow",
+        "activeStepIndex": 2,
+        "steps": [
+          {
+            "title": "Prompt Prefill",
+            "desc": "Computes initial K & V matrices for all prompt tokens"
+          },
+          {
+            "title": "GPU VRAM Allocation",
+            "desc": "Caches Key & Value vectors across transformer layers"
+          },
+          {
+            "title": "Next-Token Decoding",
+            "desc": "Only projects Query vector for latest generated token"
+          },
+          {
+            "title": "Cache Append",
+            "desc": "Appends new token K & V to cache for next step"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "Systems like vLLM and PagedAttention optimize this cache to deliver blazing fast inference across thousands of concurrent users.",
+      "props": {
+        "title": "Why It Powers Modern LLMs",
+        "items": [
+          "Delivers 10x faster generation throughput on GPUs",
+          "PagedAttention solves VRAM fragmentation like virtual memory OS",
+          "Enables 100k+ token conversations with responsive streaming",
+          "Standard optimization in vLLM, TensorRT-LLM, and Ollama"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily AI inference breakthroughs, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master Frontier AI Systems",
+        "subtitle": "Daily AI Inference & GPU Engineering Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

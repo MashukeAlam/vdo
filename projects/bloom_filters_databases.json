@@ -1,0 +1,93 @@
+{
+  "title": "How Bloom Filters Save 90% of Database Reads",
+  "aspectRatio": "9:16",
+  "theme": "cloud-cyan",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "How does a database know a record doesn't exist without wasting time reading from disk? The answer is a Bloom Filter.",
+      "props": {
+        "title": "How Bloom Filters Save 90% of Disk Reads",
+        "subtitle": "The Probabilistic Secret Inside Modern Databases",
+        "badge": "DATABASE INTERNALS",
+        "tags": ["Databases", "Algorithms", "DataStructures", "Storage"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "Reading from SSDs takes milliseconds. A Bloom Filter lives in memory as a tiny bit array, checking whether a key could possibly exist in microseconds.",
+      "props": {
+        "title": "Disk Seek vs Bloom Filter",
+        "leftTitle": "Direct Disk Seek",
+        "leftPoints": [
+          "Scans on-disk B-Tree or SSTable files",
+          "Wastes valuable NVMe SSD read IOPS",
+          "High latency penalty on non-existent keys"
+        ],
+        "rightTitle": "RAM Bloom Filter",
+        "rightPoints": [
+          "Tiny bit array stored in RAM cache",
+          "Checks 3 to 5 hash bits in nanoseconds",
+          "Guarantees 0% false negatives"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "When a key is queried, multiple hash functions inspect corresponding bits. If even a single bit is zero, the record definitely does not exist.",
+      "props": {
+        "title": "Bloom Filter Lookup Flow",
+        "activeStepIndex": 2,
+        "steps": [
+          {
+            "title": "Query Key Ingress",
+            "desc": "Database receives select request"
+          },
+          {
+            "title": "Hash Functions (k=3)",
+            "desc": "Computes h1, h2, h3 bit positions"
+          },
+          {
+            "title": "Bit Array Inspection",
+            "desc": "Checks bits in fast RAM array"
+          },
+          {
+            "title": "Definitive Negative",
+            "desc": "If any bit is 0, skips disk read entirely"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "This simple probabilistic trick prevents ninety percent of useless disk reads in databases like Postgres, RocksDB, and Cassandra.",
+      "props": {
+        "title": "Why Every Database Uses It",
+        "items": [
+          "Eliminates 90%+ of useless disk lookups on missing keys",
+          "Uses only 10 bits per key in memory",
+          "Underpins RocksDB, Cassandra, Bigtable & Postgres",
+          "Guarantees zero false negatives under any scale"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily database internals, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master Storage Engines",
+        "subtitle": "Daily Systems & Database Internals Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

@@ -816,3 +816,87 @@ Let's discuss in the comments below! 👇
 🔔 Subscribe for in-depth system design & database internals breakdowns!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-09,How Bloom Filters Save 90% of Database Reads #Shorts,C:\Projects\Others\vdo\projects\bloom_filters_databases.json,Shorts,39.6,y5yc4fQlPgo,https://www.youtube.com/shorts/y5yc4fQlPgo,https://youtu.be/y5yc4fQlPgo,Uploaded (public),Pending (Quota Exceeded),"How Bloom Filters Save 90% of Database Reads
+
+In this video, we explore How Bloom Filters Save 90% of Database Reads.
+
+📌 Key Highlights:
+• How does a database know a record doesn't exist without wasting time reading from disk? Th...
+• Reading from SSDs takes milliseconds. A Bloom Filter lives in memory as a tiny bit array, ...
+• When a key is queried, multiple hash functions inspect corresponding bits. If even a singl...
+• This simple probabilistic trick prevents ninety percent of useless disk reads in databases...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on How Bloom Filters Save 90% of Database Reads?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-09,Why Cloudflare Ditched Docker for V8 Isolates #Shorts,C:\Projects\Others\vdo\projects\cloudflare_v8_isolates.json,Shorts,38.1,XAMGyYMoK_8,https://www.youtube.com/shorts/XAMGyYMoK_8,https://youtu.be/XAMGyYMoK_8,Uploaded (public),Pending (Quota Exceeded),"Why Cloudflare Ditched Docker for V8 Isolates
+
+In this video, we explore Why Cloudflare Ditched Docker for V8 Isolates.
+
+📌 Key Highlights:
+• Why did Cloudflare refuse to use Docker or Linux containers to build Cloudflare Workers? T...
+• Containers run separate operating system processes, taking hundreds of milliseconds to boo...
+• Cloudflare chose Google V8 Isolates instead. Thousands of isolated tenant scripts run with...
+• This unlocks extreme tenant density and instant global execution, processing millions of s...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on Why Cloudflare Ditched Docker for V8 Isolates?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-09,How Linux eBPF Runs Code in the Kernel Safely #Shorts,C:\Projects\Others\vdo\projects\linux_ebpf_explained.json,Shorts,38.5,5EP8VhB9Uug,https://www.youtube.com/shorts/5EP8VhB9Uug,https://youtu.be/5EP8VhB9Uug,Uploaded (public),Pending (Quota Exceeded),"How Linux eBPF Runs Code in the Kernel Safely
+
+In this video, we explore How Linux eBPF Runs Code in the Kernel Safely.
+
+📌 Key Highlights:
+• How can you run custom code inside the Linux kernel without risking a catastrophic kernel ...
+• Writing kernel modules used to mean fatal crashes from a single bad pointer. eBPF changes ...
+• Code is verified, JIT compiled, and dynamically attached to syscalls or network drivers, e...
+• eBPF has revolutionized observability, cloud security, and high-performance networking at ...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on How Linux eBPF Runs Code in the Kernel Safely?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-09,KV Caching: The Secret to Fast AI Inference #Shorts,C:\Projects\Others\vdo\projects\kv_caching_llm_inference.json,Shorts,38.5,AiFkaKN7dcA,https://www.youtube.com/shorts/AiFkaKN7dcA,https://youtu.be/AiFkaKN7dcA,Uploaded (public),Pending (Quota Exceeded),"KV Caching: The Secret to Fast AI Inference
+
+In this video, we explore KV Caching: The Secret to Fast AI Inference.
+
+📌 Key Highlights:
+• Why don't large language models slow to a crawl as conversations get longer? The secret is...
+• Without a KV cache, the transformer must re-run attention across every single previous wor...
+• KV caching saves the computed Key and Value tensors in GPU memory. Each step only computes...
+• Systems like vLLM and PagedAttention optimize this cache to deliver blazing fast inference...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on KV Caching: The Secret to Fast AI Inference?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"

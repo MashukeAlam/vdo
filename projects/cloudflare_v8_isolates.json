@@ -1,0 +1,93 @@
+{
+  "title": "Why Cloudflare Ditched Docker for V8 Isolates",
+  "aspectRatio": "9:16",
+  "theme": "terminal-matrix",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Why did Cloudflare refuse to use Docker or Linux containers to build Cloudflare Workers? The answer is cold starts.",
+      "props": {
+        "title": "Why Cloudflare Ditched Docker",
+        "subtitle": "How Google V8 Isolates Eliminated Serverless Cold Starts",
+        "badge": "SERVERLESS ARCHITECTURE",
+        "tags": ["Cloudflare", "Serverless", "Docker", "V8Engine"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "Containers run separate operating system processes, taking hundreds of milliseconds to boot and burning tens of megabytes of RAM per tenant.",
+      "props": {
+        "title": "Docker Containers vs V8 Isolates",
+        "leftTitle": "Docker / MicroVM (AWS Lambda)",
+        "leftPoints": [
+          "Spins up dedicated guest OS kernel / process",
+          "Cold start latency: 200ms to 2 seconds",
+          "Heavy footprint: 50MB to 128MB per tenant"
+        ],
+        "rightTitle": "Google V8 Isolates",
+        "rightPoints": [
+          "Runs thousands of tenants in one host process",
+          "Zero cold start: launches in under 5 milliseconds",
+          "Tiny footprint: ~3MB RAM per isolate instance"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "Cloudflare chose Google V8 Isolates instead. Thousands of isolated tenant scripts run within a single process with strict memory boundaries and zero millisecond cold starts.",
+      "props": {
+        "title": "V8 Isolate Multi-Tenant Model",
+        "activeStepIndex": 1,
+        "steps": [
+          {
+            "title": "Single Linux Process",
+            "desc": "Runs unified C++ Rust edge daemon"
+          },
+          {
+            "title": "V8 Isolates Sandbox",
+            "desc": "Independent heaps & secure memory fences"
+          },
+          {
+            "title": "0ms Execution",
+            "desc": "Executes user JavaScript/Wasm instantly"
+          },
+          {
+            "title": "Global Edge Mesh",
+            "desc": "Replicated across 300+ data centers"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "This unlocks extreme tenant density and instant global execution, processing millions of serverless requests at the network edge.",
+      "props": {
+        "title": "The Edge Advantage",
+        "items": [
+          "Eliminated painful serverless cold start delays",
+          "100x higher tenant density per bare-metal edge server",
+          "Direct V8 WebAssembly compilation for Rust & Go",
+          "Powers Cloudflare Workers, Deno Deploy & Supabase Functions"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily cloud architecture breakdowns, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Architect Serverless Systems",
+        "subtitle": "Daily Cloud Infrastructure & Edge Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

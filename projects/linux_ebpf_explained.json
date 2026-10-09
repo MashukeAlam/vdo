@@ -1,0 +1,93 @@
+{
+  "title": "How Linux eBPF Runs Code in the Kernel Safely",
+  "aspectRatio": "9:16",
+  "theme": "incident-amber",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "How can you run custom code inside the Linux kernel without risking a catastrophic kernel panic? The revolutionary technology is eBPF.",
+      "props": {
+        "title": "How Linux eBPF Works",
+        "subtitle": "Running Safe Sandboxed Code Inside the Kernel",
+        "badge": "LINUX KERNEL REVOLUTION",
+        "tags": ["Linux", "eBPF", "Networking", "Security"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "Writing kernel modules used to mean fatal crashes from a single bad pointer. eBPF changes this with an in-kernel static verifier that mathematically guarantees memory safety.",
+      "props": {
+        "title": "Kernel Modules vs eBPF",
+        "leftTitle": "Kernel Modules (C)",
+        "leftPoints": [
+          "1 bad pointer triggers blue screen / kernel panic",
+          "Requires reboot to load or update",
+          "Huge security and stability risk in production"
+        ],
+        "rightTitle": "eBPF Programs",
+        "rightPoints": [
+          "In-kernel verifier rejects unsafe pointer arithmetic",
+          "Hot-loaded without server reboots",
+          "Guaranteed program termination without deadlocks"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "Code is verified, JIT compiled, and dynamically attached to syscalls or network drivers, executing in nanoseconds without expensive user space context switches.",
+      "props": {
+        "title": "eBPF Execution Pipeline",
+        "activeStepIndex": 2,
+        "steps": [
+          {
+            "title": "C / Rust Source",
+            "desc": "Clang compiles hook to eBPF bytecode"
+          },
+          {
+            "title": "In-Kernel Verifier",
+            "desc": "Checks DAG loops, memory bounds & safety"
+          },
+          {
+            "title": "JIT Native Machine Code",
+            "desc": "Translates to bare-metal x86/ARM instructions"
+          },
+          {
+            "title": "Syscall / XDP Hook",
+            "desc": "Executes at wire speed with 0 context switches"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "eBPF has revolutionized observability, cloud security, and high-performance networking at Meta, Netflix, and Google.",
+      "props": {
+        "title": "Why eBPF Conquered Cloud",
+        "items": [
+          "Zero context-switch overhead between user & kernel space",
+          "Powers Cilium for Kubernetes service mesh & networking",
+          "Enables Katran L4 load balancer to route 100M+ packets/sec",
+          "Real-time runtime security observability via Falco & Tetragon"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily Linux kernel deep dives, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master Low-Level Systems",
+        "subtitle": "Daily Linux Kernel & Performance Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}
