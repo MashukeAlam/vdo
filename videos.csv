@@ -900,3 +900,45 @@ Drop your questions or feedback below! 👇
 🔔 Like & Subscribe for daily software engineering & AI deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-12,How Redis Snapshots 50GB in Milliseconds #Shorts,C:\Projects\Others\vdo\projects\redis_bgsave_copy_on_write.json,Shorts,42.3,io0huZddlWo,https://www.youtube.com/shorts/io0huZddlWo,https://youtu.be/io0huZddlWo,Uploaded (public),Pending (Quota Exceeded),"How Redis Snapshots 50GB in Milliseconds
+
+In this video, we explore How Redis Snapshots 50GB in Milliseconds.
+
+📌 Key Highlights:
+• Redis is single-threaded. So how does it dump a fifty gigabyte database to disk without fr...
+• A naive save blocks the event loop for seconds. Instead, Redis calls BGSAVE, which invokes...
+• The parent and child share physical memory pages. When the parent writes new data, the Lin...
+• This lets Redis serve thousands of writes per second while the child stream-writes a rock ...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on How Redis Snapshots 50GB in Milliseconds?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-12,Why Kafka is Fast: The Zero-Copy Trick #Shorts,C:\Projects\Others\vdo\projects\kafka_zero_copy_sendfile.json,Shorts,38.8,igIgi8SbH0k,https://www.youtube.com/shorts/igIgi8SbH0k,https://youtu.be/igIgi8SbH0k,Uploaded (public),Pending (Quota Exceeded),"Why Kafka is Fast: The Zero-Copy Trick
+
+In this video, we explore Why Kafka is Fast: The Zero-Copy Trick.
+
+📌 Key Highlights:
+• How does Apache Kafka stream millions of messages per second on standard hardware? It avoi...
+• Standard web servers copy data four times, bouncing between kernel and user space. Kafka b...
+• Data streams straight from the OS disk page cache directly to the network interface buffer...
+• By relying on the Linux page cache and zero copy, Kafka saturates full network bandwidth w...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on Why Kafka is Fast: The Zero-Copy Trick?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"

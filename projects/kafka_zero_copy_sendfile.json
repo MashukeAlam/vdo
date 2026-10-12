@@ -1,0 +1,93 @@
+{
+  "title": "Why Kafka is Fast: The Zero-Copy Trick",
+  "aspectRatio": "9:16",
+  "theme": "cloud-cyan",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "How does Apache Kafka stream millions of messages per second on standard hardware? It avoids the CPU entirely using Linux Zero Copy.",
+      "props": {
+        "title": "Kafka's Zero-Copy Secret",
+        "subtitle": "How sendfile() Streams Terabytes at Hardware Speed",
+        "badge": "DISTRIBUTED SYSTEMS INTERNALS",
+        "tags": ["Kafka", "Linux", "ZeroCopy", "Networking"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "Standard web servers copy data four times, bouncing between kernel and user space. Kafka bypasses user space completely using the sendfile system call.",
+      "props": {
+        "title": "Traditional I/O vs Zero-Copy",
+        "leftTitle": "Standard read() / write()",
+        "leftPoints": [
+          "Copies data 4 times across memory boundaries",
+          "Forces 4 expensive CPU context switches",
+          "Duplicates buffers into application user space"
+        ],
+        "rightTitle": "Kafka sendfile()",
+        "rightPoints": [
+          "Zero CPU copying between user & kernel space",
+          "Only 2 context switches per transfer",
+          "DMA pipes disk directly to network NIC socket"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "Data streams straight from the OS disk page cache directly to the network interface buffer using hardware Direct Memory Access.",
+      "props": {
+        "title": "Zero-Copy sendfile() Data Path",
+        "activeStepIndex": 2,
+        "steps": [
+          {
+            "title": "Consumer Request",
+            "desc": "Kafka receives fetch request with file offset"
+          },
+          {
+            "title": "OS Page Cache Read",
+            "desc": "Kernel checks RAM cache without touching user space"
+          },
+          {
+            "title": "sendfile() DMA Transfer",
+            "desc": "DMA engine streams bytes straight to NIC buffer"
+          },
+          {
+            "title": "Network Wire Delivery",
+            "desc": "Packets transmit instantly across the network"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "By relying on the Linux page cache and zero copy, Kafka saturates full network bandwidth with near zero CPU overhead.",
+      "props": {
+        "title": "The Architectural Breakthrough",
+        "items": [
+          "Saturates 10 Gigabit network cards without CPU bottlenecks",
+          "Leverages OS Page Cache instead of JVM heap memory",
+          "Eliminates garbage collection pauses on large message batches",
+          "Multiple consumers share the exact same cached pages in RAM"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily systems engineering breakdowns, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master High-Throughput Engineering",
+        "subtitle": "Daily Architecture & Low-Latency Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

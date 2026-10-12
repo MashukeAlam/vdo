@@ -1,0 +1,93 @@
+{
+  "title": "How Redis Snapshots 50GB in Milliseconds",
+  "aspectRatio": "9:16",
+  "theme": "incident-amber",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Redis is single-threaded. So how does it dump a fifty gigabyte database to disk without freezing your queries? The answer is Linux Copy on Write.",
+      "props": {
+        "title": "Redis Zero-Pause Snapshots",
+        "subtitle": "How BGSAVE Writes 50GB Without Blocking Queries",
+        "badge": "SYSTEM KERNEL INTERNALS",
+        "tags": ["Redis", "Linux", "CopyOnWrite", "Performance"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "A naive save blocks the event loop for seconds. Instead, Redis calls BGSAVE, which invokes fork to clone the process without duplicating memory.",
+      "props": {
+        "title": "Blocking SAVE vs BGSAVE Fork",
+        "leftTitle": "Direct SAVE",
+        "leftPoints": [
+          "Blocks single-threaded event loop completely",
+          "Freezes all client traffic during disk writes",
+          "Unacceptable for high-throughput production"
+        ],
+        "rightTitle": "BGSAVE with fork()",
+        "rightPoints": [
+          "Spawns background child in under a millisecond",
+          "Copies only virtual page table pointers",
+          "Zero memory duplication at startup"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "The parent and child share physical memory pages. When the parent writes new data, the Linux kernel duplicates only the modified four kilobyte page.",
+      "props": {
+        "title": "Linux Copy-on-Write (CoW) Pipeline",
+        "activeStepIndex": 2,
+        "steps": [
+          {
+            "title": "BGSAVE Trigger",
+            "desc": "Parent forks a background child process"
+          },
+          {
+            "title": "Shared Page Tables",
+            "desc": "Both processes read identical physical RAM"
+          },
+          {
+            "title": "Dirty Page Trap",
+            "desc": "Incoming write triggers kernel MMU page fault"
+          },
+          {
+            "title": "Isolated 4KB Copy",
+            "desc": "Kernel copies only modified page, preserving snapshot"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "This lets Redis serve thousands of writes per second while the child stream-writes a rock solid point in time snapshot to disk.",
+      "props": {
+        "title": "Why Copy-on-Write is Pure Genius",
+        "items": [
+          "Snapshot startup takes under 1ms regardless of dataset size",
+          "Memory overhead is proportional only to dirty write rate",
+          "Guarantees 100% frozen point-in-time RDB consistency",
+          "Single-threaded parent never pauses query execution"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily system architecture breakdowns, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master High-Performance Systems",
+        "subtitle": "Daily Deep Dives into Kernel Internals & Architecture",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

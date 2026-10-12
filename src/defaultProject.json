@@ -1,7 +1,7 @@
 {
-  "title": "KV Caching: The Secret to Fast AI Inference",
+  "title": "Why Kafka is Fast: The Zero-Copy Trick",
   "aspectRatio": "9:16",
-  "theme": "cyberpunk-ai",
+  "theme": "cloud-cyan",
   "bgm": true,
   "engine": "kokoro",
   "voice": "am_adam",
@@ -9,111 +9,131 @@
     {
       "id": "scene_1",
       "type": "TitleCard",
-      "narration": "Why don't large language models slow to a crawl as conversations get longer? The secret is Key-Value caching.",
+      "narration": "How does Apache Kafka stream millions of messages per second on standard hardware? It avoids the CPU entirely using Linux Zero Copy.",
       "props": {
-        "title": "KV Caching Explained",
-        "subtitle": "How AI Generates Text Without Quadratic Slowdowns",
-        "badge": "LLM INFERENCE OPTIMIZATION",
+        "title": "Kafka's Zero-Copy Secret",
+        "subtitle": "How sendfile() Streams Terabytes at Hardware Speed",
+        "badge": "DISTRIBUTED SYSTEMS INTERNALS",
         "tags": [
-          "AI",
-          "LLMs",
-          "vLLM",
-          "Inference"
+          "Kafka",
+          "Linux",
+          "ZeroCopy",
+          "Networking"
         ]
       },
       "audioFile": "audio/scene_1.mp3",
-      "durationSec": 6.54,
-      "durationInFrames": 196,
+      "durationSec": 8.91,
+      "durationInFrames": 267,
       "words": [
         {
-          "word": "Why",
+          "word": "How",
           "start": 0.05,
-          "end": 0.25
+          "end": 0.28
         },
         {
-          "word": "don't",
-          "start": 0.25,
-          "end": 0.584
+          "word": "does",
+          "start": 0.28,
+          "end": 0.587
         },
         {
-          "word": "large",
-          "start": 0.584,
-          "end": 0.918
+          "word": "Apache",
+          "start": 0.587,
+          "end": 1.047
         },
         {
-          "word": "language",
-          "start": 0.918,
-          "end": 1.452
+          "word": "Kafka",
+          "start": 1.047,
+          "end": 1.43
         },
         {
-          "word": "models",
-          "start": 1.452,
-          "end": 1.853
+          "word": "stream",
+          "start": 1.43,
+          "end": 1.89
         },
         {
-          "word": "slow",
-          "start": 1.853,
-          "end": 2.12
+          "word": "millions",
+          "start": 1.89,
+          "end": 2.504
         },
         {
-          "word": "to",
-          "start": 2.12,
-          "end": 2.254
+          "word": "of",
+          "start": 2.504,
+          "end": 2.657
         },
         {
-          "word": "a",
-          "start": 2.254,
-          "end": 2.321
+          "word": "messages",
+          "start": 2.657,
+          "end": 3.271
         },
         {
-          "word": "crawl",
-          "start": 2.321,
-          "end": 2.655
+          "word": "per",
+          "start": 3.271,
+          "end": 3.501
         },
         {
-          "word": "as",
-          "start": 2.655,
-          "end": 2.788
+          "word": "second",
+          "start": 3.501,
+          "end": 3.961
         },
         {
-          "word": "conversations",
-          "start": 2.788,
-          "end": 3.656
+          "word": "on",
+          "start": 3.961,
+          "end": 4.114
         },
         {
-          "word": "get",
-          "start": 3.656,
-          "end": 3.857
+          "word": "standard",
+          "start": 4.114,
+          "end": 4.728
         },
         {
-          "word": "longer?",
-          "start": 3.857,
-          "end": 4.324
+          "word": "hardware?",
+          "start": 4.728,
+          "end": 5.418
         },
         {
-          "word": "The",
-          "start": 4.324,
-          "end": 4.524
+          "word": "It",
+          "start": 5.418,
+          "end": 5.571
         },
         {
-          "word": "secret",
-          "start": 4.524,
-          "end": 4.925
+          "word": "avoids",
+          "start": 5.571,
+          "end": 6.031
         },
         {
-          "word": "is",
-          "start": 4.925,
-          "end": 5.059
+          "word": "the",
+          "start": 6.031,
+          "end": 6.261
         },
         {
-          "word": "Key-Value",
-          "start": 5.059,
-          "end": 5.66
+          "word": "CPU",
+          "start": 6.261,
+          "end": 6.492
         },
         {
-          "word": "caching.",
-          "start": 5.66,
-          "end": 6.194
+          "word": "entirely",
+          "start": 6.492,
+          "end": 7.105
+        },
+        {
+          "word": "using",
+          "start": 7.105,
+          "end": 7.488
+        },
+        {
+          "word": "Linux",
+          "start": 7.488,
+          "end": 7.872
+        },
+        {
+          "word": "Zero",
+          "start": 7.872,
+          "end": 8.179
+        },
+        {
+          "word": "Copy.",
+          "start": 8.179,
+          "end": 8.562
         }
       ],
       "startFrame": 0
@@ -121,510 +141,495 @@
     {
       "id": "scene_2",
       "type": "ComparisonCard",
-      "narration": "Without a KV cache, the transformer must re-run attention across every single previous word to generate just one new token, quadratic latency.",
+      "narration": "Standard web servers copy data four times, bouncing between kernel and user space. Kafka bypasses user space completely using the sendfile system call.",
       "props": {
-        "title": "Naive Attention vs KV Caching",
-        "leftTitle": "Without KV Cache",
+        "title": "Traditional I/O vs Zero-Copy",
+        "leftTitle": "Standard read() / write()",
         "leftPoints": [
-          "Recomputes attention across all N tokens every step",
-          "Quadratic O(N^2) compute complexity",
-          "Latency explodes as conversations grow longer"
+          "Copies data 4 times across memory boundaries",
+          "Forces 4 expensive CPU context switches",
+          "Duplicates buffers into application user space"
         ],
-        "rightTitle": "With KV Caching",
+        "rightTitle": "Kafka sendfile()",
         "rightPoints": [
-          "Stores Key and Value tensors in GPU memory",
-          "Only computes attention for the single new token",
-          "Reduces per-step compute to constant O(1)"
+          "Zero CPU copying between user & kernel space",
+          "Only 2 context switches per transfer",
+          "DMA pipes disk directly to network NIC socket"
         ]
       },
       "audioFile": "audio/scene_2.mp3",
-      "durationSec": 9.55,
-      "durationInFrames": 287,
+      "durationSec": 9.85,
+      "durationInFrames": 296,
       "words": [
         {
-          "word": "Without",
+          "word": "Standard",
           "start": 0.05,
-          "end": 0.579
+          "end": 0.636
         },
         {
-          "word": "a",
-          "start": 0.579,
-          "end": 0.655
+          "word": "web",
+          "start": 0.636,
+          "end": 0.856
         },
         {
-          "word": "KV",
-          "start": 0.655,
-          "end": 0.806
+          "word": "servers",
+          "start": 0.856,
+          "end": 1.369
         },
         {
-          "word": "cache,",
-          "start": 0.806,
-          "end": 1.26
+          "word": "copy",
+          "start": 1.369,
+          "end": 1.662
+        },
+        {
+          "word": "data",
+          "start": 1.662,
+          "end": 1.955
+        },
+        {
+          "word": "four",
+          "start": 1.955,
+          "end": 2.248
+        },
+        {
+          "word": "times,",
+          "start": 2.248,
+          "end": 2.687
+        },
+        {
+          "word": "bouncing",
+          "start": 2.687,
+          "end": 3.273
+        },
+        {
+          "word": "between",
+          "start": 3.273,
+          "end": 3.786
+        },
+        {
+          "word": "kernel",
+          "start": 3.786,
+          "end": 4.226
+        },
+        {
+          "word": "and",
+          "start": 4.226,
+          "end": 4.446
+        },
+        {
+          "word": "user",
+          "start": 4.446,
+          "end": 4.739
+        },
+        {
+          "word": "space.",
+          "start": 4.739,
+          "end": 5.178
+        },
+        {
+          "word": "Kafka",
+          "start": 5.178,
+          "end": 5.545
+        },
+        {
+          "word": "bypasses",
+          "start": 5.545,
+          "end": 6.131
+        },
+        {
+          "word": "user",
+          "start": 6.131,
+          "end": 6.424
+        },
+        {
+          "word": "space",
+          "start": 6.424,
+          "end": 6.79
+        },
+        {
+          "word": "completely",
+          "start": 6.79,
+          "end": 7.523
+        },
+        {
+          "word": "using",
+          "start": 7.523,
+          "end": 7.889
         },
         {
           "word": "the",
-          "start": 1.26,
-          "end": 1.487
+          "start": 7.889,
+          "end": 8.109
         },
         {
-          "word": "transformer",
-          "start": 1.487,
-          "end": 2.319
+          "word": "sendfile",
+          "start": 8.109,
+          "end": 8.695
         },
         {
-          "word": "must",
-          "start": 2.319,
-          "end": 2.622
+          "word": "system",
+          "start": 8.695,
+          "end": 9.134
         },
         {
-          "word": "re-run",
-          "start": 2.622,
-          "end": 3.075
-        },
-        {
-          "word": "attention",
-          "start": 3.075,
-          "end": 3.756
-        },
-        {
-          "word": "across",
-          "start": 3.756,
-          "end": 4.21
-        },
-        {
-          "word": "every",
-          "start": 4.21,
-          "end": 4.588
-        },
-        {
-          "word": "single",
-          "start": 4.588,
-          "end": 5.042
-        },
-        {
-          "word": "previous",
-          "start": 5.042,
-          "end": 5.647
-        },
-        {
-          "word": "word",
-          "start": 5.647,
-          "end": 5.95
-        },
-        {
-          "word": "to",
-          "start": 5.95,
-          "end": 6.101
-        },
-        {
-          "word": "generate",
-          "start": 6.101,
-          "end": 6.706
-        },
-        {
-          "word": "just",
-          "start": 6.706,
-          "end": 7.009
-        },
-        {
-          "word": "one",
-          "start": 7.009,
-          "end": 7.235
-        },
-        {
-          "word": "new",
-          "start": 7.235,
-          "end": 7.462
-        },
-        {
-          "word": "token,",
-          "start": 7.462,
-          "end": 7.916
-        },
-        {
-          "word": "quadratic",
-          "start": 7.916,
-          "end": 8.597
-        },
-        {
-          "word": "latency.",
-          "start": 8.597,
-          "end": 9.202
+          "word": "call.",
+          "start": 9.134,
+          "end": 9.501
         }
       ],
-      "startFrame": 196
+      "startFrame": 267
     },
     {
       "id": "scene_3",
       "type": "ArchitectureFlow",
-      "narration": "KV caching saves the computed Key and Value tensors in GPU memory. Each step only computes the new incoming token, slashing generation time by ten times.",
+      "narration": "Data streams straight from the OS disk page cache directly to the network interface buffer using hardware Direct Memory Access.",
       "props": {
-        "title": "KV Cache In-Memory Flow",
+        "title": "Zero-Copy sendfile() Data Path",
         "activeStepIndex": 2,
         "steps": [
           {
-            "title": "Prompt Prefill",
-            "desc": "Computes initial K & V matrices for all prompt tokens"
+            "title": "Consumer Request",
+            "desc": "Kafka receives fetch request with file offset"
           },
           {
-            "title": "GPU VRAM Allocation",
-            "desc": "Caches Key & Value vectors across transformer layers"
+            "title": "OS Page Cache Read",
+            "desc": "Kernel checks RAM cache without touching user space"
           },
           {
-            "title": "Next-Token Decoding",
-            "desc": "Only projects Query vector for latest generated token"
+            "title": "sendfile() DMA Transfer",
+            "desc": "DMA engine streams bytes straight to NIC buffer"
           },
           {
-            "title": "Cache Append",
-            "desc": "Appends new token K & V to cache for next step"
+            "title": "Network Wire Delivery",
+            "desc": "Packets transmit instantly across the network"
           }
         ]
       },
       "audioFile": "audio/scene_3.mp3",
-      "durationSec": 10.7,
-      "durationInFrames": 321,
+      "durationSec": 7.82,
+      "durationInFrames": 235,
       "words": [
         {
-          "word": "KV",
+          "word": "Data",
           "start": 0.05,
-          "end": 0.211
+          "end": 0.325
         },
         {
-          "word": "caching",
-          "start": 0.211,
-          "end": 0.774
+          "word": "streams",
+          "start": 0.325,
+          "end": 0.806
         },
         {
-          "word": "saves",
-          "start": 0.774,
-          "end": 1.177
+          "word": "straight",
+          "start": 0.806,
+          "end": 1.356
         },
         {
-          "word": "the",
-          "start": 1.177,
-          "end": 1.419
-        },
-        {
-          "word": "computed",
-          "start": 1.419,
-          "end": 2.062
-        },
-        {
-          "word": "Key",
-          "start": 2.062,
-          "end": 2.304
-        },
-        {
-          "word": "and",
-          "start": 2.304,
-          "end": 2.545
-        },
-        {
-          "word": "Value",
-          "start": 2.545,
-          "end": 2.948
-        },
-        {
-          "word": "tensors",
-          "start": 2.948,
-          "end": 3.511
-        },
-        {
-          "word": "in",
-          "start": 3.511,
-          "end": 3.672
-        },
-        {
-          "word": "GPU",
-          "start": 3.672,
-          "end": 3.914
-        },
-        {
-          "word": "memory.",
-          "start": 3.914,
-          "end": 4.477
-        },
-        {
-          "word": "Each",
-          "start": 4.477,
-          "end": 4.799
-        },
-        {
-          "word": "step",
-          "start": 4.799,
-          "end": 5.121
-        },
-        {
-          "word": "only",
-          "start": 5.121,
-          "end": 5.443
-        },
-        {
-          "word": "computes",
-          "start": 5.443,
-          "end": 6.087
+          "word": "from",
+          "start": 1.356,
+          "end": 1.631
         },
         {
           "word": "the",
-          "start": 6.087,
-          "end": 6.329
+          "start": 1.631,
+          "end": 1.837
         },
         {
-          "word": "new",
-          "start": 6.329,
-          "end": 6.571
+          "word": "OS",
+          "start": 1.837,
+          "end": 1.975
         },
         {
-          "word": "incoming",
-          "start": 6.571,
-          "end": 7.215
+          "word": "disk",
+          "start": 1.975,
+          "end": 2.25
         },
         {
-          "word": "token,",
-          "start": 7.215,
-          "end": 7.697
+          "word": "page",
+          "start": 2.25,
+          "end": 2.525
         },
         {
-          "word": "slashing",
-          "start": 7.697,
-          "end": 8.341
+          "word": "cache",
+          "start": 2.525,
+          "end": 2.868
         },
         {
-          "word": "generation",
-          "start": 8.341,
-          "end": 9.146
+          "word": "directly",
+          "start": 2.868,
+          "end": 3.418
         },
         {
-          "word": "time",
-          "start": 9.146,
-          "end": 9.468
+          "word": "to",
+          "start": 3.418,
+          "end": 3.556
         },
         {
-          "word": "by",
-          "start": 9.468,
-          "end": 9.629
+          "word": "the",
+          "start": 3.556,
+          "end": 3.762
         },
         {
-          "word": "ten",
-          "start": 9.629,
-          "end": 9.871
+          "word": "network",
+          "start": 3.762,
+          "end": 4.243
         },
         {
-          "word": "times.",
-          "start": 9.871,
-          "end": 10.354
+          "word": "interface",
+          "start": 4.243,
+          "end": 4.862
+        },
+        {
+          "word": "buffer",
+          "start": 4.862,
+          "end": 5.274
+        },
+        {
+          "word": "using",
+          "start": 5.274,
+          "end": 5.618
+        },
+        {
+          "word": "hardware",
+          "start": 5.618,
+          "end": 6.168
+        },
+        {
+          "word": "Direct",
+          "start": 6.168,
+          "end": 6.58
+        },
+        {
+          "word": "Memory",
+          "start": 6.58,
+          "end": 6.993
+        },
+        {
+          "word": "Access.",
+          "start": 6.993,
+          "end": 7.474
         }
       ],
-      "startFrame": 483
+      "startFrame": 563
     },
     {
       "id": "scene_4",
       "type": "SummaryList",
-      "narration": "Systems like vLLM and PagedAttention optimize this cache to deliver blazing fast inference across thousands of concurrent users.",
+      "narration": "By relying on the Linux page cache and zero copy, Kafka saturates full network bandwidth with near zero CPU overhead.",
       "props": {
-        "title": "Why It Powers Modern LLMs",
+        "title": "The Architectural Breakthrough",
         "items": [
-          "Delivers 10x faster generation throughput on GPUs",
-          "PagedAttention solves VRAM fragmentation like virtual memory OS",
-          "Enables 100k+ token conversations with responsive streaming",
-          "Standard optimization in vLLM, TensorRT-LLM, and Ollama"
+          "Saturates 10 Gigabit network cards without CPU bottlenecks",
+          "Leverages OS Page Cache instead of JVM heap memory",
+          "Eliminates garbage collection pauses on large message batches",
+          "Multiple consumers share the exact same cached pages in RAM"
         ]
       },
       "audioFile": "audio/scene_4.mp3",
-      "durationSec": 8.63,
-      "durationInFrames": 259,
+      "durationSec": 7.85,
+      "durationInFrames": 235,
       "words": [
         {
-          "word": "Systems",
+          "word": "By",
           "start": 0.05,
-          "end": 0.569
+          "end": 0.202
         },
         {
-          "word": "like",
-          "start": 0.569,
-          "end": 0.866
+          "word": "relying",
+          "start": 0.202,
+          "end": 0.734
         },
         {
-          "word": "vLLM",
-          "start": 0.866,
-          "end": 1.163
+          "word": "on",
+          "start": 0.734,
+          "end": 0.886
         },
         {
-          "word": "and",
-          "start": 1.163,
-          "end": 1.385
+          "word": "the",
+          "start": 0.886,
+          "end": 1.114
         },
         {
-          "word": "PagedAttention",
-          "start": 1.385,
-          "end": 2.424
+          "word": "Linux",
+          "start": 1.114,
+          "end": 1.493
         },
         {
-          "word": "optimize",
-          "start": 2.424,
-          "end": 3.017
-        },
-        {
-          "word": "this",
-          "start": 3.017,
-          "end": 3.314
+          "word": "page",
+          "start": 1.493,
+          "end": 1.797
         },
         {
           "word": "cache",
-          "start": 3.314,
-          "end": 3.685
+          "start": 1.797,
+          "end": 2.177
         },
         {
-          "word": "to",
-          "start": 3.685,
-          "end": 3.833
+          "word": "and",
+          "start": 2.177,
+          "end": 2.405
         },
         {
-          "word": "deliver",
-          "start": 3.833,
-          "end": 4.353
+          "word": "zero",
+          "start": 2.405,
+          "end": 2.709
         },
         {
-          "word": "blazing",
-          "start": 4.353,
-          "end": 4.872
+          "word": "copy,",
+          "start": 2.709,
+          "end": 3.089
         },
         {
-          "word": "fast",
-          "start": 4.872,
-          "end": 5.169
+          "word": "Kafka",
+          "start": 3.089,
+          "end": 3.469
         },
         {
-          "word": "inference",
-          "start": 5.169,
-          "end": 5.837
+          "word": "saturates",
+          "start": 3.469,
+          "end": 4.153
         },
         {
-          "word": "across",
-          "start": 5.837,
-          "end": 6.282
+          "word": "full",
+          "start": 4.153,
+          "end": 4.456
         },
         {
-          "word": "thousands",
-          "start": 6.282,
-          "end": 6.949
+          "word": "network",
+          "start": 4.456,
+          "end": 4.988
         },
         {
-          "word": "of",
-          "start": 6.949,
-          "end": 7.098
+          "word": "bandwidth",
+          "start": 4.988,
+          "end": 5.672
         },
         {
-          "word": "concurrent",
-          "start": 7.098,
-          "end": 7.84
+          "word": "with",
+          "start": 5.672,
+          "end": 5.976
         },
         {
-          "word": "users.",
-          "start": 7.84,
-          "end": 8.285
+          "word": "near",
+          "start": 5.976,
+          "end": 6.28
+        },
+        {
+          "word": "zero",
+          "start": 6.28,
+          "end": 6.584
+        },
+        {
+          "word": "CPU",
+          "start": 6.584,
+          "end": 6.812
+        },
+        {
+          "word": "overhead.",
+          "start": 6.812,
+          "end": 7.495
         }
       ],
-      "startFrame": 804
+      "startFrame": 798
     },
     {
       "id": "scene_5",
       "type": "OutroCard",
-      "narration": "Drop a like, subscribe for daily AI inference breakthroughs, and follow me on Twitter at mashukjim.",
+      "narration": "Drop a like, subscribe for daily systems engineering breakdowns, and follow me on Twitter at mashukjim.",
       "props": {
-        "title": "Master Frontier AI Systems",
-        "subtitle": "Daily AI Inference & GPU Engineering Deep Dives",
+        "title": "Master High-Throughput Engineering",
+        "subtitle": "Daily Architecture & Low-Latency Deep Dives",
         "twitterHandle": "@mashukjim",
         "youtubePrompt": "Like & Subscribe"
       },
       "audioFile": "audio/scene_5.mp3",
-      "durationSec": 5.95,
-      "durationInFrames": 178,
+      "durationSec": 6.33,
+      "durationInFrames": 190,
       "words": [
         {
           "word": "Drop",
           "start": 0.05,
-          "end": 0.314
+          "end": 0.32
         },
         {
           "word": "a",
-          "start": 0.314,
-          "end": 0.38
+          "start": 0.32,
+          "end": 0.387
         },
         {
           "word": "like,",
-          "start": 0.38,
-          "end": 0.71
+          "start": 0.387,
+          "end": 0.724
         },
         {
           "word": "subscribe",
-          "start": 0.71,
-          "end": 1.305
+          "start": 0.724,
+          "end": 1.33
         },
         {
           "word": "for",
-          "start": 1.305,
-          "end": 1.503
+          "start": 1.33,
+          "end": 1.533
         },
         {
           "word": "daily",
-          "start": 1.503,
-          "end": 1.833
+          "start": 1.533,
+          "end": 1.87
         },
         {
-          "word": "AI",
-          "start": 1.833,
-          "end": 1.965
+          "word": "systems",
+          "start": 1.87,
+          "end": 2.341
         },
         {
-          "word": "inference",
-          "start": 1.965,
-          "end": 2.559
+          "word": "engineering",
+          "start": 2.341,
+          "end": 3.083
         },
         {
-          "word": "breakthroughs,",
-          "start": 2.559,
-          "end": 3.484
+          "word": "breakdowns,",
+          "start": 3.083,
+          "end": 3.824
         },
         {
           "word": "and",
-          "start": 3.484,
-          "end": 3.682
+          "start": 3.824,
+          "end": 4.026
         },
         {
           "word": "follow",
-          "start": 3.682,
-          "end": 4.078
+          "start": 4.026,
+          "end": 4.431
         },
         {
           "word": "me",
-          "start": 4.078,
-          "end": 4.21
+          "start": 4.431,
+          "end": 4.565
         },
         {
           "word": "on",
-          "start": 4.21,
-          "end": 4.342
+          "start": 4.565,
+          "end": 4.7
         },
         {
           "word": "Twitter",
-          "start": 4.342,
-          "end": 4.804
+          "start": 4.7,
+          "end": 5.172
         },
         {
           "word": "at",
-          "start": 4.804,
-          "end": 4.936
+          "start": 5.172,
+          "end": 5.307
         },
         {
           "word": "mashukjim.",
-          "start": 4.936,
-          "end": 5.597
+          "start": 5.307,
+          "end": 5.981
         }
       ],
-      "startFrame": 1063
+      "startFrame": 1033
     }
   ],
-  "totalDurationFrames": 1241,
-  "totalDurationSec": 41.37
+  "totalDurationFrames": 1223,
+  "totalDurationSec": 40.77
 }
