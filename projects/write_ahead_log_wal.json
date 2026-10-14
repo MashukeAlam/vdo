@@ -1,0 +1,93 @@
+{
+  "title": "How Databases Never Lose Data on Sudden Crash",
+  "aspectRatio": "9:16",
+  "theme": "incident-amber",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "If your server loses power while writing to disk, why doesn't your database corrupt? The secret is Write Ahead Logging.",
+      "props": {
+        "title": "Write-Ahead Logging (WAL)",
+        "subtitle": "How Databases Guarantee Zero Data Loss on Crash",
+        "badge": "DATABASE CRASH RECOVERY",
+        "tags": ["PostgreSQL", "MySQL", "WAL", "Systems"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "Random disk writes across data pages are slow and vulnerable to partial writes. Instead, databases append every change sequentially to a WAL file first.",
+      "props": {
+        "title": "Direct Table Writes vs Write-Ahead Log",
+        "leftTitle": "Direct Page Writes",
+        "leftPoints": [
+          "Random I/O across scattered B-Tree pages",
+          "Power cut mid-write creates torn, corrupt pages",
+          "fsync on every table page kills write throughput"
+        ],
+        "rightTitle": "Write-Ahead Logging",
+        "rightPoints": [
+          "Fast sequential disk append with fsync",
+          "Guarantees ACID durability before memory changes",
+          "Data pages flushed lazily in background"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "Transactions commit the second their WAL entry hits persistent disk. If power fails, the engine simply replays the log to reconstruct memory state.",
+      "props": {
+        "title": "WAL Transaction Commit Flow",
+        "activeStepIndex": 2,
+        "steps": [
+          {
+            "title": "Client Transaction",
+            "desc": "Receives SQL INSERT or UPDATE mutation"
+          },
+          {
+            "title": "WAL Append & fsync",
+            "desc": "Appends delta record sequentially to disk"
+          },
+          {
+            "title": "Commit Acknowledged",
+            "desc": "Client gets SUCCESS before table pages are written"
+          },
+          {
+            "title": "Background Checkpoint",
+            "desc": "Dirty in-memory pages flushed to disk periodically"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "WAL turns fragile random disk updates into high-speed sequential writes, powering PostgreSQL, MySQL InnoDB redo logs, and SQLite.",
+      "props": {
+        "title": "Why Every Modern Database Uses WAL",
+        "items": [
+          "Converts random disk I/O into lightning fast sequential appends",
+          "Protects against torn pages and sudden catastrophic crashes",
+          "Enables instant crash recovery by replaying redo logs",
+          "Powers streaming replication and Point-in-Time Recovery"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily system architecture breakdowns, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master Database Internals",
+        "subtitle": "Daily Architecture & High-Performance Engineering",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

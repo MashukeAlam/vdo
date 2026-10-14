@@ -1,5 +1,5 @@
 {
-  "title": "Why Kafka is Fast: The Zero-Copy Trick",
+  "title": "Why ClickHouse Crushes Postgres on Big Data",
   "aspectRatio": "9:16",
   "theme": "cloud-cyan",
   "bgm": true,
@@ -9,131 +9,121 @@
     {
       "id": "scene_1",
       "type": "TitleCard",
-      "narration": "How does Apache Kafka stream millions of messages per second on standard hardware? It avoids the CPU entirely using Linux Zero Copy.",
+      "narration": "Running an aggregation over a hundred million rows can take a minute in Postgres, but eighty milliseconds in ClickHouse. Why?",
       "props": {
-        "title": "Kafka's Zero-Copy Secret",
-        "subtitle": "How sendfile() Streams Terabytes at Hardware Speed",
-        "badge": "DISTRIBUTED SYSTEMS INTERNALS",
+        "title": "Row vs Columnar Storage",
+        "subtitle": "Why ClickHouse & DuckDB Crush Postgres on Analytics",
+        "badge": "ANALYTICAL DATABASE ENGINES",
         "tags": [
-          "Kafka",
-          "Linux",
-          "ZeroCopy",
-          "Networking"
+          "ClickHouse",
+          "PostgreSQL",
+          "DuckDB",
+          "BigData"
         ]
       },
       "audioFile": "audio/scene_1.mp3",
-      "durationSec": 8.91,
-      "durationInFrames": 267,
+      "durationSec": 7.42,
+      "durationInFrames": 223,
       "words": [
         {
-          "word": "How",
+          "word": "Running",
           "start": 0.05,
-          "end": 0.28
+          "end": 0.513
         },
         {
-          "word": "does",
-          "start": 0.28,
-          "end": 0.587
+          "word": "an",
+          "start": 0.513,
+          "end": 0.646
         },
         {
-          "word": "Apache",
-          "start": 0.587,
-          "end": 1.047
+          "word": "aggregation",
+          "start": 0.646,
+          "end": 1.374
         },
         {
-          "word": "Kafka",
-          "start": 1.047,
-          "end": 1.43
+          "word": "over",
+          "start": 1.374,
+          "end": 1.639
         },
         {
-          "word": "stream",
-          "start": 1.43,
-          "end": 1.89
+          "word": "a",
+          "start": 1.639,
+          "end": 1.705
         },
         {
-          "word": "millions",
-          "start": 1.89,
-          "end": 2.504
+          "word": "hundred",
+          "start": 1.705,
+          "end": 2.169
         },
         {
-          "word": "of",
-          "start": 2.504,
-          "end": 2.657
+          "word": "million",
+          "start": 2.169,
+          "end": 2.632
         },
         {
-          "word": "messages",
-          "start": 2.657,
-          "end": 3.271
+          "word": "rows",
+          "start": 2.632,
+          "end": 2.897
         },
         {
-          "word": "per",
-          "start": 3.271,
-          "end": 3.501
+          "word": "can",
+          "start": 2.897,
+          "end": 3.096
         },
         {
-          "word": "second",
-          "start": 3.501,
-          "end": 3.961
+          "word": "take",
+          "start": 3.096,
+          "end": 3.361
         },
         {
-          "word": "on",
-          "start": 3.961,
-          "end": 4.114
+          "word": "a",
+          "start": 3.361,
+          "end": 3.427
         },
         {
-          "word": "standard",
-          "start": 4.114,
-          "end": 4.728
+          "word": "minute",
+          "start": 3.427,
+          "end": 3.824
         },
         {
-          "word": "hardware?",
-          "start": 4.728,
-          "end": 5.418
+          "word": "in",
+          "start": 3.824,
+          "end": 3.957
         },
         {
-          "word": "It",
-          "start": 5.418,
-          "end": 5.571
+          "word": "Postgres,",
+          "start": 3.957,
+          "end": 4.553
         },
         {
-          "word": "avoids",
-          "start": 5.571,
-          "end": 6.031
+          "word": "but",
+          "start": 4.553,
+          "end": 4.751
         },
         {
-          "word": "the",
-          "start": 6.031,
-          "end": 6.261
+          "word": "eighty",
+          "start": 4.751,
+          "end": 5.148
         },
         {
-          "word": "CPU",
-          "start": 6.261,
-          "end": 6.492
+          "word": "milliseconds",
+          "start": 5.148,
+          "end": 5.943
         },
         {
-          "word": "entirely",
-          "start": 6.492,
-          "end": 7.105
+          "word": "in",
+          "start": 5.943,
+          "end": 6.075
         },
         {
-          "word": "using",
-          "start": 7.105,
-          "end": 7.488
+          "word": "ClickHouse.",
+          "start": 6.075,
+          "end": 6.804
         },
         {
-          "word": "Linux",
-          "start": 7.488,
-          "end": 7.872
-        },
-        {
-          "word": "Zero",
-          "start": 7.872,
-          "end": 8.179
-        },
-        {
-          "word": "Copy.",
-          "start": 8.179,
-          "end": 8.562
+          "word": "Why?",
+          "start": 6.804,
+          "end": 7.069
         }
       ],
       "startFrame": 0
@@ -141,495 +131,520 @@
     {
       "id": "scene_2",
       "type": "ComparisonCard",
-      "narration": "Standard web servers copy data four times, bouncing between kernel and user space. Kafka bypasses user space completely using the sendfile system call.",
+      "narration": "Postgres stores data by row, pulling dozens of unused columns into CPU cache. ClickHouse stores each column in separate contiguous files on disk.",
       "props": {
-        "title": "Traditional I/O vs Zero-Copy",
-        "leftTitle": "Standard read() / write()",
+        "title": "Row-Oriented vs Column-Oriented",
+        "leftTitle": "Row Storage (Postgres/MySQL)",
         "leftPoints": [
-          "Copies data 4 times across memory boundaries",
-          "Forces 4 expensive CPU context switches",
-          "Duplicates buffers into application user space"
+          "Stores entire row tuples together in 8KB blocks",
+          "Wastes memory loading irrelevant columns into cache",
+          "Poor compression due to mixed data types"
         ],
-        "rightTitle": "Kafka sendfile()",
+        "rightTitle": "Columnar (ClickHouse/DuckDB)",
         "rightPoints": [
-          "Zero CPU copying between user & kernel space",
-          "Only 2 context switches per transfer",
-          "DMA pipes disk directly to network NIC socket"
+          "Reads only the specific columns needed by query",
+          "Dense arrays enable extreme 10x LZ4 compression",
+          "Unlocks SIMD hardware vectorized processing"
         ]
       },
       "audioFile": "audio/scene_2.mp3",
-      "durationSec": 9.85,
-      "durationInFrames": 296,
+      "durationSec": 9.94,
+      "durationInFrames": 298,
       "words": [
         {
-          "word": "Standard",
+          "word": "Postgres",
           "start": 0.05,
-          "end": 0.636
+          "end": 0.67
         },
         {
-          "word": "web",
-          "start": 0.636,
-          "end": 0.856
-        },
-        {
-          "word": "servers",
-          "start": 0.856,
-          "end": 1.369
-        },
-        {
-          "word": "copy",
-          "start": 1.369,
-          "end": 1.662
+          "word": "stores",
+          "start": 0.67,
+          "end": 1.135
         },
         {
           "word": "data",
-          "start": 1.662,
-          "end": 1.955
+          "start": 1.135,
+          "end": 1.446
         },
         {
-          "word": "four",
-          "start": 1.955,
-          "end": 2.248
+          "word": "by",
+          "start": 1.446,
+          "end": 1.601
         },
         {
-          "word": "times,",
-          "start": 2.248,
-          "end": 2.687
+          "word": "row,",
+          "start": 1.601,
+          "end": 1.911
         },
         {
-          "word": "bouncing",
-          "start": 2.687,
-          "end": 3.273
+          "word": "pulling",
+          "start": 1.911,
+          "end": 2.453
         },
         {
-          "word": "between",
-          "start": 3.273,
-          "end": 3.786
+          "word": "dozens",
+          "start": 2.453,
+          "end": 2.919
         },
         {
-          "word": "kernel",
-          "start": 3.786,
-          "end": 4.226
+          "word": "of",
+          "start": 2.919,
+          "end": 3.074
         },
         {
-          "word": "and",
-          "start": 4.226,
-          "end": 4.446
+          "word": "unused",
+          "start": 3.074,
+          "end": 3.539
         },
         {
-          "word": "user",
-          "start": 4.446,
-          "end": 4.739
+          "word": "columns",
+          "start": 3.539,
+          "end": 4.081
         },
         {
-          "word": "space.",
-          "start": 4.739,
-          "end": 5.178
+          "word": "into",
+          "start": 4.081,
+          "end": 4.392
         },
         {
-          "word": "Kafka",
-          "start": 5.178,
-          "end": 5.545
+          "word": "CPU",
+          "start": 4.392,
+          "end": 4.624
         },
         {
-          "word": "bypasses",
-          "start": 5.545,
-          "end": 6.131
+          "word": "cache.",
+          "start": 4.624,
+          "end": 5.089
         },
         {
-          "word": "user",
-          "start": 6.131,
-          "end": 6.424
+          "word": "ClickHouse",
+          "start": 5.089,
+          "end": 5.865
         },
         {
-          "word": "space",
-          "start": 6.424,
-          "end": 6.79
+          "word": "stores",
+          "start": 5.865,
+          "end": 6.33
         },
         {
-          "word": "completely",
-          "start": 6.79,
-          "end": 7.523
+          "word": "each",
+          "start": 6.33,
+          "end": 6.64
         },
         {
-          "word": "using",
-          "start": 7.523,
-          "end": 7.889
+          "word": "column",
+          "start": 6.64,
+          "end": 7.105
         },
         {
-          "word": "the",
-          "start": 7.889,
-          "end": 8.109
+          "word": "in",
+          "start": 7.105,
+          "end": 7.26
         },
         {
-          "word": "sendfile",
-          "start": 8.109,
-          "end": 8.695
+          "word": "separate",
+          "start": 7.26,
+          "end": 7.88
         },
         {
-          "word": "system",
-          "start": 8.695,
-          "end": 9.134
+          "word": "contiguous",
+          "start": 7.88,
+          "end": 8.656
         },
         {
-          "word": "call.",
-          "start": 9.134,
-          "end": 9.501
+          "word": "files",
+          "start": 8.656,
+          "end": 9.043
+        },
+        {
+          "word": "on",
+          "start": 9.043,
+          "end": 9.198
+        },
+        {
+          "word": "disk.",
+          "start": 9.198,
+          "end": 9.586
         }
       ],
-      "startFrame": 267
+      "startFrame": 223
     },
     {
       "id": "scene_3",
       "type": "ArchitectureFlow",
-      "narration": "Data streams straight from the OS disk page cache directly to the network interface buffer using hardware Direct Memory Access.",
+      "narration": "By loading only the queried column, ClickHouse slashes disk I/O by ninety percent and processes values in parallel with SIMD CPU instructions.",
       "props": {
-        "title": "Zero-Copy sendfile() Data Path",
+        "title": "Columnar Vectorized Execution",
         "activeStepIndex": 2,
         "steps": [
           {
-            "title": "Consumer Request",
-            "desc": "Kafka receives fetch request with file offset"
+            "title": "SQL Aggregation",
+            "desc": "SELECT avg(latency) FROM metrics_table"
           },
           {
-            "title": "OS Page Cache Read",
-            "desc": "Kernel checks RAM cache without touching user space"
+            "title": "Selective Column Fetch",
+            "desc": "Reads only 'latency' column, skipping all metadata"
           },
           {
-            "title": "sendfile() DMA Transfer",
-            "desc": "DMA engine streams bytes straight to NIC buffer"
+            "title": "SIMD Vector Batching",
+            "desc": "Processes thousands of numbers per CPU cycle"
           },
           {
-            "title": "Network Wire Delivery",
-            "desc": "Packets transmit instantly across the network"
+            "title": "Sub-Second Result",
+            "desc": "Delivers query results in milliseconds"
           }
         ]
       },
       "audioFile": "audio/scene_3.mp3",
-      "durationSec": 7.82,
-      "durationInFrames": 235,
-      "words": [
-        {
-          "word": "Data",
-          "start": 0.05,
-          "end": 0.325
-        },
-        {
-          "word": "streams",
-          "start": 0.325,
-          "end": 0.806
-        },
-        {
-          "word": "straight",
-          "start": 0.806,
-          "end": 1.356
-        },
-        {
-          "word": "from",
-          "start": 1.356,
-          "end": 1.631
-        },
-        {
-          "word": "the",
-          "start": 1.631,
-          "end": 1.837
-        },
-        {
-          "word": "OS",
-          "start": 1.837,
-          "end": 1.975
-        },
-        {
-          "word": "disk",
-          "start": 1.975,
-          "end": 2.25
-        },
-        {
-          "word": "page",
-          "start": 2.25,
-          "end": 2.525
-        },
-        {
-          "word": "cache",
-          "start": 2.525,
-          "end": 2.868
-        },
-        {
-          "word": "directly",
-          "start": 2.868,
-          "end": 3.418
-        },
-        {
-          "word": "to",
-          "start": 3.418,
-          "end": 3.556
-        },
-        {
-          "word": "the",
-          "start": 3.556,
-          "end": 3.762
-        },
-        {
-          "word": "network",
-          "start": 3.762,
-          "end": 4.243
-        },
-        {
-          "word": "interface",
-          "start": 4.243,
-          "end": 4.862
-        },
-        {
-          "word": "buffer",
-          "start": 4.862,
-          "end": 5.274
-        },
-        {
-          "word": "using",
-          "start": 5.274,
-          "end": 5.618
-        },
-        {
-          "word": "hardware",
-          "start": 5.618,
-          "end": 6.168
-        },
-        {
-          "word": "Direct",
-          "start": 6.168,
-          "end": 6.58
-        },
-        {
-          "word": "Memory",
-          "start": 6.58,
-          "end": 6.993
-        },
-        {
-          "word": "Access.",
-          "start": 6.993,
-          "end": 7.474
-        }
-      ],
-      "startFrame": 563
-    },
-    {
-      "id": "scene_4",
-      "type": "SummaryList",
-      "narration": "By relying on the Linux page cache and zero copy, Kafka saturates full network bandwidth with near zero CPU overhead.",
-      "props": {
-        "title": "The Architectural Breakthrough",
-        "items": [
-          "Saturates 10 Gigabit network cards without CPU bottlenecks",
-          "Leverages OS Page Cache instead of JVM heap memory",
-          "Eliminates garbage collection pauses on large message batches",
-          "Multiple consumers share the exact same cached pages in RAM"
-        ]
-      },
-      "audioFile": "audio/scene_4.mp3",
-      "durationSec": 7.85,
-      "durationInFrames": 235,
+      "durationSec": 10.02,
+      "durationInFrames": 301,
       "words": [
         {
           "word": "By",
           "start": 0.05,
-          "end": 0.202
+          "end": 0.209
         },
         {
-          "word": "relying",
-          "start": 0.202,
-          "end": 0.734
+          "word": "loading",
+          "start": 0.209,
+          "end": 0.766
         },
         {
-          "word": "on",
-          "start": 0.734,
-          "end": 0.886
+          "word": "only",
+          "start": 0.766,
+          "end": 1.084
         },
         {
           "word": "the",
-          "start": 0.886,
-          "end": 1.114
+          "start": 1.084,
+          "end": 1.322
         },
         {
-          "word": "Linux",
-          "start": 1.114,
-          "end": 1.493
+          "word": "queried",
+          "start": 1.322,
+          "end": 1.879
         },
         {
-          "word": "page",
-          "start": 1.493,
-          "end": 1.797
+          "word": "column,",
+          "start": 1.879,
+          "end": 2.435
         },
         {
-          "word": "cache",
-          "start": 1.797,
-          "end": 2.177
+          "word": "ClickHouse",
+          "start": 2.435,
+          "end": 3.231
+        },
+        {
+          "word": "slashes",
+          "start": 3.231,
+          "end": 3.787
+        },
+        {
+          "word": "disk",
+          "start": 3.787,
+          "end": 4.105
+        },
+        {
+          "word": "I/O",
+          "start": 4.105,
+          "end": 4.344
+        },
+        {
+          "word": "by",
+          "start": 4.344,
+          "end": 4.503
+        },
+        {
+          "word": "ninety",
+          "start": 4.503,
+          "end": 4.98
+        },
+        {
+          "word": "percent",
+          "start": 4.98,
+          "end": 5.537
         },
         {
           "word": "and",
-          "start": 2.177,
-          "end": 2.405
+          "start": 5.537,
+          "end": 5.775
         },
         {
-          "word": "zero",
-          "start": 2.405,
-          "end": 2.709
+          "word": "processes",
+          "start": 5.775,
+          "end": 6.491
         },
         {
-          "word": "copy,",
-          "start": 2.709,
-          "end": 3.089
+          "word": "values",
+          "start": 6.491,
+          "end": 6.968
         },
         {
-          "word": "Kafka",
-          "start": 3.089,
-          "end": 3.469
+          "word": "in",
+          "start": 6.968,
+          "end": 7.127
         },
         {
-          "word": "saturates",
-          "start": 3.469,
-          "end": 4.153
-        },
-        {
-          "word": "full",
-          "start": 4.153,
-          "end": 4.456
-        },
-        {
-          "word": "network",
-          "start": 4.456,
-          "end": 4.988
-        },
-        {
-          "word": "bandwidth",
-          "start": 4.988,
-          "end": 5.672
+          "word": "parallel",
+          "start": 7.127,
+          "end": 7.763
         },
         {
           "word": "with",
-          "start": 5.672,
-          "end": 5.976
+          "start": 7.763,
+          "end": 8.081
         },
         {
-          "word": "near",
-          "start": 5.976,
-          "end": 6.28
-        },
-        {
-          "word": "zero",
-          "start": 6.28,
-          "end": 6.584
+          "word": "SIMD",
+          "start": 8.081,
+          "end": 8.399
         },
         {
           "word": "CPU",
-          "start": 6.584,
-          "end": 6.812
+          "start": 8.399,
+          "end": 8.638
         },
         {
-          "word": "overhead.",
-          "start": 6.812,
-          "end": 7.495
+          "word": "instructions.",
+          "start": 8.638,
+          "end": 9.671
         }
       ],
-      "startFrame": 798
+      "startFrame": 521
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "Use row databases for point lookups and transactions, but reach for columnar engines whenever you need blazing fast aggregations across millions of rows.",
+      "props": {
+        "title": "Choosing the Right Storage Engine",
+        "items": [
+          "Use Row Storage (OLTP) for user authentication and payments",
+          "Use Columnar (OLAP) for analytics, logs, and telemetry metrics",
+          "Columnar achieves 90% disk compression on repetitive data",
+          "Powers modern engines like ClickHouse, DuckDB, and Snowflake"
+        ]
+      },
+      "audioFile": "audio/scene_4.mp3",
+      "durationSec": 9.83,
+      "durationInFrames": 295,
+      "words": [
+        {
+          "word": "Use",
+          "start": 0.05,
+          "end": 0.266
+        },
+        {
+          "word": "row",
+          "start": 0.266,
+          "end": 0.482
+        },
+        {
+          "word": "databases",
+          "start": 0.482,
+          "end": 1.13
+        },
+        {
+          "word": "for",
+          "start": 1.13,
+          "end": 1.346
+        },
+        {
+          "word": "point",
+          "start": 1.346,
+          "end": 1.706
+        },
+        {
+          "word": "lookups",
+          "start": 1.706,
+          "end": 2.209
+        },
+        {
+          "word": "and",
+          "start": 2.209,
+          "end": 2.425
+        },
+        {
+          "word": "transactions,",
+          "start": 2.425,
+          "end": 3.361
+        },
+        {
+          "word": "but",
+          "start": 3.361,
+          "end": 3.577
+        },
+        {
+          "word": "reach",
+          "start": 3.577,
+          "end": 3.937
+        },
+        {
+          "word": "for",
+          "start": 3.937,
+          "end": 4.153
+        },
+        {
+          "word": "columnar",
+          "start": 4.153,
+          "end": 4.729
+        },
+        {
+          "word": "engines",
+          "start": 4.729,
+          "end": 5.233
+        },
+        {
+          "word": "whenever",
+          "start": 5.233,
+          "end": 5.808
+        },
+        {
+          "word": "you",
+          "start": 5.808,
+          "end": 6.024
+        },
+        {
+          "word": "need",
+          "start": 6.024,
+          "end": 6.312
+        },
+        {
+          "word": "blazing",
+          "start": 6.312,
+          "end": 6.816
+        },
+        {
+          "word": "fast",
+          "start": 6.816,
+          "end": 7.104
+        },
+        {
+          "word": "aggregations",
+          "start": 7.104,
+          "end": 7.968
+        },
+        {
+          "word": "across",
+          "start": 7.968,
+          "end": 8.4
+        },
+        {
+          "word": "millions",
+          "start": 8.4,
+          "end": 8.975
+        },
+        {
+          "word": "of",
+          "start": 8.975,
+          "end": 9.119
+        },
+        {
+          "word": "rows.",
+          "start": 9.119,
+          "end": 9.479
+        }
+      ],
+      "startFrame": 822
     },
     {
       "id": "scene_5",
       "type": "OutroCard",
-      "narration": "Drop a like, subscribe for daily systems engineering breakdowns, and follow me on Twitter at mashukjim.",
+      "narration": "Drop a like, subscribe for daily database engineering breakdowns, and follow me on Twitter at mashukjim.",
       "props": {
-        "title": "Master High-Throughput Engineering",
-        "subtitle": "Daily Architecture & Low-Latency Deep Dives",
+        "title": "Master Big Data Architecture",
+        "subtitle": "Daily Database Internals & Performance Optimization",
         "twitterHandle": "@mashukjim",
         "youtubePrompt": "Like & Subscribe"
       },
       "audioFile": "audio/scene_5.mp3",
-      "durationSec": 6.33,
-      "durationInFrames": 190,
+      "durationSec": 6.25,
+      "durationInFrames": 187,
       "words": [
         {
           "word": "Drop",
           "start": 0.05,
-          "end": 0.32
+          "end": 0.313
         },
         {
           "word": "a",
-          "start": 0.32,
-          "end": 0.387
+          "start": 0.313,
+          "end": 0.378
         },
         {
           "word": "like,",
-          "start": 0.387,
-          "end": 0.724
+          "start": 0.378,
+          "end": 0.707
         },
         {
           "word": "subscribe",
-          "start": 0.724,
-          "end": 1.33
+          "start": 0.707,
+          "end": 1.298
         },
         {
           "word": "for",
-          "start": 1.33,
-          "end": 1.533
+          "start": 1.298,
+          "end": 1.495
         },
         {
           "word": "daily",
-          "start": 1.533,
-          "end": 1.87
+          "start": 1.495,
+          "end": 1.823
         },
         {
-          "word": "systems",
-          "start": 1.87,
-          "end": 2.341
+          "word": "database",
+          "start": 1.823,
+          "end": 2.349
         },
         {
           "word": "engineering",
-          "start": 2.341,
-          "end": 3.083
+          "start": 2.349,
+          "end": 3.071
         },
         {
           "word": "breakdowns,",
-          "start": 3.083,
-          "end": 3.824
+          "start": 3.071,
+          "end": 3.794
         },
         {
           "word": "and",
-          "start": 3.824,
-          "end": 4.026
+          "start": 3.794,
+          "end": 3.991
         },
         {
           "word": "follow",
-          "start": 4.026,
-          "end": 4.431
+          "start": 3.991,
+          "end": 4.385
         },
         {
           "word": "me",
-          "start": 4.431,
-          "end": 4.565
+          "start": 4.385,
+          "end": 4.516
         },
         {
           "word": "on",
-          "start": 4.565,
-          "end": 4.7
+          "start": 4.516,
+          "end": 4.647
         },
         {
           "word": "Twitter",
-          "start": 4.7,
-          "end": 5.172
+          "start": 4.647,
+          "end": 5.107
         },
         {
           "word": "at",
-          "start": 5.172,
-          "end": 5.307
+          "start": 5.107,
+          "end": 5.239
         },
         {
           "word": "mashukjim.",
-          "start": 5.307,
-          "end": 5.981
+          "start": 5.239,
+          "end": 5.895
         }
       ],
-      "startFrame": 1033
+      "startFrame": 1117
     }
   ],
-  "totalDurationFrames": 1223,
-  "totalDurationSec": 40.77
+  "totalDurationFrames": 1304,
+  "totalDurationSec": 43.47
 }

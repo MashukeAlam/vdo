@@ -1,0 +1,93 @@
+{
+  "title": "Why ClickHouse Crushes Postgres on Big Data",
+  "aspectRatio": "9:16",
+  "theme": "cloud-cyan",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Running an aggregation over a hundred million rows can take a minute in Postgres, but eighty milliseconds in ClickHouse. Why?",
+      "props": {
+        "title": "Row vs Columnar Storage",
+        "subtitle": "Why ClickHouse & DuckDB Crush Postgres on Analytics",
+        "badge": "ANALYTICAL DATABASE ENGINES",
+        "tags": ["ClickHouse", "PostgreSQL", "DuckDB", "BigData"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "Postgres stores data by row, pulling dozens of unused columns into CPU cache. ClickHouse stores each column in separate contiguous files on disk.",
+      "props": {
+        "title": "Row-Oriented vs Column-Oriented",
+        "leftTitle": "Row Storage (Postgres/MySQL)",
+        "leftPoints": [
+          "Stores entire row tuples together in 8KB blocks",
+          "Wastes memory loading irrelevant columns into cache",
+          "Poor compression due to mixed data types"
+        ],
+        "rightTitle": "Columnar (ClickHouse/DuckDB)",
+        "rightPoints": [
+          "Reads only the specific columns needed by query",
+          "Dense arrays enable extreme 10x LZ4 compression",
+          "Unlocks SIMD hardware vectorized processing"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "By loading only the queried column, ClickHouse slashes disk I/O by ninety percent and processes values in parallel with SIMD CPU instructions.",
+      "props": {
+        "title": "Columnar Vectorized Execution",
+        "activeStepIndex": 2,
+        "steps": [
+          {
+            "title": "SQL Aggregation",
+            "desc": "SELECT avg(latency) FROM metrics_table"
+          },
+          {
+            "title": "Selective Column Fetch",
+            "desc": "Reads only 'latency' column, skipping all metadata"
+          },
+          {
+            "title": "SIMD Vector Batching",
+            "desc": "Processes thousands of numbers per CPU cycle"
+          },
+          {
+            "title": "Sub-Second Result",
+            "desc": "Delivers query results in milliseconds"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "Use row databases for point lookups and transactions, but reach for columnar engines whenever you need blazing fast aggregations across millions of rows.",
+      "props": {
+        "title": "Choosing the Right Storage Engine",
+        "items": [
+          "Use Row Storage (OLTP) for user authentication and payments",
+          "Use Columnar (OLAP) for analytics, logs, and telemetry metrics",
+          "Columnar achieves 90% disk compression on repetitive data",
+          "Powers modern engines like ClickHouse, DuckDB, and Snowflake"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily database engineering breakdowns, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master Big Data Architecture",
+        "subtitle": "Daily Database Internals & Performance Optimization",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

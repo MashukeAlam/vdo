@@ -942,3 +942,45 @@ Drop your questions or feedback below! 👇
 🔔 Like & Subscribe for daily software engineering & AI deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-14,How Databases Never Lose Data on Sudden Crash #Shorts,C:\Projects\Others\vdo\projects\write_ahead_log_wal.json,Shorts,38.8,AQPoIw1WmIM,https://www.youtube.com/shorts/AQPoIw1WmIM,https://youtu.be/AQPoIw1WmIM,Uploaded (public),Pending (Quota Exceeded),"How Databases Never Lose Data on Sudden Crash
+
+In this video, we explore How Databases Never Lose Data on Sudden Crash.
+
+📌 Key Highlights:
+• If your server loses power while writing to disk, why doesn't your database corrupt? The s...
+• Random disk writes across data pages are slow and vulnerable to partial writes. Instead, d...
+• Transactions commit the second their WAL entry hits persistent disk. If power fails, the e...
+• WAL turns fragile random disk updates into high-speed sequential writes, powering PostgreS...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on How Databases Never Lose Data on Sudden Crash?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-14,Why ClickHouse Crushes Postgres on Big Data #Shorts,C:\Projects\Others\vdo\projects\row_vs_columnar_storage.json,Shorts,40.0,O12a56NiRnA,https://www.youtube.com/shorts/O12a56NiRnA,https://youtu.be/O12a56NiRnA,Uploaded (public),Pending (Quota Exceeded),"Why ClickHouse Crushes Postgres on Big Data
+
+In this video, we explore Why ClickHouse Crushes Postgres on Big Data.
+
+📌 Key Highlights:
+• Running an aggregation over a hundred million rows can take a minute in Postgres, but eigh...
+• Postgres stores data by row, pulling dozens of unused columns into CPU cache. ClickHouse s...
+• By loading only the queried column, ClickHouse slashes disk I/O by ninety percent and proc...
+• Use row databases for point lookups and transactions, but reach for columnar engines whene...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on Why ClickHouse Crushes Postgres on Big Data?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
