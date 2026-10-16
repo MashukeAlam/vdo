@@ -984,3 +984,339 @@ Drop your questions or feedback below! 👇
 🔔 Like & Subscribe for daily software engineering & AI deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-16,Why CPU Cache Is 200x Faster Than RAM #Shorts,projects/cpu_cache_l1_l2_l3.json,Shorts,48.1,2ZrTouAKzd0,https://www.youtube.com/shorts/2ZrTouAKzd0,https://youtu.be/2ZrTouAKzd0,Uploaded (public),Pending (Quota Exceeded),"Why CPU Cache Is 200x Faster Than RAM
+
+In this video, we explore Why CPU Cache Is 200x Faster Than RAM.
+
+📌 Key Highlights:
+• Your five gigahertz CPU can execute billions of instructions per second, yet it spends nin...
+• L1 cache is etched directly into the processor core using static RAM, delivering data in j...
+• To bridge this massive gap, modern chips use hierarchical caches. The CPU checks ultra-fas...
+• This is why writing cache-conscious code with contiguous vectors instead of pointer-chasin...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on Why CPU Cache Is 200x Faster Than RAM?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-16,Why Distributed Transactions Are A Nightmare (2PC) #Shorts,C:\Projects\Others\vdo\projects/two_phase_commit_distributed.json,Shorts,46.9,wWmX_e158xs,https://www.youtube.com/shorts/wWmX_e158xs,https://youtu.be/wWmX_e158xs,Uploaded (public),Pending (Quota Exceeded),"Why Distributed Transactions Are A Nightmare (2PC)
+
+In this video, we explore Why Distributed Transactions Are A Nightmare (2PC).
+
+📌 Key Highlights:
+• How do distributed databases guarantee money leaves your bank and arrives in an external a...
+• In phase one, a coordinator asks every participating database to prepare and lock the requ...
+• While Two-Phase Commit guarantees absolute ACID consistency, it is a blocking protocol. If...
+• That is why modern high-scale microservices ditch Two-Phase Commit for the Saga Pattern, u...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on Why Distributed Transactions Are A Nightmare (2PC)?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-16,Why Multiplayer Games NEVER Use TCP #Shorts,C:\Projects\Others\vdo\projects/why_multiplayer_games_use_udp.json,Shorts,48.1,icD2ECcq4Dw,https://www.youtube.com/shorts/icD2ECcq4Dw,https://youtu.be/icD2ECcq4Dw,Uploaded (public),Pending (Quota Exceeded),"Why Multiplayer Games NEVER Use TCP
+
+In this video, we explore Why Multiplayer Games NEVER Use TCP.
+
+📌 Key Highlights:
+• Why would a single lost packet in TCP completely freeze a fast-paced multiplayer game, whi...
+• TCP guarantees that every single byte arrives in perfect order. If packet four drops, the ...
+• In a first-person shooter, knowing where your enemy stood fifty milliseconds ago is useles...
+• Games build their own custom reliability layer on top of UDP, retransmitting critical even...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on Why Multiplayer Games NEVER Use TCP?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-16,How DNS Resolves Any Website in 20ms #Shorts,C:\Projects\Others\vdo\projects/how_dns_works_root_servers.json,Shorts,48.8,1di2oJkdDUw,https://www.youtube.com/shorts/1di2oJkdDUw,https://youtu.be/1di2oJkdDUw,Uploaded (public),Pending (Quota Exceeded),"How DNS Resolves Any Website in 20ms
+
+In this video, we explore How DNS Resolves Any Website in 20ms.
+
+📌 Key Highlights:
+• What actually happens behind the scenes in the twenty milliseconds between typing a web ad...
+• Your computer queries a recursive resolver. If uncached, the resolver asks one of thirteen...
+• While authoritative nameservers hold the ground truth, recursive resolvers cache results u...
+• Thanks to BGP Anycast routing, hundreds of physical root server mirrors operate worldwide ...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on How DNS Resolves Any Website in 20ms?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-16,"Why Git Stores Snapshots, Not Diffs #Shorts",C:\Projects\Others\vdo\projects/why_git_stores_snapshots_not_diffs.json,Shorts,46.2,a__RtQ8Lehc,https://www.youtube.com/shorts/a__RtQ8Lehc,https://youtu.be/a__RtQ8Lehc,Uploaded (public),Pending (Quota Exceeded),"Why Git Stores Snapshots, Not Diffs
+
+In this video, we explore Why Git Stores Snapshots, Not Diffs.
+
+📌 Key Highlights:
+• Most developers believe Git saves incremental line-by-line file diffs like older version c...
+• Older systems like Subversion record delta changes between revisions. Git takes a complete...
+• Every file is hashed into an immutable blob. Tree objects record folder directories, and c...
+• Because unchanged files simply reuse identical SHA hashes across commits, snapshots consum...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on Why Git Stores Snapshots, Not Diffs?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-16,Why GPUs Destroy CPUs at Matrix Math #Shorts,C:\Projects\Others\vdo\projects/gpu_vs_cpu_matrix_math.json,Shorts,47.7,5qTmrGfXshY,https://www.youtube.com/shorts/5qTmrGfXshY,https://youtu.be/5qTmrGfXshY,Uploaded (public),Pending (Quota Exceeded),"Why GPUs Destroy CPUs at Matrix Math
+
+In this video, we explore Why GPUs Destroy CPUs at Matrix Math.
+
+📌 Key Highlights:
+• Why can a five hundred dollar consumer graphics card train neural networks hundreds of tim...
+• A CPU dedicates massive silicon area to branch prediction, out-of-order execution, and mul...
+• Matrix multiplication breaks into independent dot products. GPUs load entire matrix tiles ...
+• When paired with high-bandwidth memory delivering terabytes per second, GPUs turn slow lin...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on Why GPUs Destroy CPUs at Matrix Math?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-16,Why Kubernetes Depends on etcd (Not Postgres) #Shorts,C:\Projects\Others\vdo\projects/why_kubernetes_uses_etcd.json,Shorts,48.5,aymsNTQzcK4,https://www.youtube.com/shorts/aymsNTQzcK4,https://youtu.be/aymsNTQzcK4,Uploaded (public),Pending (Quota Exceeded),"Why Kubernetes Depends on etcd (Not Postgres)
+
+In this video, we explore Why Kubernetes Depends on etcd (Not Postgres).
+
+📌 Key Highlights:
+• Kubernetes orchestrates millions of production containers worldwide. So why does its entir...
+• Postgres excels at complex SQL queries and relational joins, but active-passive replicatio...
+• etcd's secret weapon is the Watch API. Instead of the Kubernetes API server hammering a da...
+• By trading complex relational features for strong consistency and reactive event streaming...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on Why Kubernetes Depends on etcd (Not Postgres)?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-16,How LLMs Know Word Order: RoPE #Shorts,C:\Projects\Others\vdo\projects/rope_rotary_position_embeddings.json,Shorts,48.1,_oCO4LlITtk,https://www.youtube.com/shorts/_oCO4LlITtk,https://youtu.be/_oCO4LlITtk,Uploaded (public),Pending (Quota Exceeded),"How LLMs Know Word Order: RoPE
+
+In this video, we explore How LLMs Know Word Order: RoPE.
+
+📌 Key Highlights:
+• Self-attention processes all words simultaneously. So how does an LLM know that 'dog bites...
+• Instead of adding fixed position vectors to token embeddings, RoPE rotates query and key v...
+• When calculating attention, the dot product between two rotated vectors depends solely on ...
+• By multiplying attention vectors by orthogonal rotation matrices, RoPE gives modern AI mod...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on How LLMs Know Word Order: RoPE?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-16,How Node.js Handles 100K Requests on One Thread #Shorts,C:\Projects\Others\vdo\projects/nodejs_event_loop_epoll.json,Shorts,49.6,DGac1EpoQ7o,https://www.youtube.com/shorts/DGac1EpoQ7o,https://youtu.be/DGac1EpoQ7o,Uploaded (public),Pending (Quota Exceeded),"How Node.js Handles 100K Requests on One Thread
+
+In this video, we explore How Node.js Handles 100K Requests on One Thread.
+
+📌 Key Highlights:
+• How can Node.js serve over one hundred thousand concurrent HTTP connections when JavaScrip...
+• When a network request arrives, Node registers the socket with the operating system using ...
+• Traditional servers like Apache spawn a heavy operating system thread per request, wasting...
+• The golden rule of Node.js is simple: never block the event loop with heavy CPU computatio...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on How Node.js Handles 100K Requests on One Thread?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-16,CAP Theorem: The Unbreakable Rule #Shorts,C:\Projects\Others\vdo\projects/cap_theorem_explained.json,Shorts,48.5,Z6wQ8RgtUfM,https://www.youtube.com/shorts/Z6wQ8RgtUfM,https://youtu.be/Z6wQ8RgtUfM,Uploaded (public),Pending (Quota Exceeded),"CAP Theorem: The Unbreakable Rule
+
+In this video, we explore CAP Theorem: The Unbreakable Rule.
+
+📌 Key Highlights:
+• When a backhoe cuts an undersea fiber cable between two data centers, why is it mathematic...
+• In distributed networks, partitions are inevitable. When node A cannot communicate with no...
+• A CP database like CockroachDB or Zookeeper rejects writes to guarantee identical data eve...
+• Because physical network partitions are guaranteed in the real world, you never actually c...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on CAP Theorem: The Unbreakable Rule?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-16,How Virtual Memory Protects RAM #Shorts,C:\Projects\Others\vdo\projects/virtual_memory_paging_mmu.json,Shorts,49.2,t8hb9dK0GS4,https://www.youtube.com/shorts/t8hb9dK0GS4,https://youtu.be/t8hb9dK0GS4,Uploaded (public),Pending (Quota Exceeded),"How Virtual Memory Protects RAM
+
+In this video, we explore How Virtual Memory Protects RAM.
+
+📌 Key Highlights:
+• Why can't a rogue background program or buggy web browser read your sensitive passwords di...
+• Every application runs in an illusion, believing it owns all sixty-four gigabytes of memor...
+• In ancient real-mode computing, any program could overwrite another program's memory. Virt...
+• Beyond security, paging enables lazy allocation, shared memory libraries, and swapping ina...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on How Virtual Memory Protects RAM?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-16,Why AI Can't Count Letters: Tokenization #Shorts,C:\Projects\Others\vdo\projects/llm_tokenization_bpe.json,Shorts,47.7,khOChQbZFHs,https://www.youtube.com/shorts/khOChQbZFHs,https://youtu.be/khOChQbZFHs,Uploaded (public),Pending (Quota Exceeded),"Why AI Can't Count Letters: Tokenization
+
+In this video, we explore Why AI Can't Count Letters: Tokenization.
+
+📌 Key Highlights:
+• Why do frontier AI models like ChatGPT and Claude struggle to count how many letter R's ar...
+• Humans read words letter by letter. LLMs never see characters. Instead, a tokenizer chunks...
+• Byte-Pair Encoding starts with raw bytes and iteratively merges the most frequent adjacent...
+• Tokenization makes models dramatically faster and cheaper to run, but it also creates spel...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on Why AI Can't Count Letters: Tokenization?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-16,Database Sharding: Scaling Past 10TB #Shorts,C:\Projects\Others\vdo\projects/database_sharding_patterns.json,Shorts,47.3,s6rCw2fe3Ko,https://www.youtube.com/shorts/s6rCw2fe3Ko,https://youtu.be/s6rCw2fe3Ko,Uploaded (public),Pending (Quota Exceeded),"Database Sharding: Scaling Past 10TB
+
+In this video, we explore Database Sharding: Scaling Past 10TB.
+
+📌 Key Highlights:
+• What happens when your SQL database exceeds the disk space, memory, and IOPS of the bigges...
+• Sharding splits your tables horizontally across independent database instances. A routing ...
+• Vertical scaling is simple but eventually hits hardware limits and astronomical cloud bill...
+• Sharding unlocks limitless scale, but it forces trade-offs: cross-shard joins become impos...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on Database Sharding: Scaling Past 10TB?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-16,Why TLS 1.3 Is Twice As Fast As TLS 1.2 #Shorts,C:\Projects\Others\vdo\projects/tls13_zero_rtt_handshake.json,Shorts,48.1,ByXBH0j0kjc,https://www.youtube.com/shorts/ByXBH0j0kjc,https://youtu.be/ByXBH0j0kjc,Uploaded (public),Pending (Quota Exceeded),"Why TLS 1.3 Is Twice As Fast As TLS 1.2
+
+In this video, we explore Why TLS 1.3 Is Twice As Fast As TLS 1.2.
+
+📌 Key Highlights:
+• Every HTTPS connection on earth requires a cryptographic handshake. Here is how TLS versio...
+• Under TLS 1.2, establishing an encrypted session required two round-trips: negotiating cip...
+• In the 1-RTT flow, the browser sends its cryptographic key share inside the initial Client...
+• By stripping away insecure legacy algorithms like RSA key exchange and slashing handshake ...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on Why TLS 1.3 Is Twice As Fast As TLS 1.2?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-16,"Why Uber Abandoned 4,000 Microservices #Shorts",C:\Projects\Others\vdo\projects/uber_microservices_to_doma.json,Shorts,47.7,ZNM9_nulPiQ,https://www.youtube.com/shorts/ZNM9_nulPiQ,https://youtu.be/ZNM9_nulPiQ,Uploaded (public),Pending (Quota Exceeded),"Why Uber Abandoned 4,000 Microservices
+
+In this video, we explore Why Uber Abandoned 4,000 Microservices.
+
+📌 Key Highlights:
+• After scaling to four thousand microservices, Uber hit microservice hell. Debugging a sing...
+• To survive the chaos, Uber introduced DOMA: Domain-Oriented Microservice Architecture. Ins...
+• Unrestricted microservices led to circular dependencies and cascading outages. DOMA enforc...
+• Microservices are not a silver bullet. Without disciplined domain boundaries, stable API f...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on Why Uber Abandoned 4,000 Microservices?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-16,How BitTorrent Works Without a Server #Shorts,C:\Projects\Others\vdo\projects/how_bittorrent_works.json,Shorts,48.8,NM25OgXQNxY,https://www.youtube.com/shorts/NM25OgXQNxY,https://youtu.be/NM25OgXQNxY,Uploaded (public),Pending (Quota Exceeded),"How BitTorrent Works Without a Server
+
+In this video, we explore How BitTorrent Works Without a Server.
+
+📌 Key Highlights:
+• How do millions of strangers download terabytes of data simultaneously without a single ce...
+• Instead of downloading one giant file, BitTorrent splits files into thousands of cryptogra...
+• Traditional servers crash when traffic spikes because bandwidth is exhausted. In a BitTorr...
+• Thanks to the Distributed Hash Table eliminating centralized trackers and game-theoretic t...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on How BitTorrent Works Without a Server?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"

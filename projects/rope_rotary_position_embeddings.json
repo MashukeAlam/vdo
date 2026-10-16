@@ -1,0 +1,81 @@
+{
+  "title": "How LLMs Know Word Order: RoPE",
+  "aspectRatio": "9:16",
+  "theme": "cyberpunk-ai",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Self-attention processes all words simultaneously. So how does an LLM know that 'dog bites man' is completely different from 'man bites dog'? Meet Rotary Position Embeddings.",
+      "props": {
+        "title": "How LLMs Know Word Order: RoPE",
+        "subtitle": "Why LLaMA, DeepSeek, and Mistral abandoned absolute embeddings",
+        "badge": "TRANSFORMER ARCHITECTURE",
+        "tags": ["RoPE", "Transformers", "LLM", "DeepLearning"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "MathVisualizer",
+      "narration": "Instead of adding fixed position vectors to token embeddings, RoPE rotates query and key vectors in a two-dimensional complex plane by an angle directly proportional to each token's sequence position.",
+      "props": {
+        "title": "2D Rotary Transformation",
+        "formula": "R_{\\Theta, m}^d = \\begin{pmatrix} \\cos m\\theta_i & -\\sin m\\theta_i \\\\ \\sin m\\theta_i & \\cos m\\theta_i \\end{pmatrix}",
+        "explanation": "Rotating Query and Key vectors encodes their relative distance directly into the inner product.",
+        "variables": [
+          { "symbol": "m", "meaning": "Token index in the sequence" },
+          { "symbol": "\\theta_i", "meaning": "Frequency angle 10000^{-2(i-1)/d}" },
+          { "symbol": "R", "meaning": "Orthogonal rotation matrix" }
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ComparisonCard",
+      "narration": "When calculating attention, the dot product between two rotated vectors depends solely on their relative distance, allowing the model to naturally generalize to long unseen context windows.",
+      "props": {
+        "title": "Absolute vs Rotary Position",
+        "leftTitle": "Absolute Embeddings (GPT-2)",
+        "leftPoints": [
+          "Adds static vector to token embedding",
+          "Fails to capture relative distance well",
+          "Hard limit on maximum context length"
+        ],
+        "rightTitle": "Rotary Embeddings (RoPE)",
+        "rightPoints": [
+          "Rotates vectors preserving geometric norms",
+          "Relative distance decays naturally with distance",
+          "Scales smoothly from 4K to 128K+ tokens"
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "By multiplying attention vectors by orthogonal rotation matrices, RoPE gives modern AI models seamless long-context reasoning with zero extra memory overhead or trainable weights.",
+      "props": {
+        "title": "The Power of RoPE in Modern AI",
+        "items": [
+          "Preserves dot-product decay over token distances",
+          "Requires zero additional learned parameters",
+          "Enables context extension via YaRN and RoPE scaling",
+          "Standard in LLaMA-3, DeepSeek-V3, Mistral, and Qwen"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily AI and transformer deep dives, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master Frontier AI Architecture",
+        "subtitle": "Daily Machine Learning Math & Transformer Engineering",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

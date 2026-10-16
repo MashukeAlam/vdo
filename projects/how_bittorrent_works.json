@@ -1,0 +1,93 @@
+{
+  "title": "How BitTorrent Works Without a Server",
+  "aspectRatio": "9:16",
+  "theme": "cloud-cyan",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "How do millions of strangers download terabytes of data simultaneously without a single central server crashing or running out of bandwidth? Meet BitTorrent, the peer-to-peer masterpiece.",
+      "props": {
+        "title": "How BitTorrent Works",
+        "subtitle": "Decentralized swarms, Distributed Hash Tables, and the Tit-for-Tat algorithm",
+        "badge": "PEER-TO-PEER PROTOCOLS",
+        "tags": ["BitTorrent", "P2P", "Networking", "Distributed"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ArchitectureFlow",
+      "narration": "Instead of downloading one giant file, BitTorrent splits files into thousands of cryptographic pieces. Your client downloads rare pieces from dozens of peers in parallel while simultaneously uploading pieces you already have.",
+      "props": {
+        "title": "The BitTorrent Swarm Pipeline",
+        "activeStepIndex": 2,
+        "steps": [
+          {
+            "title": "1. Magnet Link",
+            "desc": "Cryptographic info-hash locates peers in the DHT ring"
+          },
+          {
+            "title": "2. Swarm Discovery",
+            "desc": "Connects to peer swarm without centralized trackers"
+          },
+          {
+            "title": "3. Rarest-First Pieces",
+            "desc": "Downloads rarest file chunks from multiple peers at once"
+          },
+          {
+            "title": "4. Tit-for-Tat Uploading",
+            "desc": "Shares completed pieces back to swarm to maximize speed"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ComparisonCard",
+      "narration": "Traditional servers crash when traffic spikes because bandwidth is exhausted. In a BitTorrent swarm, every new downloader becomes an uploader, making the network faster as demand grows.",
+      "props": {
+        "title": "Centralized Server vs P2P Swarm",
+        "leftTitle": "Client-Server (HTTP / CDN)",
+        "leftPoints": [
+          "Single point of failure and bandwidth bottleneck",
+          "Costs skyrocket as traffic spikes",
+          "Server crashes under viral flash crowds"
+        ],
+        "rightTitle": "BitTorrent Swarm",
+        "rightPoints": [
+          "Every downloader actively uploads pieces",
+          "Total bandwidth scales automatically with peers",
+          "Gets faster the more popular the download becomes"
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "Thanks to the Distributed Hash Table eliminating centralized trackers and game-theoretic tit-for-tat punishing freeloaders, BitTorrent remains one of the most resilient protocols ever engineered.",
+      "props": {
+        "title": "The Genius of BitTorrent",
+        "items": [
+          "Rarest-first piece selection prevents swarm extinction",
+          "Tit-for-tat choking algorithm rewards generous uploaders",
+          "Kademlia Distributed Hash Table (DHT) runs trackerless",
+          "Used by Facebook, Twitter, and Blizzard to distribute server code"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily peer-to-peer and networking deep dives, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master Distributed Protocols",
+        "subtitle": "Daily Peer-to-Peer Architecture & Low-Level Networking",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

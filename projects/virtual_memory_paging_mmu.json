@@ -1,0 +1,93 @@
+{
+  "title": "How Virtual Memory Protects RAM",
+  "aspectRatio": "9:16",
+  "theme": "terminal-matrix",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Why can't a rogue background program or buggy web browser read your sensitive passwords directly out of physical RAM? Here is how virtual memory protects modern computers.",
+      "props": {
+        "title": "Virtual Memory & Hardware Paging",
+        "subtitle": "How the OS and MMU isolate memory across running processes",
+        "badge": "OPERATING SYSTEM INTERNALS",
+        "tags": ["Linux", "OperatingSystems", "Memory", "Security"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ArchitectureFlow",
+      "narration": "Every application runs in an illusion, believing it owns all sixty-four gigabytes of memory. In hardware, the Memory Management Unit translates every virtual address into physical RAM via page tables.",
+      "props": {
+        "title": "The MMU Address Translation Pipeline",
+        "activeStepIndex": 2,
+        "steps": [
+          {
+            "title": "1. Virtual Address Request",
+            "desc": "Application reads pointer address 0x7FFF0040"
+          },
+          {
+            "title": "2. TLB Hardware Check",
+            "desc": "Translation Lookaside Buffer checks cached mappings (1ns)"
+          },
+          {
+            "title": "3. Page Table Walk",
+            "desc": "Multi-level page table resolves 4KB virtual-to-physical frame"
+          },
+          {
+            "title": "4. Physical RAM Access",
+            "desc": "Hardware fetches isolated data byte from DDR5 RAM"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ComparisonCard",
+      "narration": "In ancient real-mode computing, any program could overwrite another program's memory. Virtual memory establishes hardware-enforced boundaries: attempting an unauthorized access instantly triggers a segmentation fault.",
+      "props": {
+        "title": "Real-Mode vs Protected Virtual Paging",
+        "leftTitle": "Raw Physical Addressing",
+        "leftPoints": [
+          "Direct pointers to physical memory chips",
+          "One program crash freezes the entire machine",
+          "Zero process isolation or memory security"
+        ],
+        "rightTitle": "Virtual Memory Paging",
+        "rightPoints": [
+          "Each process has isolated 48-bit address space",
+          "Hardware MMU blocks unauthorized cross-process reads",
+          "Triggers SIGSEGV to kill rogue programs safely"
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "Beyond security, paging enables lazy allocation, shared memory libraries, and swapping inactive pages to NVMe disks, allowing you to run more software than physical RAM can hold.",
+      "props": {
+        "title": "Superpowers of Virtual Memory",
+        "items": [
+          "Complete hardware process sandboxing and memory safety",
+          "Lazy memory allocation only commits RAM when touched",
+          "Copy-on-write enables instant fork() with zero memory duplication",
+          "Swap files prevent out-of-memory kernel panics"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily Linux kernel and low-level deep dives, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master Operating System Internals",
+        "subtitle": "Daily Linux Kernel, Virtual Memory & Silicon Architecture",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

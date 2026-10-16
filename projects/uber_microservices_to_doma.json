@@ -1,0 +1,95 @@
+{
+  "title": "Why Uber Abandoned 4,000 Microservices",
+  "aspectRatio": "9:16",
+  "theme": "incident-amber",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "After scaling to four thousand microservices, Uber hit microservice hell. Debugging a single ride request required tracing through fifty cascading services across fragmented teams. Here is why they pivoted to DOMA.",
+      "props": {
+        "title": "Why Uber Abandoned 4,000 Microservices",
+        "subtitle": "How Domain-Oriented Microservice Architecture solved microservice sprawl",
+        "badge": "ENTERPRISE SYSTEM DESIGN",
+        "tags": ["Uber", "Microservices", "SystemDesign", "DOMA"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ArchitectureFlow",
+      "narration": "To survive the chaos, Uber introduced DOMA: Domain-Oriented Microservice Architecture. Instead of independent microservices calling each other randomly, services are grouped into bounded domains behind strict gateway facades.",
+      "props": {
+        "title": "Uber's DOMA Architecture Hierarchy",
+        "activeStepIndex": 1,
+        "steps": [
+          {
+            "title": "1. Business Domains",
+            "desc": "Group related services into domains (e.g. Rider, Driver, Maps)"
+          },
+          {
+            "title": "2. Gateway Facades",
+            "desc": "Single public API entrypoint hiding internal microservices"
+          },
+          {
+            "title": "3. Layered Dependencies",
+            "desc": "Strict rule: services can only call lower architectural layers"
+          },
+          {
+            "title": "4. Extension Points",
+            "desc": "Plugins allow custom business logic without modifying core code"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ComparisonCard",
+      "narration": "Unrestricted microservices led to circular dependencies and cascading outages. DOMA enforces strict layering: higher-level product features cannot be called by foundational infrastructure services.",
+      "props": {
+        "title": "Microservice Chaos vs DOMA",
+        "leftTitle": "Unrestricted Sprawl",
+        "leftPoints": [
+          "4,000 uncoordinated microservices",
+          "Circular dependency spaghetti graphs",
+          "Impossible root-cause analysis during outages",
+          "Fragmented ownership across hundreds of teams"
+        ],
+        "rightTitle": "Uber DOMA",
+        "rightPoints": [
+          "Grouped into clean functional domains",
+          "Strict layered dependency rules",
+          "Public gateway APIs abstract internal complexity",
+          "Clear boundary ownership and stable contracts"
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "Microservices are not a silver bullet. Without disciplined domain boundaries, stable API facades, and architectural layering, thousands of services simply reproduce an unmaintainable distributed monolith.",
+      "props": {
+        "title": "Lessons from Uber's DOMA",
+        "items": [
+          "Don't build microservices without clear bounded contexts",
+          "Use gateway facades to hide internal implementation churn",
+          "Enforce layer hierarchies to eliminate circular call graphs",
+          "Architecture must mirror business domains, not team egos"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily real-world system architecture breakdowns, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master Enterprise Architecture",
+        "subtitle": "Daily System Design, Microservices & Real-World Engineering",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "title": "Why AI Can't Count Letters: Tokenization",
+  "aspectRatio": "9:16",
+  "theme": "cyberpunk-ai",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Why do frontier AI models like ChatGPT and Claude struggle to count how many letter R's are inside the word strawberry? The secret isn't a lack of intelligence: it is Byte-Pair Encoding.",
+      "props": {
+        "title": "Why AI Can't Count Letters",
+        "subtitle": "How Byte-Pair Encoding (BPE) blinds LLMs to character boundaries",
+        "badge": "LLM INFERENCE QUIRKS",
+        "tags": ["Tokenization", "LLM", "NLP", "BPE"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "Humans read words letter by letter. LLMs never see characters. Instead, a tokenizer chunks text into numerical token IDs based on frequent byte sequences.",
+      "props": {
+        "title": "Human Characters vs Model Tokens",
+        "leftTitle": "Human Perception",
+        "leftPoints": [
+          "Sees individual letters: s - t - r - a - w - b - e - r - r - y",
+          "Can trivially count three 'r' characters",
+          "Understands syllable structure and spelling directly"
+        ],
+        "rightTitle": "Tokenizer Output (BPE)",
+        "rightPoints": [
+          "Chunks into tokens: ['straw', 'berry']",
+          "Represented as numbers: [496, 675]",
+          "Model never sees the individual letters at all"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "Byte-Pair Encoding starts with raw bytes and iteratively merges the most frequent adjacent byte pairs into a fifty-thousand token vocabulary, optimizing compression over character awareness.",
+      "props": {
+        "title": "Byte-Pair Encoding (BPE) Loop",
+        "activeStepIndex": 2,
+        "steps": [
+          {
+            "title": "1. Raw Byte Stream",
+            "desc": "Input text converted to UTF-8 byte sequences"
+          },
+          {
+            "title": "2. Frequency Count",
+            "desc": "Count occurrences of all adjacent byte pairs"
+          },
+          {
+            "title": "3. Greedy Pair Merge",
+            "desc": "Merge most frequent pair (e.g. 'e' + 'r' -> 'er')"
+          },
+          {
+            "title": "4. Fixed Token Vocabulary",
+            "desc": "Vocabulary freezes at 32K-128K subword tokens"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "Tokenization makes models dramatically faster and cheaper to run, but it also creates spelling blindspots, arithmetic confusion when numbers split awkwardly, and cost penalties for non-English languages.",
+      "props": {
+        "title": "The Consequences of Tokenization",
+        "items": [
+          "LLMs cannot accurately count letters or reverse strings",
+          "Multi-digit arithmetic fails when numbers split awkwardly",
+          "Non-Latin alphabets consume up to 5x more tokens per word",
+          "Subword tokenizers remain the standard across GPT-4 and Claude"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily AI architecture breakdowns, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Demystify Modern AI",
+        "subtitle": "Daily Machine Learning Internals & LLM Architecture",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "title": "Why GPUs Destroy CPUs at Matrix Math",
+  "aspectRatio": "9:16",
+  "theme": "cyberpunk-ai",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Why can a five hundred dollar consumer graphics card train neural networks hundreds of times faster than a top-tier server CPU? Here is the silicon architecture reality.",
+      "props": {
+        "title": "GPUs vs CPUs: Matrix Math",
+        "subtitle": "Why SIMT architecture powers the entire artificial intelligence revolution",
+        "badge": "AI ACCELERATION & SILICON",
+        "tags": ["GPU", "CPU", "DeepLearning", "Hardware"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "A CPU dedicates massive silicon area to branch prediction, out-of-order execution, and multi-megabyte caches for sequential logic. A GPU strips all of that away, packing tens of thousands of tiny arithmetic logic units.",
+      "props": {
+        "title": "Latency vs Throughput Silicon",
+        "leftTitle": "Central Processing Unit (CPU)",
+        "leftPoints": [
+          "8 to 64 ultra-powerful cores",
+          "Optimized for low-latency sequential tasks",
+          "Huge silicon area spent on branch prediction & cache",
+          "Complex out-of-order instruction scheduling"
+        ],
+        "rightTitle": "Graphics Processing Unit (GPU)",
+        "rightPoints": [
+          "10,000+ tiny parallel ALU cores",
+          "Optimized for raw floating-point throughput",
+          "SIMT (Single Instruction, Multiple Threads)",
+          "Executes identical matrix math across thousands of warps"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "Matrix multiplication breaks into independent dot products. GPUs load entire matrix tiles into blazing fast on-chip shared memory, calculating thousands of multiply-accumulates in a single clock cycle.",
+      "props": {
+        "title": "Tensor Core Matrix Tile Engine",
+        "activeStepIndex": 2,
+        "steps": [
+          {
+            "title": "1. Large Matrix Input",
+            "desc": "Input token embeddings & transformer weight tensors"
+          },
+          {
+            "title": "2. Tile Decomposition",
+            "desc": "Split matrices into 16x16 sub-tiles across thread blocks"
+          },
+          {
+            "title": "3. Tensor Core MAC",
+            "desc": "Mixed-precision FP16 multiply-accumulate in 1 clock"
+          },
+          {
+            "title": "4. High-Bandwidth Output",
+            "desc": "Streams final activations to multi-terabyte HBM memory"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "When paired with high-bandwidth memory delivering terabytes per second, GPUs turn slow linear algebra bottlenecks into blistering parallel pipelines.",
+      "props": {
+        "title": "Why GPUs Dominate Machine Learning",
+        "items": [
+          "Neural network inference is 99% matrix multiplication",
+          "Thousands of cores mask memory latency through warp scheduling",
+          "Dedicated Tensor Cores accelerate FP16 and FP8 math natively",
+          "High Bandwidth Memory (HBM) delivers 3+ terabytes per second"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily AI hardware acceleration deep dives, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master AI Hardware Acceleration",
+        "subtitle": "Daily Silicon Architecture & Deep Learning Systems",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

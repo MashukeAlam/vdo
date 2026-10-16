@@ -1,0 +1,95 @@
+{
+  "title": "Database Sharding: Scaling Past 10TB",
+  "aspectRatio": "9:16",
+  "theme": "cloud-cyan",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "What happens when your SQL database exceeds the disk space, memory, and IOPS of the biggest cloud server money can buy? You must shard your database.",
+      "props": {
+        "title": "Database Sharding Explained",
+        "subtitle": "How tech giants split petabytes across hundreds of database nodes",
+        "badge": "DATABASE SCALING",
+        "tags": ["Databases", "Sharding", "SystemDesign", "PostgreSQL"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ArchitectureFlow",
+      "narration": "Sharding splits your tables horizontally across independent database instances. A routing layer hashes a designated shard key, sending every query to the exact machine holding that user's data.",
+      "props": {
+        "title": "Horizontal Sharding Routing Architecture",
+        "activeStepIndex": 1,
+        "steps": [
+          {
+            "title": "1. Incoming Query",
+            "desc": "SELECT * FROM orders WHERE user_id = 9482"
+          },
+          {
+            "title": "2. Shard Key Hash",
+            "desc": "Hash(user_id) % 4 resolves to Shard Node 2"
+          },
+          {
+            "title": "3. Router Proxy",
+            "desc": "Routes TCP connection to isolated PostgreSQL instance"
+          },
+          {
+            "title": "4. Local Sub-Millisecond Execution",
+            "desc": "Executes query on local NVMe disk with zero cluster overhead"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ComparisonCard",
+      "narration": "Vertical scaling is simple but eventually hits hardware limits and astronomical cloud bills. Horizontal sharding scales storage and write throughput infinitely across inexpensive commodity servers.",
+      "props": {
+        "title": "Vertical Scaling vs Horizontal Sharding",
+        "leftTitle": "Vertical Scaling (Scale-Up)",
+        "leftPoints": [
+          "Upgrade to 128 cores and 1TB RAM",
+          "Zero code changes or schema redesign",
+          "Hits hard physical hardware ceilings",
+          "Exponentially expensive cloud bills"
+        ],
+        "rightTitle": "Horizontal Sharding (Scale-Out)",
+        "rightPoints": [
+          "Splits tables across dozens of cheap nodes",
+          "Near-infinite write throughput & storage",
+          "Requires careful shard key selection",
+          "Cross-shard joins require application coordination"
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "Sharding unlocks limitless scale, but it forces trade-offs: cross-shard joins become impossible, foreign keys break, and re-sharding active clusters requires meticulous live migration planning.",
+      "props": {
+        "title": "Engineering Trade-offs of Sharding",
+        "items": [
+          "Pick a high-cardinality shard key like user_id to prevent hot spots",
+          "Cross-shard analytical joins must be handled in application code",
+          "Use consistent hashing or directory lookup tables for re-sharding",
+          "Powers production scale at Instagram, Slack, and Discord"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily system design and database architecture deep dives, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master Database Architecture",
+        "subtitle": "Daily System Design, Sharding & Scalable Databases",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

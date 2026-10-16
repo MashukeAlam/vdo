@@ -1,0 +1,93 @@
+{
+  "title": "Why Distributed Transactions Are A Nightmare (2PC)",
+  "aspectRatio": "9:16",
+  "theme": "incident-amber",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "How do distributed databases guarantee money leaves your bank and arrives in an external account without getting lost in limbo? Meet the Two-Phase Commit protocol, the foundation of distributed atomicity.",
+      "props": {
+        "title": "Distributed Transactions: 2PC",
+        "subtitle": "Why atomicity across distributed databases is so notoriously hard",
+        "badge": "DISTRIBUTED CONSENSUS",
+        "tags": ["DistributedSystems", "Database", "2PC", "Microservices"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ArchitectureFlow",
+      "narration": "In phase one, a coordinator asks every participating database to prepare and lock the required records. If all nodes vote yes, phase two executes the global commit.",
+      "props": {
+        "title": "The Two-Phase Commit Protocol",
+        "activeStepIndex": 1,
+        "steps": [
+          {
+            "title": "1. Prepare Phase",
+            "desc": "Coordinator sends PREPARE request to all nodes"
+          },
+          {
+            "title": "2. Local Locks & Vote",
+            "desc": "Nodes write to WAL, acquire locks, vote YES"
+          },
+          {
+            "title": "3. Commit Decision",
+            "desc": "Coordinator commits if all voted YES, else ABORT"
+          },
+          {
+            "title": "4. Release Resources",
+            "desc": "Databases apply changes and release row locks"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ComparisonCard",
+      "narration": "While Two-Phase Commit guarantees absolute ACID consistency, it is a blocking protocol. If the coordinator crashes mid-transaction, database locks freeze indefinitely, stalling production traffic.",
+      "props": {
+        "title": "Strong ACID vs The Blocking Trap",
+        "leftTitle": "ACID Guarantee",
+        "leftPoints": [
+          "Guarantees all-or-nothing execution",
+          "Zero partial writes across partitions",
+          "Strict serializable isolation"
+        ],
+        "rightTitle": "The 2PC Nightmare",
+        "rightPoints": [
+          "Coordinator is a single point of failure",
+          "Locks held open across network hops",
+          "High tail latency under network partitions"
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "That is why modern high-scale microservices ditch Two-Phase Commit for the Saga Pattern, using asynchronous event streams and compensating transactions to rollback failures gracefully.",
+      "props": {
+        "title": "Beyond Two-Phase Commits",
+        "items": [
+          "Two-Phase Commit kills throughput at internet scale",
+          "Sagas trade strict ACID for eventual consistency",
+          "Compensating transactions undo failed steps safely",
+          "Event-driven workflows survive node outages"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily distributed systems deep dives, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master Distributed Systems",
+        "subtitle": "Daily System Design & Scalable Architecture Breakdowns",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

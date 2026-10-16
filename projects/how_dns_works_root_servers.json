@@ -1,0 +1,93 @@
+{
+  "title": "How DNS Resolves Any Website in 20ms",
+  "aspectRatio": "9:16",
+  "theme": "cloud-cyan",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "What actually happens behind the scenes in the twenty milliseconds between typing a web address and hitting enter? Here is how the Domain Name System routes the internet.",
+      "props": {
+        "title": "How DNS Resolves in 20ms",
+        "subtitle": "The global hierarchy converting domain names to IP addresses",
+        "badge": "INTERNET INFRASTRUCTURE",
+        "tags": ["DNS", "Networking", "Cloud", "WebProtocols"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ArchitectureFlow",
+      "narration": "Your computer queries a recursive resolver. If uncached, the resolver asks one of thirteen global root servers, travels to the dot-com TLD server, and finally fetches the IP from the authoritative nameserver.",
+      "props": {
+        "title": "The 4-Step DNS Lookup Hierarchy",
+        "activeStepIndex": 2,
+        "steps": [
+          {
+            "title": "1. Recursive Resolver",
+            "desc": "ISP or Cloudflare (1.1.1.1) initiates the query"
+          },
+          {
+            "title": "2. Root Server (.)",
+            "desc": "Directs query to the top-level domain handler"
+          },
+          {
+            "title": "3. TLD Server (.com)",
+            "desc": "Locates the authoritative server for the domain"
+          },
+          {
+            "title": "4. Authoritative Server",
+            "desc": "Returns the exact IP record (A/AAAA) to the browser"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ComparisonCard",
+      "narration": "While authoritative nameservers hold the ground truth, recursive resolvers cache results using Time-To-Live headers, shielding the root servers from billions of repetitive queries.",
+      "props": {
+        "title": "Authoritative vs Recursive DNS",
+        "leftTitle": "Recursive Resolver",
+        "leftPoints": [
+          "Acts as client proxy (e.g. 8.8.8.8)",
+          "Aggressively caches answers across users",
+          "Follows pointers down the DNS tree"
+        ],
+        "rightTitle": "Authoritative Server",
+        "rightPoints": [
+          "Holds the definitive DNS zone files",
+          "Configured by domain owner or Cloudflare",
+          "Issues official DNS records to resolvers"
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "Thanks to BGP Anycast routing, hundreds of physical root server mirrors operate worldwide under just thirteen IP addresses, keeping the internet robust against massive outages.",
+      "props": {
+        "title": "Why DNS Never Dies",
+        "items": [
+          "13 Root IP addresses mirrored across 1,500+ locations",
+          "BGP Anycast routes you to the geographically closest server",
+          "TTL caching satisfies 95% of queries right at the edge",
+          "Powers every HTTP, API, and cloud connection on Earth"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily cloud and internet protocol deep dives, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master Internet Infrastructure",
+        "subtitle": "Daily Cloud Engineering & Networking Architecture",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

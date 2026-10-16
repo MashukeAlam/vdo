@@ -1,0 +1,93 @@
+{
+  "title": "CAP Theorem: The Unbreakable Rule",
+  "aspectRatio": "9:16",
+  "theme": "incident-amber",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "When a backhoe cuts an undersea fiber cable between two data centers, why is it mathematically impossible for your database to stay both consistent and available? Meet the CAP Theorem.",
+      "props": {
+        "title": "The CAP Theorem Explained",
+        "subtitle": "Consistency, Availability, Partition Tolerance: Why you can only pick two",
+        "badge": "DISTRIBUTED SYSTEMS LAW",
+        "tags": ["CAPTheorem", "SystemDesign", "Databases", "Distributed"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ArchitectureFlow",
+      "narration": "In distributed networks, partitions are inevitable. When node A cannot communicate with node B, you are forced to make an architectural choice on every write request.",
+      "props": {
+        "title": "The Network Partition Dilemma",
+        "activeStepIndex": 2,
+        "steps": [
+          {
+            "title": "1. Normal State",
+            "desc": "Node A and Node B replicate data in milliseconds"
+          },
+          {
+            "title": "2. Network Partition (P)",
+            "desc": "Router failure disconnects Node A from Node B"
+          },
+          {
+            "title": "3. Incoming Write",
+            "desc": "Client updates balance from $100 to $50 on Node A"
+          },
+          {
+            "title": "4. The Impossible Choice",
+            "desc": "Accept write (lose consistency) or reject it (lose availability)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ComparisonCard",
+      "narration": "A CP database like CockroachDB or Zookeeper rejects writes to guarantee identical data everywhere. An AP system like DynamoDB accepts writes on both sides, trading consistency for zero downtime.",
+      "props": {
+        "title": "CP vs AP Distributed Systems",
+        "leftTitle": "CP (Consistency + Partition)",
+        "leftPoints": [
+          "Rejects or delays writes during network splits",
+          "Every read returns the latest ground truth",
+          "Guarantees financial correctness (Spanner, etcd)"
+        ],
+        "rightTitle": "AP (Availability + Partition)",
+        "rightPoints": [
+          "Always accepts writes with zero errors",
+          "Nodes temporarily drift out of sync",
+          "Resolves conflict later via eventual consistency"
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "Because physical network partitions are guaranteed in the real world, you never actually choose CA. Your real engineering decision is always CP versus AP.",
+      "props": {
+        "title": "The Realities of CAP",
+        "items": [
+          "You cannot choose 'CA' because network cables will eventually fail",
+          "Use CP for financial ledgers, user accounts, and billing",
+          "Use AP for shopping carts, social feeds, and live metrics",
+          "Eventual consistency bridges the AP gap once partitions heal"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily distributed systems architecture breakdowns, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master System Design",
+        "subtitle": "Daily Distributed Principles & Production Architecture",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

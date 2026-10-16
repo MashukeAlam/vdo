@@ -1,5 +1,5 @@
 {
-  "title": "Why ClickHouse Crushes Postgres on Big Data",
+  "title": "How BitTorrent Works Without a Server",
   "aspectRatio": "9:16",
   "theme": "cloud-cyan",
   "bgm": true,
@@ -9,642 +9,757 @@
     {
       "id": "scene_1",
       "type": "TitleCard",
-      "narration": "Running an aggregation over a hundred million rows can take a minute in Postgres, but eighty milliseconds in ClickHouse. Why?",
+      "narration": "How do millions of strangers download terabytes of data simultaneously without a single central server crashing or running out of bandwidth? Meet BitTorrent, the peer-to-peer masterpiece.",
       "props": {
-        "title": "Row vs Columnar Storage",
-        "subtitle": "Why ClickHouse & DuckDB Crush Postgres on Analytics",
-        "badge": "ANALYTICAL DATABASE ENGINES",
+        "title": "How BitTorrent Works",
+        "subtitle": "Decentralized swarms, Distributed Hash Tables, and the Tit-for-Tat algorithm",
+        "badge": "PEER-TO-PEER PROTOCOLS",
         "tags": [
-          "ClickHouse",
-          "PostgreSQL",
-          "DuckDB",
-          "BigData"
+          "BitTorrent",
+          "P2P",
+          "Networking",
+          "Distributed"
         ]
       },
       "audioFile": "audio/scene_1.mp3",
-      "durationSec": 7.42,
-      "durationInFrames": 223,
+      "durationSec": 11.41,
+      "durationInFrames": 342,
       "words": [
         {
-          "word": "Running",
+          "word": "How",
           "start": 0.05,
-          "end": 0.513
+          "end": 0.254
         },
         {
-          "word": "an",
-          "start": 0.513,
-          "end": 0.646
+          "word": "do",
+          "start": 0.254,
+          "end": 0.39
         },
         {
-          "word": "aggregation",
-          "start": 0.646,
-          "end": 1.374
+          "word": "millions",
+          "start": 0.39,
+          "end": 0.933
         },
         {
-          "word": "over",
-          "start": 1.374,
-          "end": 1.639
+          "word": "of",
+          "start": 0.933,
+          "end": 1.069
+        },
+        {
+          "word": "strangers",
+          "start": 1.069,
+          "end": 1.681
+        },
+        {
+          "word": "download",
+          "start": 1.681,
+          "end": 2.224
+        },
+        {
+          "word": "terabytes",
+          "start": 2.224,
+          "end": 2.836
+        },
+        {
+          "word": "of",
+          "start": 2.836,
+          "end": 2.972
+        },
+        {
+          "word": "data",
+          "start": 2.972,
+          "end": 3.244
+        },
+        {
+          "word": "simultaneously",
+          "start": 3.244,
+          "end": 4.195
+        },
+        {
+          "word": "without",
+          "start": 4.195,
+          "end": 4.671
         },
         {
           "word": "a",
-          "start": 1.639,
-          "end": 1.705
+          "start": 4.671,
+          "end": 4.739
         },
         {
-          "word": "hundred",
-          "start": 1.705,
-          "end": 2.169
+          "word": "single",
+          "start": 4.739,
+          "end": 5.146
         },
         {
-          "word": "million",
-          "start": 2.169,
-          "end": 2.632
+          "word": "central",
+          "start": 5.146,
+          "end": 5.622
         },
         {
-          "word": "rows",
-          "start": 2.632,
-          "end": 2.897
+          "word": "server",
+          "start": 5.622,
+          "end": 6.03
         },
         {
-          "word": "can",
-          "start": 2.897,
-          "end": 3.096
+          "word": "crashing",
+          "start": 6.03,
+          "end": 6.573
         },
         {
-          "word": "take",
-          "start": 3.096,
-          "end": 3.361
+          "word": "or",
+          "start": 6.573,
+          "end": 6.709
         },
         {
-          "word": "a",
-          "start": 3.361,
-          "end": 3.427
+          "word": "running",
+          "start": 6.709,
+          "end": 7.185
         },
         {
-          "word": "minute",
-          "start": 3.427,
-          "end": 3.824
+          "word": "out",
+          "start": 7.185,
+          "end": 7.389
         },
         {
-          "word": "in",
-          "start": 3.824,
-          "end": 3.957
+          "word": "of",
+          "start": 7.389,
+          "end": 7.525
         },
         {
-          "word": "Postgres,",
-          "start": 3.957,
-          "end": 4.553
+          "word": "bandwidth?",
+          "start": 7.525,
+          "end": 8.204
         },
         {
-          "word": "but",
-          "start": 4.553,
-          "end": 4.751
+          "word": "Meet",
+          "start": 8.204,
+          "end": 8.476
         },
         {
-          "word": "eighty",
-          "start": 4.751,
-          "end": 5.148
+          "word": "BitTorrent,",
+          "start": 8.476,
+          "end": 9.223
         },
         {
-          "word": "milliseconds",
-          "start": 5.148,
-          "end": 5.943
+          "word": "the",
+          "start": 9.223,
+          "end": 9.427
         },
         {
-          "word": "in",
-          "start": 5.943,
-          "end": 6.075
+          "word": "peer-to-peer",
+          "start": 9.427,
+          "end": 10.243
         },
         {
-          "word": "ClickHouse.",
-          "start": 6.075,
-          "end": 6.804
-        },
-        {
-          "word": "Why?",
-          "start": 6.804,
-          "end": 7.069
+          "word": "masterpiece.",
+          "start": 10.243,
+          "end": 11.058
         }
       ],
       "startFrame": 0
     },
     {
       "id": "scene_2",
-      "type": "ComparisonCard",
-      "narration": "Postgres stores data by row, pulling dozens of unused columns into CPU cache. ClickHouse stores each column in separate contiguous files on disk.",
-      "props": {
-        "title": "Row-Oriented vs Column-Oriented",
-        "leftTitle": "Row Storage (Postgres/MySQL)",
-        "leftPoints": [
-          "Stores entire row tuples together in 8KB blocks",
-          "Wastes memory loading irrelevant columns into cache",
-          "Poor compression due to mixed data types"
-        ],
-        "rightTitle": "Columnar (ClickHouse/DuckDB)",
-        "rightPoints": [
-          "Reads only the specific columns needed by query",
-          "Dense arrays enable extreme 10x LZ4 compression",
-          "Unlocks SIMD hardware vectorized processing"
-        ]
-      },
-      "audioFile": "audio/scene_2.mp3",
-      "durationSec": 9.94,
-      "durationInFrames": 298,
-      "words": [
-        {
-          "word": "Postgres",
-          "start": 0.05,
-          "end": 0.67
-        },
-        {
-          "word": "stores",
-          "start": 0.67,
-          "end": 1.135
-        },
-        {
-          "word": "data",
-          "start": 1.135,
-          "end": 1.446
-        },
-        {
-          "word": "by",
-          "start": 1.446,
-          "end": 1.601
-        },
-        {
-          "word": "row,",
-          "start": 1.601,
-          "end": 1.911
-        },
-        {
-          "word": "pulling",
-          "start": 1.911,
-          "end": 2.453
-        },
-        {
-          "word": "dozens",
-          "start": 2.453,
-          "end": 2.919
-        },
-        {
-          "word": "of",
-          "start": 2.919,
-          "end": 3.074
-        },
-        {
-          "word": "unused",
-          "start": 3.074,
-          "end": 3.539
-        },
-        {
-          "word": "columns",
-          "start": 3.539,
-          "end": 4.081
-        },
-        {
-          "word": "into",
-          "start": 4.081,
-          "end": 4.392
-        },
-        {
-          "word": "CPU",
-          "start": 4.392,
-          "end": 4.624
-        },
-        {
-          "word": "cache.",
-          "start": 4.624,
-          "end": 5.089
-        },
-        {
-          "word": "ClickHouse",
-          "start": 5.089,
-          "end": 5.865
-        },
-        {
-          "word": "stores",
-          "start": 5.865,
-          "end": 6.33
-        },
-        {
-          "word": "each",
-          "start": 6.33,
-          "end": 6.64
-        },
-        {
-          "word": "column",
-          "start": 6.64,
-          "end": 7.105
-        },
-        {
-          "word": "in",
-          "start": 7.105,
-          "end": 7.26
-        },
-        {
-          "word": "separate",
-          "start": 7.26,
-          "end": 7.88
-        },
-        {
-          "word": "contiguous",
-          "start": 7.88,
-          "end": 8.656
-        },
-        {
-          "word": "files",
-          "start": 8.656,
-          "end": 9.043
-        },
-        {
-          "word": "on",
-          "start": 9.043,
-          "end": 9.198
-        },
-        {
-          "word": "disk.",
-          "start": 9.198,
-          "end": 9.586
-        }
-      ],
-      "startFrame": 223
-    },
-    {
-      "id": "scene_3",
       "type": "ArchitectureFlow",
-      "narration": "By loading only the queried column, ClickHouse slashes disk I/O by ninety percent and processes values in parallel with SIMD CPU instructions.",
+      "narration": "Instead of downloading one giant file, BitTorrent splits files into thousands of cryptographic pieces. Your client downloads rare pieces from dozens of peers in parallel while simultaneously uploading pieces you already have.",
       "props": {
-        "title": "Columnar Vectorized Execution",
+        "title": "The BitTorrent Swarm Pipeline",
         "activeStepIndex": 2,
         "steps": [
           {
-            "title": "SQL Aggregation",
-            "desc": "SELECT avg(latency) FROM metrics_table"
+            "title": "1. Magnet Link",
+            "desc": "Cryptographic info-hash locates peers in the DHT ring"
           },
           {
-            "title": "Selective Column Fetch",
-            "desc": "Reads only 'latency' column, skipping all metadata"
+            "title": "2. Swarm Discovery",
+            "desc": "Connects to peer swarm without centralized trackers"
           },
           {
-            "title": "SIMD Vector Batching",
-            "desc": "Processes thousands of numbers per CPU cycle"
+            "title": "3. Rarest-First Pieces",
+            "desc": "Downloads rarest file chunks from multiple peers at once"
           },
           {
-            "title": "Sub-Second Result",
-            "desc": "Delivers query results in milliseconds"
+            "title": "4. Tit-for-Tat Uploading",
+            "desc": "Shares completed pieces back to swarm to maximize speed"
           }
         ]
       },
-      "audioFile": "audio/scene_3.mp3",
-      "durationSec": 10.02,
-      "durationInFrames": 301,
+      "audioFile": "audio/scene_2.mp3",
+      "durationSec": 13.95,
+      "durationInFrames": 418,
       "words": [
         {
-          "word": "By",
+          "word": "Instead",
           "start": 0.05,
-          "end": 0.209
+          "end": 0.539
         },
         {
-          "word": "loading",
-          "start": 0.209,
-          "end": 0.766
+          "word": "of",
+          "start": 0.539,
+          "end": 0.678
         },
         {
-          "word": "only",
-          "start": 0.766,
-          "end": 1.084
+          "word": "downloading",
+          "start": 0.678,
+          "end": 1.447
         },
         {
-          "word": "the",
-          "start": 1.084,
-          "end": 1.322
+          "word": "one",
+          "start": 1.447,
+          "end": 1.656
         },
         {
-          "word": "queried",
-          "start": 1.322,
-          "end": 1.879
+          "word": "giant",
+          "start": 1.656,
+          "end": 2.005
         },
         {
-          "word": "column,",
-          "start": 1.879,
-          "end": 2.435
+          "word": "file,",
+          "start": 2.005,
+          "end": 2.354
         },
         {
-          "word": "ClickHouse",
-          "start": 2.435,
-          "end": 3.231
+          "word": "BitTorrent",
+          "start": 2.354,
+          "end": 3.053
         },
         {
-          "word": "slashes",
-          "start": 3.231,
-          "end": 3.787
+          "word": "splits",
+          "start": 3.053,
+          "end": 3.472
         },
         {
-          "word": "disk",
-          "start": 3.787,
-          "end": 4.105
+          "word": "files",
+          "start": 3.472,
+          "end": 3.821
         },
         {
-          "word": "I/O",
-          "start": 4.105,
-          "end": 4.344
+          "word": "into",
+          "start": 3.821,
+          "end": 4.1
         },
         {
-          "word": "by",
-          "start": 4.344,
-          "end": 4.503
+          "word": "thousands",
+          "start": 4.1,
+          "end": 4.728
         },
         {
-          "word": "ninety",
-          "start": 4.503,
-          "end": 4.98
+          "word": "of",
+          "start": 4.728,
+          "end": 4.868
         },
         {
-          "word": "percent",
-          "start": 4.98,
-          "end": 5.537
+          "word": "cryptographic",
+          "start": 4.868,
+          "end": 5.776
         },
         {
-          "word": "and",
-          "start": 5.537,
-          "end": 5.775
+          "word": "pieces.",
+          "start": 5.776,
+          "end": 6.265
         },
         {
-          "word": "processes",
-          "start": 5.775,
-          "end": 6.491
+          "word": "Your",
+          "start": 6.265,
+          "end": 6.544
         },
         {
-          "word": "values",
-          "start": 6.491,
-          "end": 6.968
+          "word": "client",
+          "start": 6.544,
+          "end": 6.963
+        },
+        {
+          "word": "downloads",
+          "start": 6.963,
+          "end": 7.591
+        },
+        {
+          "word": "rare",
+          "start": 7.591,
+          "end": 7.871
+        },
+        {
+          "word": "pieces",
+          "start": 7.871,
+          "end": 8.29
+        },
+        {
+          "word": "from",
+          "start": 8.29,
+          "end": 8.569
+        },
+        {
+          "word": "dozens",
+          "start": 8.569,
+          "end": 8.988
+        },
+        {
+          "word": "of",
+          "start": 8.988,
+          "end": 9.128
+        },
+        {
+          "word": "peers",
+          "start": 9.128,
+          "end": 9.477
         },
         {
           "word": "in",
-          "start": 6.968,
-          "end": 7.127
+          "start": 9.477,
+          "end": 9.616
         },
         {
           "word": "parallel",
-          "start": 7.127,
-          "end": 7.763
+          "start": 9.616,
+          "end": 10.175
         },
         {
-          "word": "with",
-          "start": 7.763,
-          "end": 8.081
+          "word": "while",
+          "start": 10.175,
+          "end": 10.524
         },
         {
-          "word": "SIMD",
-          "start": 8.081,
-          "end": 8.399
+          "word": "simultaneously",
+          "start": 10.524,
+          "end": 11.502
         },
         {
-          "word": "CPU",
-          "start": 8.399,
-          "end": 8.638
+          "word": "uploading",
+          "start": 11.502,
+          "end": 12.13
         },
         {
-          "word": "instructions.",
-          "start": 8.638,
-          "end": 9.671
+          "word": "pieces",
+          "start": 12.13,
+          "end": 12.549
+        },
+        {
+          "word": "you",
+          "start": 12.549,
+          "end": 12.759
+        },
+        {
+          "word": "already",
+          "start": 12.759,
+          "end": 13.248
+        },
+        {
+          "word": "have.",
+          "start": 13.248,
+          "end": 13.597
         }
       ],
-      "startFrame": 521
+      "startFrame": 342
+    },
+    {
+      "id": "scene_3",
+      "type": "ComparisonCard",
+      "narration": "Traditional servers crash when traffic spikes because bandwidth is exhausted. In a BitTorrent swarm, every new downloader becomes an uploader, making the network faster as demand grows.",
+      "props": {
+        "title": "Centralized Server vs P2P Swarm",
+        "leftTitle": "Client-Server (HTTP / CDN)",
+        "leftPoints": [
+          "Single point of failure and bandwidth bottleneck",
+          "Costs skyrocket as traffic spikes",
+          "Server crashes under viral flash crowds"
+        ],
+        "rightTitle": "BitTorrent Swarm",
+        "rightPoints": [
+          "Every downloader actively uploads pieces",
+          "Total bandwidth scales automatically with peers",
+          "Gets faster the more popular the download becomes"
+        ]
+      },
+      "audioFile": "audio/scene_3.mp3",
+      "durationSec": 11.19,
+      "durationInFrames": 336,
+      "words": [
+        {
+          "word": "Traditional",
+          "start": 0.05,
+          "end": 0.797
+        },
+        {
+          "word": "servers",
+          "start": 0.797,
+          "end": 1.272
+        },
+        {
+          "word": "crash",
+          "start": 1.272,
+          "end": 1.611
+        },
+        {
+          "word": "when",
+          "start": 1.611,
+          "end": 1.883
+        },
+        {
+          "word": "traffic",
+          "start": 1.883,
+          "end": 2.358
+        },
+        {
+          "word": "spikes",
+          "start": 2.358,
+          "end": 2.766
+        },
+        {
+          "word": "because",
+          "start": 2.766,
+          "end": 3.241
+        },
+        {
+          "word": "bandwidth",
+          "start": 3.241,
+          "end": 3.852
+        },
+        {
+          "word": "is",
+          "start": 3.852,
+          "end": 3.988
+        },
+        {
+          "word": "exhausted.",
+          "start": 3.988,
+          "end": 4.667
+        },
+        {
+          "word": "In",
+          "start": 4.667,
+          "end": 4.802
+        },
+        {
+          "word": "a",
+          "start": 4.802,
+          "end": 4.87
+        },
+        {
+          "word": "BitTorrent",
+          "start": 4.87,
+          "end": 5.549
+        },
+        {
+          "word": "swarm,",
+          "start": 5.549,
+          "end": 5.957
+        },
+        {
+          "word": "every",
+          "start": 5.957,
+          "end": 6.296
+        },
+        {
+          "word": "new",
+          "start": 6.296,
+          "end": 6.5
+        },
+        {
+          "word": "downloader",
+          "start": 6.5,
+          "end": 7.179
+        },
+        {
+          "word": "becomes",
+          "start": 7.179,
+          "end": 7.654
+        },
+        {
+          "word": "an",
+          "start": 7.654,
+          "end": 7.79
+        },
+        {
+          "word": "uploader,",
+          "start": 7.79,
+          "end": 8.401
+        },
+        {
+          "word": "making",
+          "start": 8.401,
+          "end": 8.808
+        },
+        {
+          "word": "the",
+          "start": 8.808,
+          "end": 9.012
+        },
+        {
+          "word": "network",
+          "start": 9.012,
+          "end": 9.487
+        },
+        {
+          "word": "faster",
+          "start": 9.487,
+          "end": 9.894
+        },
+        {
+          "word": "as",
+          "start": 9.894,
+          "end": 10.03
+        },
+        {
+          "word": "demand",
+          "start": 10.03,
+          "end": 10.437
+        },
+        {
+          "word": "grows.",
+          "start": 10.437,
+          "end": 10.845
+        }
+      ],
+      "startFrame": 760
     },
     {
       "id": "scene_4",
       "type": "SummaryList",
-      "narration": "Use row databases for point lookups and transactions, but reach for columnar engines whenever you need blazing fast aggregations across millions of rows.",
+      "narration": "Thanks to the Distributed Hash Table eliminating centralized trackers and game-theoretic tit-for-tat punishing freeloaders, BitTorrent remains one of the most resilient protocols ever engineered.",
       "props": {
-        "title": "Choosing the Right Storage Engine",
+        "title": "The Genius of BitTorrent",
         "items": [
-          "Use Row Storage (OLTP) for user authentication and payments",
-          "Use Columnar (OLAP) for analytics, logs, and telemetry metrics",
-          "Columnar achieves 90% disk compression on repetitive data",
-          "Powers modern engines like ClickHouse, DuckDB, and Snowflake"
+          "Rarest-first piece selection prevents swarm extinction",
+          "Tit-for-tat choking algorithm rewards generous uploaders",
+          "Kademlia Distributed Hash Table (DHT) runs trackerless",
+          "Used by Facebook, Twitter, and Blizzard to distribute server code"
         ]
       },
       "audioFile": "audio/scene_4.mp3",
-      "durationSec": 9.83,
-      "durationInFrames": 295,
+      "durationSec": 11.49,
+      "durationInFrames": 345,
       "words": [
         {
-          "word": "Use",
+          "word": "Thanks",
           "start": 0.05,
-          "end": 0.266
+          "end": 0.437
         },
         {
-          "word": "row",
-          "start": 0.266,
-          "end": 0.482
+          "word": "to",
+          "start": 0.437,
+          "end": 0.566
         },
         {
-          "word": "databases",
-          "start": 0.482,
-          "end": 1.13
+          "word": "the",
+          "start": 0.566,
+          "end": 0.759
         },
         {
-          "word": "for",
-          "start": 1.13,
-          "end": 1.346
+          "word": "Distributed",
+          "start": 0.759,
+          "end": 1.469
         },
         {
-          "word": "point",
-          "start": 1.346,
-          "end": 1.706
+          "word": "Hash",
+          "start": 1.469,
+          "end": 1.727
         },
         {
-          "word": "lookups",
-          "start": 1.706,
-          "end": 2.209
+          "word": "Table",
+          "start": 1.727,
+          "end": 2.049
+        },
+        {
+          "word": "eliminating",
+          "start": 2.049,
+          "end": 2.759
+        },
+        {
+          "word": "centralized",
+          "start": 2.759,
+          "end": 3.468
+        },
+        {
+          "word": "trackers",
+          "start": 3.468,
+          "end": 3.984
         },
         {
           "word": "and",
-          "start": 2.209,
-          "end": 2.425
+          "start": 3.984,
+          "end": 4.178
         },
         {
-          "word": "transactions,",
-          "start": 2.425,
-          "end": 3.361
+          "word": "game-theoretic",
+          "start": 4.178,
+          "end": 5.081
         },
         {
-          "word": "but",
-          "start": 3.361,
-          "end": 3.577
+          "word": "tit-for-tat",
+          "start": 5.081,
+          "end": 5.79
         },
         {
-          "word": "reach",
-          "start": 3.577,
-          "end": 3.937
+          "word": "punishing",
+          "start": 5.79,
+          "end": 6.371
         },
         {
-          "word": "for",
-          "start": 3.937,
-          "end": 4.153
+          "word": "freeloaders,",
+          "start": 6.371,
+          "end": 7.145
         },
         {
-          "word": "columnar",
-          "start": 4.153,
-          "end": 4.729
+          "word": "BitTorrent",
+          "start": 7.145,
+          "end": 7.79
         },
         {
-          "word": "engines",
-          "start": 4.729,
-          "end": 5.233
+          "word": "remains",
+          "start": 7.79,
+          "end": 8.241
         },
         {
-          "word": "whenever",
-          "start": 5.233,
-          "end": 5.808
-        },
-        {
-          "word": "you",
-          "start": 5.808,
-          "end": 6.024
-        },
-        {
-          "word": "need",
-          "start": 6.024,
-          "end": 6.312
-        },
-        {
-          "word": "blazing",
-          "start": 6.312,
-          "end": 6.816
-        },
-        {
-          "word": "fast",
-          "start": 6.816,
-          "end": 7.104
-        },
-        {
-          "word": "aggregations",
-          "start": 7.104,
-          "end": 7.968
-        },
-        {
-          "word": "across",
-          "start": 7.968,
-          "end": 8.4
-        },
-        {
-          "word": "millions",
-          "start": 8.4,
-          "end": 8.975
+          "word": "one",
+          "start": 8.241,
+          "end": 8.434
         },
         {
           "word": "of",
-          "start": 8.975,
-          "end": 9.119
+          "start": 8.434,
+          "end": 8.563
         },
         {
-          "word": "rows.",
-          "start": 9.119,
-          "end": 9.479
+          "word": "the",
+          "start": 8.563,
+          "end": 8.757
+        },
+        {
+          "word": "most",
+          "start": 8.757,
+          "end": 9.015
+        },
+        {
+          "word": "resilient",
+          "start": 9.015,
+          "end": 9.595
+        },
+        {
+          "word": "protocols",
+          "start": 9.595,
+          "end": 10.176
+        },
+        {
+          "word": "ever",
+          "start": 10.176,
+          "end": 10.434
+        },
+        {
+          "word": "engineered.",
+          "start": 10.434,
+          "end": 11.143
         }
       ],
-      "startFrame": 822
+      "startFrame": 1096
     },
     {
       "id": "scene_5",
       "type": "OutroCard",
-      "narration": "Drop a like, subscribe for daily database engineering breakdowns, and follow me on Twitter at mashukjim.",
+      "narration": "Drop a like, subscribe for daily peer-to-peer and networking deep dives, and follow me on Twitter at mashukjim.",
       "props": {
-        "title": "Master Big Data Architecture",
-        "subtitle": "Daily Database Internals & Performance Optimization",
+        "title": "Master Distributed Protocols",
+        "subtitle": "Daily Peer-to-Peer Architecture & Low-Level Networking",
         "twitterHandle": "@mashukjim",
         "youtubePrompt": "Like & Subscribe"
       },
       "audioFile": "audio/scene_5.mp3",
-      "durationSec": 6.25,
-      "durationInFrames": 187,
+      "durationSec": 6.54,
+      "durationInFrames": 196,
       "words": [
         {
           "word": "Drop",
           "start": 0.05,
-          "end": 0.313
+          "end": 0.311
         },
         {
           "word": "a",
-          "start": 0.313,
-          "end": 0.378
+          "start": 0.311,
+          "end": 0.377
         },
         {
           "word": "like,",
-          "start": 0.378,
-          "end": 0.707
+          "start": 0.377,
+          "end": 0.704
         },
         {
           "word": "subscribe",
-          "start": 0.707,
-          "end": 1.298
+          "start": 0.704,
+          "end": 1.292
         },
         {
           "word": "for",
-          "start": 1.298,
-          "end": 1.495
+          "start": 1.292,
+          "end": 1.488
         },
         {
           "word": "daily",
-          "start": 1.495,
-          "end": 1.823
+          "start": 1.488,
+          "end": 1.815
         },
         {
-          "word": "database",
-          "start": 1.823,
-          "end": 2.349
-        },
-        {
-          "word": "engineering",
-          "start": 2.349,
-          "end": 3.071
-        },
-        {
-          "word": "breakdowns,",
-          "start": 3.071,
-          "end": 3.794
+          "word": "peer-to-peer",
+          "start": 1.815,
+          "end": 2.599
         },
         {
           "word": "and",
-          "start": 3.794,
-          "end": 3.991
+          "start": 2.599,
+          "end": 2.795
+        },
+        {
+          "word": "networking",
+          "start": 2.795,
+          "end": 3.449
+        },
+        {
+          "word": "deep",
+          "start": 3.449,
+          "end": 3.71
+        },
+        {
+          "word": "dives,",
+          "start": 3.71,
+          "end": 4.102
+        },
+        {
+          "word": "and",
+          "start": 4.102,
+          "end": 4.299
         },
         {
           "word": "follow",
-          "start": 3.991,
-          "end": 4.385
+          "start": 4.299,
+          "end": 4.691
         },
         {
           "word": "me",
-          "start": 4.385,
-          "end": 4.516
+          "start": 4.691,
+          "end": 4.821
         },
         {
           "word": "on",
-          "start": 4.516,
-          "end": 4.647
+          "start": 4.821,
+          "end": 4.952
         },
         {
           "word": "Twitter",
-          "start": 4.647,
-          "end": 5.107
+          "start": 4.952,
+          "end": 5.41
         },
         {
           "word": "at",
-          "start": 5.107,
-          "end": 5.239
+          "start": 5.41,
+          "end": 5.54
         },
         {
           "word": "mashukjim.",
-          "start": 5.239,
-          "end": 5.895
+          "start": 5.54,
+          "end": 6.194
         }
       ],
-      "startFrame": 1117
+      "startFrame": 1441
     }
   ],
-  "totalDurationFrames": 1304,
-  "totalDurationSec": 43.47
+  "totalDurationFrames": 1637,
+  "totalDurationSec": 54.57
 }

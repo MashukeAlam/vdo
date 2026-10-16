@@ -1,0 +1,93 @@
+{
+  "title": "Why Kubernetes Depends on etcd (Not Postgres)",
+  "aspectRatio": "9:16",
+  "theme": "cloud-cyan",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Kubernetes orchestrates millions of production containers worldwide. So why does its entire control plane depend on a tiny key-value store named etcd instead of PostgreSQL?",
+      "props": {
+        "title": "Kubernetes & etcd: The Control Plane",
+        "subtitle": "Why cloud native infrastructure trusts Raft over relational SQL",
+        "badge": "CLOUD ARCHITECTURE",
+        "tags": ["Kubernetes", "etcd", "DevOps", "DistributedSystems"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "Postgres excels at complex SQL queries and relational joins, but active-passive replication risks failover lag. etcd uses the Raft consensus protocol, guaranteeing strict linearizable consistency across every node.",
+      "props": {
+        "title": "Relational SQL vs Raft Key-Value",
+        "leftTitle": "PostgreSQL Database",
+        "leftPoints": [
+          "Complex SQL joins and foreign keys",
+          "Active-passive replication with failover delays",
+          "Expensive polling required for change detection"
+        ],
+        "rightTitle": "etcd Distributed Store",
+        "rightPoints": [
+          "Pure key-value with Raft consensus",
+          "Strict linearizable read and write consistency",
+          "Native streaming HTTP/2 gRPC Watch API"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "etcd's secret weapon is the Watch API. Instead of the Kubernetes API server hammering a database with thousands of polling loops, etcd streams state changes over gRPC in real time.",
+      "props": {
+        "title": "The etcd Watch Stream Pipeline",
+        "activeStepIndex": 2,
+        "steps": [
+          {
+            "title": "1. Desired State Written",
+            "desc": "kubectl apply writes deployment manifest to etcd"
+          },
+          {
+            "title": "2. Raft Quorum Commit",
+            "desc": "Majority of etcd nodes acknowledge the transaction"
+          },
+          {
+            "title": "3. gRPC Watch Stream",
+            "desc": "etcd pushes event notification to K8s controllers"
+          },
+          {
+            "title": "4. Reconciliation Loop",
+            "desc": "Kubelet schedules worker pods to match desired state"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "By trading complex relational features for strong consistency and reactive event streaming, etcd keeps Kubernetes clusters perfectly synchronized even through node crashes and network splits.",
+      "props": {
+        "title": "Why etcd Powers Cloud Infrastructure",
+        "items": [
+          "Strict linearizable writes prevent cluster split-brain",
+          "HTTP/2 Watch streams eliminate wasteful database polling",
+          "MVCC revision history enables point-in-time state recovery",
+          "Powers every Kubernetes control plane on AWS, GCP, and Azure"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily cloud and Kubernetes deep dives, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master Cloud Native Engineering",
+        "subtitle": "Daily Kubernetes Internals & Scalable Cloud Systems",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

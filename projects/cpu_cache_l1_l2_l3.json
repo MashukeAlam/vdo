@@ -1,0 +1,95 @@
+{
+  "title": "Why CPU Cache Is 200x Faster Than RAM",
+  "aspectRatio": "9:16",
+  "theme": "terminal-matrix",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Your five gigahertz CPU can execute billions of instructions per second, yet it spends ninety percent of its time waiting for slow system RAM. Here is why.",
+      "props": {
+        "title": "Why CPU Cache Is 200x Faster",
+        "subtitle": "How L1, L2, and L3 caches prevent CPU starvation",
+        "badge": "HARDWARE & PERFORMANCE",
+        "tags": ["Hardware", "CPUCache", "MemoryWall", "Performance"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "L1 cache is etched directly into the processor core using static RAM, delivering data in just one nanosecond. Main memory takes over one hundred nanoseconds across the motherboard bus.",
+      "props": {
+        "title": "L1 Cache vs Main Memory (RAM)",
+        "leftTitle": "L1 CPU Cache",
+        "leftPoints": [
+          "1 nanosecond latency (~4 CPU cycles)",
+          "Etched directly into core silicon",
+          "Ultra-fast SRAM memory cells",
+          "Tiny capacity: 32KB to 64KB per core"
+        ],
+        "rightTitle": "Main System RAM",
+        "rightPoints": [
+          "100+ nanoseconds latency (~200 cycles)",
+          "Traverses external motherboard bus",
+          "Dynamic capacitor refresh (DRAM)",
+          "Massive capacity: 32GB to 128GB"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "To bridge this massive gap, modern chips use hierarchical caches. The CPU checks ultra-fast L1 first, then L2, then shared L3 before stalling on an expensive DRAM fetch.",
+      "props": {
+        "title": "The CPU Memory Hierarchy",
+        "activeStepIndex": 2,
+        "steps": [
+          {
+            "title": "L1 Cache (1ns)",
+            "desc": "Private per-core instruction & data cache"
+          },
+          {
+            "title": "L2 Cache (4ns)",
+            "desc": "Dedicated intermediate core buffer (1MB)"
+          },
+          {
+            "title": "L3 Cache (12ns)",
+            "desc": "Massive shared pool across all CPU cores"
+          },
+          {
+            "title": "DDR5 RAM (100ns)",
+            "desc": "Slow bus transfer triggering CPU pipeline stall"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "This is why writing cache-conscious code with contiguous vectors instead of pointer-chasing linked lists can make your algorithms fifty times faster without changing Big-O complexity.",
+      "props": {
+        "title": "Mastering Cache Locality",
+        "items": [
+          "Contiguous vectors trigger hardware prefetchers",
+          "Linked lists cause random memory cache misses",
+          "Spatial locality keeps adjacent data in cache lines",
+          "Hardware memory layout dictates actual runtime speed"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily low-level systems breakdowns, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Optimize Low-Level Code",
+        "subtitle": "Daily Systems Architecture & Performance Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

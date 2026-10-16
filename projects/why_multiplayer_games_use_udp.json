@@ -1,0 +1,95 @@
+{
+  "title": "Why Multiplayer Games NEVER Use TCP",
+  "aspectRatio": "9:16",
+  "theme": "cyberpunk-ai",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Why would a single lost packet in TCP completely freeze a fast-paced multiplayer game, while UDP delivers silky-smooth sixty frames per second? Here is the secret.",
+      "props": {
+        "title": "Why Games NEVER Use TCP",
+        "subtitle": "How UDP and Head-of-Line Blocking rule real-time networking",
+        "badge": "REAL-TIME NETWORKING",
+        "tags": ["Networking", "GameDev", "UDP", "Protocols"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "TCP guarantees that every single byte arrives in perfect order. If packet four drops, the entire connection halts until that exact packet is retransmitted. UDP simply keeps streaming forward.",
+      "props": {
+        "title": "TCP vs UDP for Real-Time Gaming",
+        "leftTitle": "TCP Protocol",
+        "leftPoints": [
+          "Mandatory three-way handshake",
+          "Guaranteed in-order byte delivery",
+          "Retransmits dropped packets",
+          "Head-of-Line blocking stalls game loop"
+        ],
+        "rightTitle": "UDP Protocol",
+        "rightPoints": [
+          "Connectionless fire-and-forget",
+          "Zero retransmission delay",
+          "Discards stale positional packets",
+          "Sustains lowest possible ping"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "In a first-person shooter, knowing where your enemy stood fifty milliseconds ago is useless. When a UDP packet drops, the game engine interpolates movement and snaps to the latest position.",
+      "props": {
+        "title": "Client Prediction & UDP Streams",
+        "activeStepIndex": 2,
+        "steps": [
+          {
+            "title": "Tick 1: Positional Delta",
+            "desc": "Player coordinates streamed via UDP packet"
+          },
+          {
+            "title": "Tick 2: Dropped Packet",
+            "desc": "Packet lost in transit; client ignores it"
+          },
+          {
+            "title": "Tick 3: Client Prediction",
+            "desc": "Physics engine interpolates player trajectory"
+          },
+          {
+            "title": "Tick 4: State Reconciliation",
+            "desc": "Fresh server tick updates ground truth instantly"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "Games build their own custom reliability layer on top of UDP, retransmitting critical events like weapon purchases while letting stale movement packets vanish forever.",
+      "props": {
+        "title": "Real-Time Game Netcode Rules",
+        "items": [
+          "Use Raw UDP for continuous player movement and physics",
+          "Implement custom ACK flags only for critical game events",
+          "Head-of-Line blocking in TCP causes catastrophic lag spikes",
+          "Powers engines behind Valorant, Apex Legends, and Rocket League"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily low-level networking breakdowns, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master Game Engine Netcode",
+        "subtitle": "Daily Systems Architecture & Networking Deep Dives",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

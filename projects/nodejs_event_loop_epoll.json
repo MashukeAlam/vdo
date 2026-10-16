@@ -1,0 +1,95 @@
+{
+  "title": "How Node.js Handles 100K Requests on One Thread",
+  "aspectRatio": "9:16",
+  "theme": "terminal-matrix",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "How can Node.js serve over one hundred thousand concurrent HTTP connections when JavaScript runs on just a single execution thread? Here is the libuv event loop secret.",
+      "props": {
+        "title": "Node.js: 100K Requests, 1 Thread",
+        "subtitle": "How non-blocking I/O and the libuv event loop beat Apache",
+        "badge": "RUNTIME ARCHITECTURE",
+        "tags": ["NodeJS", "JavaScript", "EventLoop", "Backend"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ArchitectureFlow",
+      "narration": "When a network request arrives, Node registers the socket with the operating system using Linux epoll, immediately freeing the single JavaScript thread to handle the next incoming request.",
+      "props": {
+        "title": "The Libuv Event Loop Pipeline",
+        "activeStepIndex": 1,
+        "steps": [
+          {
+            "title": "1. HTTP Request Arrives",
+            "desc": "Kernel accepts TCP socket connection"
+          },
+          {
+            "title": "2. Epoll OS Registration",
+            "desc": "Socket registered with OS non-blocking I/O"
+          },
+          {
+            "title": "3. Thread Free to Work",
+            "desc": "JS thread executes subsequent synchronous code"
+          },
+          {
+            "title": "4. Callback Queued",
+            "desc": "OS signals data readiness; poll phase invokes JS callback"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ComparisonCard",
+      "narration": "Traditional servers like Apache spawn a heavy operating system thread per request, wasting gigabytes of RAM on thread stacks. Node uses a single thread with zero context-switching overhead.",
+      "props": {
+        "title": "Thread-Per-Request vs Event Loop",
+        "leftTitle": "Thread-Per-Request (Apache)",
+        "leftPoints": [
+          "Spawns 1 OS thread per connection",
+          "1MB to 8MB stack memory allocated per thread",
+          "CPU burns cycles on heavy OS context switching",
+          "Crashes under 10,000 concurrent sockets"
+        ],
+        "rightTitle": "Event-Driven I/O (Node.js)",
+        "rightPoints": [
+          "1 single JavaScript execution thread",
+          "Near-zero memory overhead per idle socket",
+          "Delegates I/O wait to OS kernel epoll / kqueue",
+          "Effortlessly handles 100,000+ open connections"
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "The golden rule of Node.js is simple: never block the event loop with heavy CPU computations. Offload cryptography and image resizing to the libuv thread pool or worker threads.",
+      "props": {
+        "title": "High-Performance Node.js Rules",
+        "items": [
+          "Never execute synchronous CPU-intensive loops on main thread",
+          "Leverage libuv internal thread pool for disk I/O & crypto",
+          "Use Node Worker Threads for heavy mathematical workloads",
+          "Stream large request payloads rather than buffering into memory"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily backend architecture deep dives, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master Backend Engineering",
+        "subtitle": "Daily Node.js, Systems Architecture & High-Scale Systems",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

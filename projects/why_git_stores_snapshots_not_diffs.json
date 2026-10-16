@@ -1,0 +1,93 @@
+{
+  "title": "Why Git Stores Snapshots, Not Diffs",
+  "aspectRatio": "9:16",
+  "theme": "terminal-matrix",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Most developers believe Git saves incremental line-by-line file diffs like older version control tools. In reality, Git is an immutable, content-addressable object store that captures complete repository snapshots.",
+      "props": {
+        "title": "Git: Snapshots, Not Diffs",
+        "subtitle": "How Git's object database really stores your source code",
+        "badge": "DEVELOPER TOOL INTERNALS",
+        "tags": ["Git", "VersionControl", "Architecture", "Linux"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "Older systems like Subversion record delta changes between revisions. Git takes a complete picture of your entire project directory structure on every single commit.",
+      "props": {
+        "title": "Delta Storage vs Git Snapshots",
+        "leftTitle": "Delta VCS (SVN / CVS)",
+        "leftPoints": [
+          "Stores a base file plus chains of delta diffs",
+          "Slow checkouts calculating cumulative diffs",
+          "Centralized server dependency"
+        ],
+        "rightTitle": "Git Snapshots",
+        "rightPoints": [
+          "Stores root tree pointers to immutable blobs",
+          "Unchanged files share identical SHA hashes",
+          "Instant branching and zero-cost checkouts"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "Every file is hashed into an immutable blob. Tree objects record folder directories, and commit objects link to the root tree, creating a tamper-proof cryptographic graph.",
+      "props": {
+        "title": "Git's Content-Addressable DAG",
+        "activeStepIndex": 2,
+        "steps": [
+          {
+            "title": "Blob Object",
+            "desc": "Raw file contents hashed via SHA-1/SHA-256"
+          },
+          {
+            "title": "Tree Object",
+            "desc": "Directory list mapping filenames to blob hashes"
+          },
+          {
+            "title": "Commit Object",
+            "desc": "Author, message, and pointer to root tree & parent"
+          },
+          {
+            "title": "Branch Reference",
+            "desc": "A lightweight 41-byte text pointer to a commit"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "Because unchanged files simply reuse identical SHA hashes across commits, snapshots consume negligible disk space while making branching, switching versions, and local diffing virtually instantaneous.",
+      "props": {
+        "title": "Why Git's Model Wins",
+        "items": [
+          "Branches are literally 41-byte text pointers to commits",
+          "Identical files across folders share the exact same blob",
+          "Packfiles use zlib to compress repository history offline",
+          "Cryptographic DAG guarantees history can never be tampered with"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily developer tooling deep dives, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master Developer Tooling",
+        "subtitle": "Daily Git Internals, Compilers & Systems Architecture",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

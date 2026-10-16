@@ -1,0 +1,95 @@
+{
+  "title": "Why TLS 1.3 Is Twice As Fast As TLS 1.2",
+  "aspectRatio": "9:16",
+  "theme": "cloud-cyan",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "Every HTTPS connection on earth requires a cryptographic handshake. Here is how TLS version 1.3 eliminated an entire round-trip, cutting web latency in half.",
+      "props": {
+        "title": "Why TLS 1.3 Is 2x Faster",
+        "subtitle": "How the 1-RTT and 0-RTT cryptographic handshake transformed web speed",
+        "badge": "INTERNET PROTOCOLS & SECURITY",
+        "tags": ["TLS", "HTTPS", "Networking", "Cryptography"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "Under TLS 1.2, establishing an encrypted session required two round-trips: negotiating cipher suites first, then exchanging Diffie-Hellman keys. TLS 1.3 merges key exchange into the very first packet.",
+      "props": {
+        "title": "TLS 1.2 vs TLS 1.3 Handshake",
+        "leftTitle": "TLS 1.2 Handshake (2-RTT)",
+        "leftPoints": [
+          "Requires 2 full network round-trips",
+          "Negotiates ciphers before exchanging keys",
+          "Includes legacy vulnerable ciphers (RSA, RC4)",
+          "High latency penalty on mobile networks"
+        ],
+        "rightTitle": "TLS 1.3 Handshake (1-RTT)",
+        "rightPoints": [
+          "Only 1 round-trip before encrypted data flows",
+          "Guesses cipher & sends key share in ClientHello",
+          "Mandatory Perfect Forward Secrecy",
+          "Supports 0-RTT resumption for returning users"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "In the 1-RTT flow, the browser sends its cryptographic key share inside the initial ClientHello. The server immediately calculates the shared secret and responds with encrypted application data.",
+      "props": {
+        "title": "The TLS 1.3 1-RTT & 0-RTT Flow",
+        "activeStepIndex": 1,
+        "steps": [
+          {
+            "title": "1. ClientHello + KeyShare",
+            "desc": "Browser sends supported ciphers & Diffie-Hellman key share"
+          },
+          {
+            "title": "2. ServerHello + Finished",
+            "desc": "Server confirms cipher, derives master secret, sends cert"
+          },
+          {
+            "title": "3. Immediate Encrypted HTTP",
+            "desc": "Browser sends first GET request in just 1 round-trip"
+          },
+          {
+            "title": "4. 0-RTT Session Resumption",
+            "desc": "Returning visitors send encrypted data in the very first packet"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "By stripping away insecure legacy algorithms like RSA key exchange and slashing handshake latency, TLS 1.3 made the modern web both fundamentally faster and mathematically safer.",
+      "props": {
+        "title": "Why TLS 1.3 Succeeded",
+        "items": [
+          "Cuts HTTPS connection setup time by 50%",
+          "Zero-RTT resumption enables instant mobile page loads",
+          "Removes broken legacy ciphers like MD5, SHA-1, and RC4",
+          "Mandatory ephemeral Diffie-Hellman guarantees forward secrecy"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily networking and web security deep dives, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master Internet Security & Speed",
+        "subtitle": "Daily Web Protocols, Cryptography & Systems Architecture",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}
