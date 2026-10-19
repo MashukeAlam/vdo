@@ -1320,3 +1320,24 @@ Drop your questions or feedback below! 👇
 🔔 Like & Subscribe for daily software engineering & AI deep dives!
 🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
 💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
+2026-10-19,How CrowdStrike Crashed 8.5M Computers #Shorts,C:\Projects\Others\vdo\projects\crowdstrike_kernel_crash_bsod.json,Shorts,49.6,R0g5yBMLFTc,https://www.youtube.com/shorts/R0g5yBMLFTc,https://youtu.be/R0g5yBMLFTc,Uploaded (public),Pending (Quota Exceeded),"How CrowdStrike Crashed 8.5M Computers
+
+In this video, we explore How CrowdStrike Crashed 8.5M Computers.
+
+📌 Key Highlights:
+• How did a single invalid memory pointer inside a tiny configuration file crash eight and a...
+• CrowdStrike's sensor runs in Ring 0 kernel space. When Channel File 291 arrived to parse n...
+• In user mode, an unhandled exception simply restarts the application. But inside the Windo...
+• Because the corrupted file sat on the local disk, computers trapped in infinite crash loop...
+
+🔔 Subscribe for more fast-paced educational tech & AI tutorials!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)
+
+#Shorts #Programming #AI #TechTutorial","💬 What are your thoughts on How CrowdStrike Crashed 8.5M Computers?
+
+Drop your questions or feedback below! 👇
+
+🔔 Like & Subscribe for daily software engineering & AI deep dives!
+🐦 Follow on Twitter / X: @mashukjim (https://twitter.com/mashukjim)
+💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"

@@ -1,0 +1,93 @@
+{
+  "title": "How CrowdStrike Crashed 8.5M Computers",
+  "aspectRatio": "9:16",
+  "theme": "incident-amber",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "How did a single invalid memory pointer inside a tiny configuration file crash eight and a half million computers and halt global aviation? Here is what happened.",
+      "props": {
+        "title": "How CrowdStrike Crashed 8.5M PCs",
+        "subtitle": "The anatomy of the Ring 0 kernel panic behind the global BSOD",
+        "badge": "LARGEST IT OUTAGE IN HISTORY",
+        "tags": ["CrowdStrike", "Windows", "Kernel", "Cybersecurity", "BSOD"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ArchitectureFlow",
+      "narration": "CrowdStrike's sensor runs in Ring 0 kernel space. When Channel File 291 arrived to parse named pipes, a missing input parameter caused the driver to dereference a null pointer.",
+      "props": {
+        "title": "The Channel 291 Crash Loop",
+        "activeStepIndex": 2,
+        "steps": [
+          {
+            "title": "1. Channel File 291 Pushed",
+            "desc": "04:09 UTC update deployed globally to Windows sensors"
+          },
+          {
+            "title": "2. Named Pipe Parser",
+            "desc": "csagent.sys expects 21 fields but receives only 20"
+          },
+          {
+            "title": "3. Null Pointer Dereference",
+            "desc": "Driver attempts to read invalid address 0x9c in kernel space"
+          },
+          {
+            "title": "4. Instant BSOD Boot Loop",
+            "desc": "PAGE_FAULT_IN_NONPAGED_AREA halts OS on every reboot"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ComparisonCard",
+      "narration": "In user mode, an unhandled exception simply restarts the application. But inside the Windows kernel, memory protection is off. A single bad pointer instantly halts the entire operating system.",
+      "props": {
+        "title": "User Mode (Ring 3) vs Kernel (Ring 0)",
+        "leftTitle": "User Mode (Ring 3)",
+        "leftPoints": [
+          "Isolated virtual memory space",
+          "Crashing apps don't take down Windows",
+          "Protected by OS supervisor checks"
+        ],
+        "rightTitle": "Kernel Space (Ring 0)",
+        "rightPoints": [
+          "Complete direct hardware access",
+          "Zero fault isolation or safety nets",
+          "Single null pointer causes fatal BSOD panic"
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "Because the corrupted file sat on the local disk, computers trapped in infinite crash loops required IT admins to manually boot into Safe Mode with BitLocker recovery keys.",
+      "props": {
+        "title": "Why Recovery Paralyzed the World",
+        "items": [
+          "No remote fix was possible because machines couldn't boot network drivers",
+          "Required physical hands-on-keyboard access to millions of machines",
+          "Admins had to manually delete C-00000291*.sys in Safe Mode",
+          "Accelerated Microsoft's shift toward safe out-of-kernel security drivers"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily low-level engineering breakdowns, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master Systems Architecture",
+        "subtitle": "Daily Kernel Internals, Reliability & System Design",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}
