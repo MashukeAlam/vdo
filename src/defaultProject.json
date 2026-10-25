@@ -1,7 +1,7 @@
 {
-  "title": "How CrowdStrike Crashed 8.5M Computers",
+  "title": "Why AI Supercomputers Crash Every 3 Hours",
   "aspectRatio": "9:16",
-  "theme": "incident-amber",
+  "theme": "cyberpunk-ai",
   "bgm": true,
   "engine": "kokoro",
   "voice": "am_adam",
@@ -9,157 +9,152 @@
     {
       "id": "scene_1",
       "type": "TitleCard",
-      "narration": "How did a single invalid memory pointer inside a tiny configuration file crash eight and a half million computers and halt global aviation? Here is what happened.",
+      "narration": "When Meta, Google, and OpenAI train frontier AI models across thirty thousand GPUs, hardware crashes every three hours. Here is the dirty secret of AI supercomputing.",
       "props": {
-        "title": "How CrowdStrike Crashed 8.5M PCs",
-        "subtitle": "The anatomy of the Ring 0 kernel panic behind the global BSOD",
-        "badge": "LARGEST IT OUTAGE IN HISTORY",
+        "title": "Why AI Supercomputers Crash",
+        "subtitle": "How frontier AI clusters survive constant hardware failures and silent bit-flips",
+        "badge": "FRONTIER AI INFRASTRUCTURE",
         "tags": [
-          "CrowdStrike",
-          "Windows",
-          "Kernel",
-          "Cybersecurity",
-          "BSOD"
+          "AIInfrastructure",
+          "Supercomputing",
+          "GPU",
+          "DeepLearning",
+          "Meta"
         ]
       },
       "audioFile": "audio/scene_1.mp3",
-      "durationSec": 9.79,
-      "durationInFrames": 294,
+      "durationSec": 11.47,
+      "durationInFrames": 344,
       "words": [
         {
-          "word": "How",
+          "word": "When",
           "start": 0.05,
-          "end": 0.257
+          "end": 0.364
         },
         {
-          "word": "did",
-          "start": 0.257,
-          "end": 0.464
+          "word": "Meta,",
+          "start": 0.364,
+          "end": 0.757
         },
         {
-          "word": "a",
-          "start": 0.464,
-          "end": 0.533
-        },
-        {
-          "word": "single",
-          "start": 0.533,
-          "end": 0.947
-        },
-        {
-          "word": "invalid",
-          "start": 0.947,
-          "end": 1.43
-        },
-        {
-          "word": "memory",
-          "start": 1.43,
-          "end": 1.845
-        },
-        {
-          "word": "pointer",
-          "start": 1.845,
-          "end": 2.328
-        },
-        {
-          "word": "inside",
-          "start": 2.328,
-          "end": 2.742
-        },
-        {
-          "word": "a",
-          "start": 2.742,
-          "end": 2.811
-        },
-        {
-          "word": "tiny",
-          "start": 2.811,
-          "end": 3.087
-        },
-        {
-          "word": "configuration",
-          "start": 3.087,
-          "end": 3.984
-        },
-        {
-          "word": "file",
-          "start": 3.984,
-          "end": 4.26
-        },
-        {
-          "word": "crash",
-          "start": 4.26,
-          "end": 4.605
-        },
-        {
-          "word": "eight",
-          "start": 4.605,
-          "end": 4.95
+          "word": "Google,",
+          "start": 0.757,
+          "end": 1.306
         },
         {
           "word": "and",
-          "start": 4.95,
-          "end": 5.157
+          "start": 1.306,
+          "end": 1.542
         },
         {
-          "word": "a",
-          "start": 5.157,
-          "end": 5.226
+          "word": "OpenAI",
+          "start": 1.542,
+          "end": 2.013
         },
         {
-          "word": "half",
-          "start": 5.226,
-          "end": 5.503
+          "word": "train",
+          "start": 2.013,
+          "end": 2.406
         },
         {
-          "word": "million",
-          "start": 5.503,
-          "end": 5.986
+          "word": "frontier",
+          "start": 2.406,
+          "end": 3.034
         },
         {
-          "word": "computers",
-          "start": 5.986,
-          "end": 6.607
+          "word": "AI",
+          "start": 3.034,
+          "end": 3.191
         },
         {
-          "word": "and",
-          "start": 6.607,
-          "end": 6.814
+          "word": "models",
+          "start": 3.191,
+          "end": 3.662
         },
         {
-          "word": "halt",
-          "start": 6.814,
-          "end": 7.09
+          "word": "across",
+          "start": 3.662,
+          "end": 4.133
         },
         {
-          "word": "global",
-          "start": 7.09,
-          "end": 7.504
+          "word": "thirty",
+          "start": 4.133,
+          "end": 4.604
         },
         {
-          "word": "aviation?",
-          "start": 7.504,
-          "end": 8.125
+          "word": "thousand",
+          "start": 4.604,
+          "end": 5.233
+        },
+        {
+          "word": "GPUs,",
+          "start": 5.233,
+          "end": 5.625
+        },
+        {
+          "word": "hardware",
+          "start": 5.625,
+          "end": 6.253
+        },
+        {
+          "word": "crashes",
+          "start": 6.253,
+          "end": 6.803
+        },
+        {
+          "word": "every",
+          "start": 6.803,
+          "end": 7.196
+        },
+        {
+          "word": "three",
+          "start": 7.196,
+          "end": 7.588
+        },
+        {
+          "word": "hours.",
+          "start": 7.588,
+          "end": 8.06
         },
         {
           "word": "Here",
-          "start": 8.125,
-          "end": 8.401
+          "start": 8.06,
+          "end": 8.374
         },
         {
           "word": "is",
-          "start": 8.401,
-          "end": 8.539
+          "start": 8.374,
+          "end": 8.531
         },
         {
-          "word": "what",
-          "start": 8.539,
-          "end": 8.815
+          "word": "the",
+          "start": 8.531,
+          "end": 8.766
         },
         {
-          "word": "happened.",
-          "start": 8.815,
-          "end": 9.437
+          "word": "dirty",
+          "start": 8.766,
+          "end": 9.159
+        },
+        {
+          "word": "secret",
+          "start": 9.159,
+          "end": 9.63
+        },
+        {
+          "word": "of",
+          "start": 9.63,
+          "end": 9.787
+        },
+        {
+          "word": "AI",
+          "start": 9.787,
+          "end": 9.944
+        },
+        {
+          "word": "supercomputing.",
+          "start": 9.944,
+          "end": 11.122
         }
       ],
       "startFrame": 0
@@ -167,519 +162,534 @@
     {
       "id": "scene_2",
       "type": "ArchitectureFlow",
-      "narration": "CrowdStrike's sensor runs in Ring 0 kernel space. When Channel File 291 arrived to parse named pipes, a missing input parameter caused the driver to dereference a null pointer.",
+      "narration": "When thousands of GPUs run at maximum wattage, statistical physics guarantees failure: cosmic ray bit-flips, thermal throttling, and silent data corruption corrupt gradient math, forcing training to halt.",
       "props": {
-        "title": "The Channel 291 Crash Loop",
+        "title": "The GPU Failure & Recovery Loop",
         "activeStepIndex": 2,
         "steps": [
           {
-            "title": "1. Channel File 291 Pushed",
-            "desc": "04:09 UTC update deployed globally to Windows sensors"
+            "title": "1. All-Reduce Sync",
+            "desc": "Tens of thousands of GPUs exchange tensor gradients over InfiniBand"
           },
           {
-            "title": "2. Named Pipe Parser",
-            "desc": "csagent.sys expects 21 fields but receives only 20"
+            "title": "2. Silent Hardware Fault",
+            "desc": "A single GPU memory bit flips or an optical cable drops packets"
           },
           {
-            "title": "3. Null Pointer Dereference",
-            "desc": "Driver attempts to read invalid address 0x9c in kernel space"
+            "title": "3. Loss Spike / NaN Crash",
+            "desc": "Training run diverges into NaNs or hangs on collective barrier"
           },
           {
-            "title": "4. Instant BSOD Boot Loop",
-            "desc": "PAGE_FAULT_IN_NONPAGED_AREA halts OS on every reboot"
+            "title": "4. Automated Checkpoint Rollback",
+            "desc": "System isolates bad node and restores weights from NVMe storage"
           }
         ]
       },
       "audioFile": "audio/scene_2.mp3",
-      "durationSec": 12.18,
-      "durationInFrames": 365,
+      "durationSec": 12.84,
+      "durationInFrames": 385,
       "words": [
         {
-          "word": "CrowdStrike's",
-          "start": 0.05,
-          "end": 1.084
-        },
-        {
-          "word": "sensor",
-          "start": 1.084,
-          "end": 1.562
-        },
-        {
-          "word": "runs",
-          "start": 1.562,
-          "end": 1.88
-        },
-        {
-          "word": "in",
-          "start": 1.88,
-          "end": 2.039
-        },
-        {
-          "word": "Ring",
-          "start": 2.039,
-          "end": 2.357
-        },
-        {
-          "word": "0",
-          "start": 2.357,
-          "end": 2.437
-        },
-        {
-          "word": "kernel",
-          "start": 2.437,
-          "end": 2.914
-        },
-        {
-          "word": "space.",
-          "start": 2.914,
-          "end": 3.392
-        },
-        {
           "word": "When",
-          "start": 3.392,
-          "end": 3.71
+          "start": 0.05,
+          "end": 0.331
         },
         {
-          "word": "Channel",
-          "start": 3.71,
-          "end": 4.267
+          "word": "thousands",
+          "start": 0.331,
+          "end": 0.963
         },
         {
-          "word": "File",
-          "start": 4.267,
-          "end": 4.585
+          "word": "of",
+          "start": 0.963,
+          "end": 1.104
         },
         {
-          "word": "291",
-          "start": 4.585,
-          "end": 4.824
+          "word": "GPUs",
+          "start": 1.104,
+          "end": 1.385
         },
         {
-          "word": "arrived",
-          "start": 4.824,
-          "end": 5.381
+          "word": "run",
+          "start": 1.385,
+          "end": 1.596
+        },
+        {
+          "word": "at",
+          "start": 1.596,
+          "end": 1.736
+        },
+        {
+          "word": "maximum",
+          "start": 1.736,
+          "end": 2.228
+        },
+        {
+          "word": "wattage,",
+          "start": 2.228,
+          "end": 2.79
+        },
+        {
+          "word": "statistical",
+          "start": 2.79,
+          "end": 3.563
+        },
+        {
+          "word": "physics",
+          "start": 3.563,
+          "end": 4.055
+        },
+        {
+          "word": "guarantees",
+          "start": 4.055,
+          "end": 4.758
+        },
+        {
+          "word": "failure:",
+          "start": 4.758,
+          "end": 5.32
+        },
+        {
+          "word": "cosmic",
+          "start": 5.32,
+          "end": 5.742
+        },
+        {
+          "word": "ray",
+          "start": 5.742,
+          "end": 5.952
+        },
+        {
+          "word": "bit-flips,",
+          "start": 5.952,
+          "end": 6.655
+        },
+        {
+          "word": "thermal",
+          "start": 6.655,
+          "end": 7.147
+        },
+        {
+          "word": "throttling,",
+          "start": 7.147,
+          "end": 7.92
+        },
+        {
+          "word": "and",
+          "start": 7.92,
+          "end": 8.131
+        },
+        {
+          "word": "silent",
+          "start": 8.131,
+          "end": 8.552
+        },
+        {
+          "word": "data",
+          "start": 8.552,
+          "end": 8.833
+        },
+        {
+          "word": "corruption",
+          "start": 8.833,
+          "end": 9.536
+        },
+        {
+          "word": "corrupt",
+          "start": 9.536,
+          "end": 10.028
+        },
+        {
+          "word": "gradient",
+          "start": 10.028,
+          "end": 10.59
+        },
+        {
+          "word": "math,",
+          "start": 10.59,
+          "end": 10.941
+        },
+        {
+          "word": "forcing",
+          "start": 10.941,
+          "end": 11.433
+        },
+        {
+          "word": "training",
+          "start": 11.433,
+          "end": 11.995
         },
         {
           "word": "to",
-          "start": 5.381,
-          "end": 5.54
+          "start": 11.995,
+          "end": 12.136
         },
         {
-          "word": "parse",
-          "start": 5.54,
-          "end": 5.938
-        },
-        {
-          "word": "named",
-          "start": 5.938,
-          "end": 6.336
-        },
-        {
-          "word": "pipes,",
-          "start": 6.336,
-          "end": 6.813
-        },
-        {
-          "word": "a",
-          "start": 6.813,
-          "end": 6.893
-        },
-        {
-          "word": "missing",
-          "start": 6.893,
-          "end": 7.45
-        },
-        {
-          "word": "input",
-          "start": 7.45,
-          "end": 7.848
-        },
-        {
-          "word": "parameter",
-          "start": 7.848,
-          "end": 8.564
-        },
-        {
-          "word": "caused",
-          "start": 8.564,
-          "end": 9.041
-        },
-        {
-          "word": "the",
-          "start": 9.041,
-          "end": 9.28
-        },
-        {
-          "word": "driver",
-          "start": 9.28,
-          "end": 9.757
-        },
-        {
-          "word": "to",
-          "start": 9.757,
-          "end": 9.916
-        },
-        {
-          "word": "dereference",
-          "start": 9.916,
-          "end": 10.792
-        },
-        {
-          "word": "a",
-          "start": 10.792,
-          "end": 10.871
-        },
-        {
-          "word": "null",
-          "start": 10.871,
-          "end": 11.189
-        },
-        {
-          "word": "pointer.",
-          "start": 11.189,
-          "end": 11.826
+          "word": "halt.",
+          "start": 12.136,
+          "end": 12.487
         }
       ],
-      "startFrame": 294
+      "startFrame": 344
     },
     {
       "id": "scene_3",
       "type": "ComparisonCard",
-      "narration": "In user mode, an unhandled exception simply restarts the application. But inside the Windows kernel, memory protection is off. A single bad pointer instantly halts the entire operating system.",
+      "narration": "In standard web cloud architectures, a dead server is gracefully bypassed by a load balancer. But in synchronous AI training, every GPU must wait at the collective barrier. If one node stalls, all thirty thousand stall.",
       "props": {
-        "title": "User Mode (Ring 3) vs Kernel (Ring 0)",
-        "leftTitle": "User Mode (Ring 3)",
+        "title": "Web Cloud vs Synchronous AI Cluster",
+        "leftTitle": "Standard Web Cloud",
         "leftPoints": [
-          "Isolated virtual memory space",
-          "Crashing apps don't take down Windows",
-          "Protected by OS supervisor checks"
+          "Asynchronous, loosely coupled services",
+          "Load balancer reroutes traffic around dead nodes",
+          "Hardware failures have zero cluster impact"
         ],
-        "rightTitle": "Kernel Space (Ring 0)",
+        "rightTitle": "Frontier AI Cluster",
         "rightPoints": [
-          "Complete direct hardware access",
-          "Zero fault isolation or safety nets",
-          "Single null pointer causes fatal BSOD panic"
+          "Tightly coupled All-Reduce gradient barriers",
+          "One dead GPU halts the entire supercomputer",
+          "MTBF (Mean Time Between Failures) drops to hours"
         ]
       },
       "audioFile": "audio/scene_3.mp3",
-      "durationSec": 11.94,
-      "durationInFrames": 358,
+      "durationSec": 13.82,
+      "durationInFrames": 415,
       "words": [
         {
           "word": "In",
           "start": 0.05,
-          "end": 0.191
+          "end": 0.196
         },
         {
-          "word": "user",
-          "start": 0.191,
-          "end": 0.472
+          "word": "standard",
+          "start": 0.196,
+          "end": 0.779
         },
         {
-          "word": "mode,",
-          "start": 0.472,
-          "end": 0.824
+          "word": "web",
+          "start": 0.779,
+          "end": 0.998
         },
         {
-          "word": "an",
-          "start": 0.824,
-          "end": 0.965
+          "word": "cloud",
+          "start": 0.998,
+          "end": 1.363
         },
         {
-          "word": "unhandled",
-          "start": 0.965,
-          "end": 1.598
+          "word": "architectures,",
+          "start": 1.363,
+          "end": 2.384
         },
         {
-          "word": "exception",
-          "start": 1.598,
-          "end": 2.232
+          "word": "a",
+          "start": 2.384,
+          "end": 2.457
         },
         {
-          "word": "simply",
-          "start": 2.232,
-          "end": 2.654
+          "word": "dead",
+          "start": 2.457,
+          "end": 2.748
         },
         {
-          "word": "restarts",
-          "start": 2.654,
-          "end": 3.217
-        },
-        {
-          "word": "the",
-          "start": 3.217,
-          "end": 3.428
-        },
-        {
-          "word": "application.",
-          "start": 3.428,
-          "end": 4.272
-        },
-        {
-          "word": "But",
-          "start": 4.272,
-          "end": 4.484
-        },
-        {
-          "word": "inside",
-          "start": 4.484,
-          "end": 4.906
-        },
-        {
-          "word": "the",
-          "start": 4.906,
-          "end": 5.117
-        },
-        {
-          "word": "Windows",
-          "start": 5.117,
-          "end": 5.61
-        },
-        {
-          "word": "kernel,",
-          "start": 5.61,
-          "end": 6.102
-        },
-        {
-          "word": "memory",
-          "start": 6.102,
-          "end": 6.524
-        },
-        {
-          "word": "protection",
-          "start": 6.524,
-          "end": 7.228
+          "word": "server",
+          "start": 2.748,
+          "end": 3.186
         },
         {
           "word": "is",
-          "start": 7.228,
-          "end": 7.369
+          "start": 3.186,
+          "end": 3.332
         },
         {
-          "word": "off.",
-          "start": 7.369,
-          "end": 7.65
+          "word": "gracefully",
+          "start": 3.332,
+          "end": 4.061
         },
         {
-          "word": "A",
-          "start": 7.65,
-          "end": 7.721
+          "word": "bypassed",
+          "start": 4.061,
+          "end": 4.644
         },
         {
-          "word": "single",
-          "start": 7.721,
-          "end": 8.143
+          "word": "by",
+          "start": 4.644,
+          "end": 4.79
         },
         {
-          "word": "bad",
-          "start": 8.143,
-          "end": 8.354
+          "word": "a",
+          "start": 4.79,
+          "end": 4.863
         },
         {
-          "word": "pointer",
-          "start": 8.354,
-          "end": 8.847
+          "word": "load",
+          "start": 4.863,
+          "end": 5.155
         },
         {
-          "word": "instantly",
-          "start": 8.847,
-          "end": 9.48
+          "word": "balancer.",
+          "start": 5.155,
+          "end": 5.811
         },
         {
-          "word": "halts",
-          "start": 9.48,
-          "end": 9.832
+          "word": "But",
+          "start": 5.811,
+          "end": 6.03
+        },
+        {
+          "word": "in",
+          "start": 6.03,
+          "end": 6.176
+        },
+        {
+          "word": "synchronous",
+          "start": 6.176,
+          "end": 6.978
+        },
+        {
+          "word": "AI",
+          "start": 6.978,
+          "end": 7.124
+        },
+        {
+          "word": "training,",
+          "start": 7.124,
+          "end": 7.78
+        },
+        {
+          "word": "every",
+          "start": 7.78,
+          "end": 8.145
+        },
+        {
+          "word": "GPU",
+          "start": 8.145,
+          "end": 8.364
+        },
+        {
+          "word": "must",
+          "start": 8.364,
+          "end": 8.655
+        },
+        {
+          "word": "wait",
+          "start": 8.655,
+          "end": 8.947
+        },
+        {
+          "word": "at",
+          "start": 8.947,
+          "end": 9.093
         },
         {
           "word": "the",
-          "start": 9.832,
-          "end": 10.043
+          "start": 9.093,
+          "end": 9.312
         },
         {
-          "word": "entire",
-          "start": 10.043,
-          "end": 10.465
+          "word": "collective",
+          "start": 9.312,
+          "end": 10.041
         },
         {
-          "word": "operating",
-          "start": 10.465,
-          "end": 11.099
+          "word": "barrier.",
+          "start": 10.041,
+          "end": 10.624
         },
         {
-          "word": "system.",
-          "start": 11.099,
-          "end": 11.591
+          "word": "If",
+          "start": 10.624,
+          "end": 10.77
+        },
+        {
+          "word": "one",
+          "start": 10.77,
+          "end": 10.989
+        },
+        {
+          "word": "node",
+          "start": 10.989,
+          "end": 11.281
+        },
+        {
+          "word": "stalls,",
+          "start": 11.281,
+          "end": 11.791
+        },
+        {
+          "word": "all",
+          "start": 11.791,
+          "end": 12.01
+        },
+        {
+          "word": "thirty",
+          "start": 12.01,
+          "end": 12.448
+        },
+        {
+          "word": "thousand",
+          "start": 12.448,
+          "end": 13.031
+        },
+        {
+          "word": "stall.",
+          "start": 13.031,
+          "end": 13.469
         }
       ],
-      "startFrame": 659
+      "startFrame": 729
     },
     {
       "id": "scene_4",
       "type": "SummaryList",
-      "narration": "Because the corrupted file sat on the local disk, computers trapped in infinite crash loops required IT admins to manually boot into Safe Mode with BitLocker recovery keys.",
+      "narration": "To keep multi-million dollar training runs on track, engineers save asynchronous non-blocking checkpoints to high-speed storage every thirty minutes, resuming execution seamlessly without human intervention.",
       "props": {
-        "title": "Why Recovery Paralyzed the World",
+        "title": "How Meta & OpenAI Keep AI Alive",
         "items": [
-          "No remote fix was possible because machines couldn't boot network drivers",
-          "Required physical hands-on-keyboard access to millions of machines",
-          "Admins had to manually delete C-00000291*.sys in Safe Mode",
-          "Accelerated Microsoft's shift toward safe out-of-kernel security drivers"
+          "Automated node health telemetry quarantines degraded GPUs",
+          "Non-blocking asynchronous checkpointing flushes weights to NVMe SSDs",
+          "Loss monitoring heuristics instantly trigger rollbacks on NaN divergence",
+          "Hardware resilience is the real secret sauce behind frontier AI models"
         ]
       },
       "audioFile": "audio/scene_4.mp3",
-      "durationSec": 10.79,
-      "durationInFrames": 324,
+      "durationSec": 12.26,
+      "durationInFrames": 368,
       "words": [
         {
-          "word": "Because",
+          "word": "To",
           "start": 0.05,
-          "end": 0.552
+          "end": 0.18
         },
         {
-          "word": "the",
-          "start": 0.552,
-          "end": 0.767
+          "word": "keep",
+          "start": 0.18,
+          "end": 0.439
         },
         {
-          "word": "corrupted",
-          "start": 0.767,
-          "end": 1.411
+          "word": "multi-million",
+          "start": 0.439,
+          "end": 1.282
         },
         {
-          "word": "file",
-          "start": 1.411,
-          "end": 1.698
+          "word": "dollar",
+          "start": 1.282,
+          "end": 1.67
         },
         {
-          "word": "sat",
-          "start": 1.698,
-          "end": 1.913
+          "word": "training",
+          "start": 1.67,
+          "end": 2.189
+        },
+        {
+          "word": "runs",
+          "start": 2.189,
+          "end": 2.448
         },
         {
           "word": "on",
-          "start": 1.913,
-          "end": 2.056
+          "start": 2.448,
+          "end": 2.578
         },
         {
-          "word": "the",
-          "start": 2.056,
-          "end": 2.271
+          "word": "track,",
+          "start": 2.578,
+          "end": 2.967
         },
         {
-          "word": "local",
-          "start": 2.271,
-          "end": 2.629
+          "word": "engineers",
+          "start": 2.967,
+          "end": 3.55
         },
         {
-          "word": "disk,",
-          "start": 2.629,
-          "end": 2.988
+          "word": "save",
+          "start": 3.55,
+          "end": 3.809
         },
         {
-          "word": "computers",
-          "start": 2.988,
-          "end": 3.633
+          "word": "asynchronous",
+          "start": 3.809,
+          "end": 4.587
         },
         {
-          "word": "trapped",
-          "start": 3.633,
-          "end": 4.134
+          "word": "non-blocking",
+          "start": 4.587,
+          "end": 5.365
         },
         {
-          "word": "in",
-          "start": 4.134,
-          "end": 4.277
-        },
-        {
-          "word": "infinite",
-          "start": 4.277,
-          "end": 4.851
-        },
-        {
-          "word": "crash",
-          "start": 4.851,
-          "end": 5.209
-        },
-        {
-          "word": "loops",
-          "start": 5.209,
-          "end": 5.567
-        },
-        {
-          "word": "required",
-          "start": 5.567,
-          "end": 6.14
-        },
-        {
-          "word": "IT",
-          "start": 6.14,
-          "end": 6.284
-        },
-        {
-          "word": "admins",
-          "start": 6.284,
-          "end": 6.714
+          "word": "checkpoints",
+          "start": 5.365,
+          "end": 6.078
         },
         {
           "word": "to",
-          "start": 6.714,
-          "end": 6.857
+          "start": 6.078,
+          "end": 6.208
         },
         {
-          "word": "manually",
-          "start": 6.857,
-          "end": 7.43
+          "word": "high-speed",
+          "start": 6.208,
+          "end": 6.856
         },
         {
-          "word": "boot",
-          "start": 7.43,
-          "end": 7.717
+          "word": "storage",
+          "start": 6.856,
+          "end": 7.309
         },
         {
-          "word": "into",
-          "start": 7.717,
-          "end": 8.003
+          "word": "every",
+          "start": 7.309,
+          "end": 7.633
         },
         {
-          "word": "Safe",
-          "start": 8.003,
-          "end": 8.29
+          "word": "thirty",
+          "start": 7.633,
+          "end": 8.022
         },
         {
-          "word": "Mode",
-          "start": 8.29,
-          "end": 8.576
+          "word": "minutes,",
+          "start": 8.022,
+          "end": 8.541
         },
         {
-          "word": "with",
-          "start": 8.576,
-          "end": 8.863
+          "word": "resuming",
+          "start": 8.541,
+          "end": 9.059
         },
         {
-          "word": "BitLocker",
-          "start": 8.863,
-          "end": 9.508
+          "word": "execution",
+          "start": 9.059,
+          "end": 9.643
         },
         {
-          "word": "recovery",
-          "start": 9.508,
-          "end": 10.081
+          "word": "seamlessly",
+          "start": 9.643,
+          "end": 10.291
         },
         {
-          "word": "keys.",
-          "start": 10.081,
-          "end": 10.439
+          "word": "without",
+          "start": 10.291,
+          "end": 10.745
+        },
+        {
+          "word": "human",
+          "start": 10.745,
+          "end": 11.069
+        },
+        {
+          "word": "intervention.",
+          "start": 11.069,
+          "end": 11.911
         }
       ],
-      "startFrame": 1017
+      "startFrame": 1144
     },
     {
       "id": "scene_5",
       "type": "OutroCard",
-      "narration": "Drop a like, subscribe for daily low-level engineering breakdowns, and follow me on Twitter at mashukjim.",
+      "narration": "Drop a like, subscribe for daily AI infrastructure deep dives, and follow me on Twitter at mashukjim.",
       "props": {
-        "title": "Master Systems Architecture",
-        "subtitle": "Daily Kernel Internals, Reliability & System Design",
+        "title": "Master AI Infrastructure",
+        "subtitle": "Daily AI Supercomputing, Hardware Acceleration & Systems Architecture",
         "twitterHandle": "@mashukjim",
         "youtubePrompt": "Like & Subscribe"
       },
@@ -690,87 +700,92 @@
         {
           "word": "Drop",
           "start": 0.05,
-          "end": 0.315
+          "end": 0.33
         },
         {
           "word": "a",
-          "start": 0.315,
-          "end": 0.381
+          "start": 0.33,
+          "end": 0.4
         },
         {
           "word": "like,",
-          "start": 0.381,
-          "end": 0.711
+          "start": 0.4,
+          "end": 0.75
         },
         {
           "word": "subscribe",
-          "start": 0.711,
-          "end": 1.307
+          "start": 0.75,
+          "end": 1.38
         },
         {
           "word": "for",
-          "start": 1.307,
-          "end": 1.505
+          "start": 1.38,
+          "end": 1.591
         },
         {
           "word": "daily",
-          "start": 1.505,
-          "end": 1.836
+          "start": 1.591,
+          "end": 1.941
         },
         {
-          "word": "low-level",
-          "start": 1.836,
-          "end": 2.431
+          "word": "AI",
+          "start": 1.941,
+          "end": 2.081
         },
         {
-          "word": "engineering",
-          "start": 2.431,
-          "end": 3.158
+          "word": "infrastructure",
+          "start": 2.081,
+          "end": 3.061
         },
         {
-          "word": "breakdowns,",
-          "start": 3.158,
-          "end": 3.886
+          "word": "deep",
+          "start": 3.061,
+          "end": 3.341
+        },
+        {
+          "word": "dives,",
+          "start": 3.341,
+          "end": 3.761
         },
         {
           "word": "and",
-          "start": 3.886,
-          "end": 4.084
+          "start": 3.761,
+          "end": 3.971
         },
         {
           "word": "follow",
-          "start": 4.084,
-          "end": 4.481
+          "start": 3.971,
+          "end": 4.391
         },
         {
           "word": "me",
-          "start": 4.481,
-          "end": 4.613
+          "start": 4.391,
+          "end": 4.532
         },
         {
           "word": "on",
-          "start": 4.613,
-          "end": 4.745
+          "start": 4.532,
+          "end": 4.672
         },
         {
           "word": "Twitter",
-          "start": 4.745,
-          "end": 5.208
+          "start": 4.672,
+          "end": 5.162
         },
         {
           "word": "at",
-          "start": 5.208,
-          "end": 5.341
+          "start": 5.162,
+          "end": 5.302
         },
         {
           "word": "mashukjim.",
-          "start": 5.341,
+          "start": 5.302,
           "end": 6.002
         }
       ],
-      "startFrame": 1341
+      "startFrame": 1512
     }
   ],
-  "totalDurationFrames": 1532,
-  "totalDurationSec": 51.07
+  "totalDurationFrames": 1703,
+  "totalDurationSec": 56.77
 }

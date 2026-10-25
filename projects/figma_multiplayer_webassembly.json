@@ -1,0 +1,95 @@
+{
+  "title": "Why Figma Uses C++ & WebAssembly",
+  "aspectRatio": "9:16",
+  "theme": "cloud-cyan",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "How does Figma let dozens of designers collaborate on the exact same complex canvas with zero lag and sixty frames per second? The secret is C++ compiled to WebAssembly.",
+      "props": {
+        "title": "Why Figma Uses C++ & Wasm",
+        "subtitle": "How bypassing the DOM created a billion-dollar browser graphics engine",
+        "badge": "HIGH-PERFORMANCE WEB ARCHITECTURE",
+        "tags": ["Figma", "WebAssembly", "C++", "SystemDesign", "Frontend"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ComparisonCard",
+      "narration": "Standard web apps rely on JavaScript and HTML DOM elements, which suffer from heavy garbage collection pauses and slow reflow calculations. Figma completely ditched the DOM to render raw pixels directly.",
+      "props": {
+        "title": "Standard DOM vs Figma Wasm Engine",
+        "leftTitle": "Standard HTML DOM & React",
+        "leftPoints": [
+          "Allocates thousands of JavaScript DOM nodes",
+          "Unpredictable GC pauses drop 60fps frame rate",
+          "Heavy layout recalculations freeze big documents",
+          "Struggles with 10,000+ vector paths"
+        ],
+        "rightTitle": "Figma C++ / WebAssembly",
+        "rightPoints": [
+          "Bypasses DOM, paints directly to WebGL / Canvas",
+          "Zero garbage collection pauses in C++ memory",
+          "Compiles native SIMD graphics algorithms",
+          "Silky smooth 60fps pan & zoom on massive files"
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ArchitectureFlow",
+      "narration": "Every shape, vector, and style is stored in a hierarchical scene graph managed by compiled C++. When you drag an element, local changes apply instantly before streaming across WebSockets via operational transforms.",
+      "props": {
+        "title": "Figma's Real-Time Multiplayer Sync",
+        "activeStepIndex": 2,
+        "steps": [
+          {
+            "title": "1. User Mouse Drag",
+            "desc": "Input captured directly by WebGL canvas listener"
+          },
+          {
+            "title": "2. C++ Scene Graph Update",
+            "desc": "Mutates local in-memory tree at 60fps with zero DOM overhead"
+          },
+          {
+            "title": "3. WebSocket Event Delta",
+            "desc": "Compact binary diff sent to central multiplayer cluster"
+          },
+          {
+            "title": "4. Server Reconciliation",
+            "desc": "Operational transforms resolve concurrent multi-user edits"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "By treating the browser like a raw runtime environment and porting desktop-grade C++ to WebAssembly, Figma turned a browser tab into the fastest design tool in the world.",
+      "props": {
+        "title": "Why WebAssembly Is Figma's Moat",
+        "items": [
+          "Desktop-class C++ performance running securely in Chrome and Safari",
+          "WebGL shader pipeline renders complex gradients and blurs at 60fps",
+          "Single unified C++ codebase runs on both web and native desktop wrappers",
+          "Proved that web apps can match native desktop software speed"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily frontend architecture deep dives, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master High-Performance Web Apps",
+        "subtitle": "Daily WebAssembly, Systems Architecture & Graphics Engineering",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

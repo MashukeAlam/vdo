@@ -1,0 +1,93 @@
+{
+  "title": "Why AI Supercomputers Crash Every 3 Hours",
+  "aspectRatio": "9:16",
+  "theme": "cyberpunk-ai",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "When Meta, Google, and OpenAI train frontier AI models across thirty thousand GPUs, hardware crashes every three hours. Here is the dirty secret of AI supercomputing.",
+      "props": {
+        "title": "Why AI Supercomputers Crash",
+        "subtitle": "How frontier AI clusters survive constant hardware failures and silent bit-flips",
+        "badge": "FRONTIER AI INFRASTRUCTURE",
+        "tags": ["AIInfrastructure", "Supercomputing", "GPU", "DeepLearning", "Meta"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ArchitectureFlow",
+      "narration": "When thousands of GPUs run at maximum wattage, statistical physics guarantees failure: cosmic ray bit-flips, thermal throttling, and silent data corruption corrupt gradient math, forcing training to halt.",
+      "props": {
+        "title": "The GPU Failure & Recovery Loop",
+        "activeStepIndex": 2,
+        "steps": [
+          {
+            "title": "1. All-Reduce Sync",
+            "desc": "Tens of thousands of GPUs exchange tensor gradients over InfiniBand"
+          },
+          {
+            "title": "2. Silent Hardware Fault",
+            "desc": "A single GPU memory bit flips or an optical cable drops packets"
+          },
+          {
+            "title": "3. Loss Spike / NaN Crash",
+            "desc": "Training run diverges into NaNs or hangs on collective barrier"
+          },
+          {
+            "title": "4. Automated Checkpoint Rollback",
+            "desc": "System isolates bad node and restores weights from NVMe storage"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ComparisonCard",
+      "narration": "In standard web cloud architectures, a dead server is gracefully bypassed by a load balancer. But in synchronous AI training, every GPU must wait at the collective barrier. If one node stalls, all thirty thousand stall.",
+      "props": {
+        "title": "Web Cloud vs Synchronous AI Cluster",
+        "leftTitle": "Standard Web Cloud",
+        "leftPoints": [
+          "Asynchronous, loosely coupled services",
+          "Load balancer reroutes traffic around dead nodes",
+          "Hardware failures have zero cluster impact"
+        ],
+        "rightTitle": "Frontier AI Cluster",
+        "rightPoints": [
+          "Tightly coupled All-Reduce gradient barriers",
+          "One dead GPU halts the entire supercomputer",
+          "MTBF (Mean Time Between Failures) drops to hours"
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "To keep multi-million dollar training runs on track, engineers save asynchronous non-blocking checkpoints to high-speed storage every thirty minutes, resuming execution seamlessly without human intervention.",
+      "props": {
+        "title": "How Meta & OpenAI Keep AI Alive",
+        "items": [
+          "Automated node health telemetry quarantines degraded GPUs",
+          "Non-blocking asynchronous checkpointing flushes weights to NVMe SSDs",
+          "Loss monitoring heuristics instantly trigger rollbacks on NaN divergence",
+          "Hardware resilience is the real secret sauce behind frontier AI models"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily AI infrastructure deep dives, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master AI Infrastructure",
+        "subtitle": "Daily AI Supercomputing, Hardware Acceleration & Systems Architecture",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}

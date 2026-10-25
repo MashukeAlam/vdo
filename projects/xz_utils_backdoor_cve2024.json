@@ -1,0 +1,93 @@
+{
+  "title": "The XZ Backdoor: How 500ms Saved Linux",
+  "aspectRatio": "9:16",
+  "theme": "incident-amber",
+  "bgm": true,
+  "engine": "kokoro",
+  "voice": "am_adam",
+  "scenes": [
+    {
+      "id": "scene_1",
+      "type": "TitleCard",
+      "narration": "A state-sponsored operative spent three full years infiltrating open-source Linux, only to be caught by a developer who noticed a tiny five hundred millisecond lag spike.",
+      "props": {
+        "title": "The XZ Backdoor: CVE-2024-3094",
+        "subtitle": "How a 500ms SSH latency spike uncovered the scariest cyberattack in history",
+        "badge": "SUPPLY CHAIN ATTACK",
+        "tags": ["Linux", "CyberSecurity", "XZUtils", "OpenSSH", "CVE2024"]
+      }
+    },
+    {
+      "id": "scene_2",
+      "type": "ArchitectureFlow",
+      "narration": "The attacker built trust as a co-maintainer, slipping encrypted binary payloads into test files. During compilation, an obfuscated script injected hooks into glibc IFUNC resolvers inside OpenSSH.",
+      "props": {
+        "title": "The 3-Year Social Engineering Attack",
+        "activeStepIndex": 2,
+        "steps": [
+          {
+            "title": "1. Social Pressure",
+            "desc": "Sockpuppet accounts pressured maintainer to hand over commit rights"
+          },
+          {
+            "title": "2. Hidden Binary Payload",
+            "desc": "Malicious code concealed inside benign test tarballs"
+          },
+          {
+            "title": "3. Glibc IFUNC Hijack",
+            "desc": "Build script hooks RSA public-key verification via libsystemd"
+          },
+          {
+            "title": "4. Pre-Auth Root RCE",
+            "desc": "Master key executes arbitrary commands before user login"
+          }
+        ]
+      }
+    },
+    {
+      "id": "scene_3",
+      "type": "ComparisonCard",
+      "narration": "Under normal OpenSSH, unrecognized client keys are rejected instantly. The backdoor intercepted cryptographic signature checks, allowing anyone holding the attacker's master private key to gain unrestricted root access.",
+      "props": {
+        "title": "Normal OpenSSH vs Compromised IFUNC",
+        "leftTitle": "Normal OpenSSH Verification",
+        "leftPoints": [
+          "Strict RSA/Ed25519 signature checks",
+          "Unauthenticated requests dropped immediately",
+          "Zero execution of unverified payloads"
+        ],
+        "rightTitle": "Backdoored liblzma Hook",
+        "rightPoints": [
+          "Intercepts RSA_public_decrypt at runtime",
+          "Decrypts hidden payload with attacker private key",
+          "Bypasses authentication for root shell execution"
+        ]
+      }
+    },
+    {
+      "id": "scene_4",
+      "type": "SummaryList",
+      "narration": "The attack was discovered purely by accident when engineer Andres Freund investigated why sshd was eating extra CPU cycles and lagging by half a second on Debian sid.",
+      "props": {
+        "title": "Lessons from the XZ Close Call",
+        "items": [
+          "State actors spent 3+ years playing the long game in open source",
+          "Backdoor targeted upstream tarballs, bypassing Git repository scrutiny",
+          "Unnecessary systemd library linking exposed OpenSSH to liblzma",
+          "One engineer's obsession with 500ms latency saved global infrastructure"
+        ]
+      }
+    },
+    {
+      "id": "scene_5",
+      "type": "OutroCard",
+      "narration": "Drop a like, subscribe for daily cybersecurity and Linux deep dives, and follow me on Twitter at mashukjim.",
+      "props": {
+        "title": "Master Systems Security",
+        "subtitle": "Daily Linux Kernel, Cyber Forensics & Systems Architecture",
+        "twitterHandle": "@mashukjim",
+        "youtubePrompt": "Like & Subscribe"
+      }
+    }
+  ]
+}
