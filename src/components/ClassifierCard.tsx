@@ -60,12 +60,6 @@ export const ClassifierCard: React.FC<ClassifierCardProps> = ({
 
   const isVertical = aspectRatio === '9:16';
 
-  const entrance = spring({
-    frame,
-    fps,
-    config: { damping: 14, mass: 0.8 },
-  });
-
   const renderProgressBar = (
     item: ProbabilityBarItem,
     index: number,
@@ -87,7 +81,7 @@ export const ClassifierCard: React.FC<ClassifierCardProps> = ({
         </span>
         <div className="flex-1 h-4 bg-slate-800 rounded-full overflow-hidden p-0.5 border border-slate-700/50">
           <div
-            className="h-full rounded-full transition-all"
+            className="h-full rounded-full"
             style={{
               width: `${Math.min(fillWidth, 100)}%`,
               backgroundColor: item.color || '#e2e8f0',
@@ -143,7 +137,6 @@ export const ClassifierCard: React.FC<ClassifierCardProps> = ({
   return (
     <div
       className="w-full h-full flex flex-col items-center justify-center p-6 relative z-10"
-      style={{ opacity: interpolate(entrance, [0, 1], [0, 1]) }}
     >
       {/* 1. Chalk Title */}
       {title && (
@@ -203,7 +196,7 @@ export const ClassifierCard: React.FC<ClassifierCardProps> = ({
         </div>
       ) : (
         /* Mode B: Side-by-side Model Comparison (e.g. Random Forest vs Jev) */
-        <div className="w-full max-w-[940px] grid grid-cols-1 md:grid-cols-2 gap-4 mt-2">
+        <div className={`w-full max-w-[940px] grid gap-4 mt-2 ${isVertical ? 'grid-cols-1' : 'grid-cols-2'}`}>
           {/* Left Model */}
           {leftModel && (
             <div className="bg-[#121622] border border-slate-800 rounded-2xl p-5 flex flex-col items-center shadow-lg">

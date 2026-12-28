@@ -9,6 +9,7 @@ module.exports = {
         darkborder: '#23304A',
       },
       fontFamily: {
+        sans: ['Inter', 'system-ui', 'sans-serif'],
         code: ['JetBrains Mono', 'Fira Code', 'Consolas', 'monospace'],
         marker: ['"Permanent Marker"', 'cursive'],
         handwriting: ['Caveat', 'cursive'],

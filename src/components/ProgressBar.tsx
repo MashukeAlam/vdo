@@ -31,7 +31,7 @@ export const ProgressBar: React.FC<ProgressBarProps> = ({
       style={{ height: barHeight }}
     >
       {/* Track Background */}
-      <div className="w-full h-full bg-black/40 backdrop-blur-sm">
+      <div className="w-full h-full bg-black/40">
         {/* Animated Filled Gradient */}
         <div
           className="h-full relative rounded-r-full transition-all"

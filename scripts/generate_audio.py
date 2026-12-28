@@ -5,6 +5,8 @@ import re
 import sys
 import edge_tts
 
+import progress
+
 if sys.platform == "win32":
     sys.stdout.reconfigure(encoding="utf-8")
     sys.stderr.reconfigure(encoding="utf-8")
@@ -111,6 +113,7 @@ async def process_project(input_file, output_file=None):
     current_frame = 0
     for idx, sc in enumerate(scenes):
         print(f"  [{idx+1}/{len(scenes)}] Processing {sc.get('id', f'scene_{idx+1}')}...")
+        progress.update("voice", "Scene", idx + 1, len(scenes))
         if engine == "kokoro":
             try:
                 from local_tts import generate_scene_audio_kokoro

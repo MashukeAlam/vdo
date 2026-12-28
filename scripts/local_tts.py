@@ -86,7 +86,11 @@ def generate_scene_audio_kokoro(scene, audio_dir, voice="am_adam", speed=1.05, f
     if ffmpeg_bin:
         try:
             subprocess.run(
-                [ffmpeg_bin, "-y", "-i", wav_path, "-b:a", "192k", mp3_path],
+                [ffmpeg_bin, "-y", "-i", wav_path,
+                 # Stereo first: Remotion drops mono 3 dB when mixing it to stereo.
+                 # Match YouTube's -14 LUFS target; it turns loud videos down but never quiet ones up
+                 "-af", "pan=stereo|c0=c0|c1=c0,loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "48000",
+                 "-b:a", "192k", mp3_path],
                 stdout=subprocess.DEVNULL,
                 stderr=subprocess.DEVNULL,
                 check=True

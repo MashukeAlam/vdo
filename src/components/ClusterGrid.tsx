@@ -51,12 +51,6 @@ export const ClusterGrid: React.FC<ClusterGridProps> = ({
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
 
-  const entrance = spring({
-    frame,
-    fps,
-    config: { damping: 14, mass: 0.8 },
-  });
-
   const renderK8sHexagon = (index: number) => {
     const isUpgrading = index === activeNodeIndex;
     const isDone = index < activeNodeIndex;
@@ -79,7 +73,7 @@ export const ClusterGrid: React.FC<ClusterGridProps> = ({
     return (
       <div
         key={index}
-        className="relative flex items-center justify-center m-1 select-none transition-all"
+        className="relative flex items-center justify-center m-1 select-none"
         style={{ transform: `scale(${scale})` }}
       >
         <svg width="34" height="34" viewBox="0 0 34 34" fill="none">
@@ -104,7 +98,6 @@ export const ClusterGrid: React.FC<ClusterGridProps> = ({
   return (
     <div
       className="w-full h-full flex flex-col items-center justify-between p-6 relative z-10"
-      style={{ opacity: interpolate(entrance, [0, 1], [0, 1]) }}
     >
       {/* 1. Chalk Title */}
       {title && (

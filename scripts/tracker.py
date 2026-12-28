@@ -37,6 +37,18 @@ def format_top_comment(title: str, custom_question: str = None) -> str:
         f"💻 Check out the code & engine on GitHub: @MashukeAlam (https://github.com/MashukeAlam/vdo)"
     )
 
+def normalize_project_path(path: str) -> str:
+    """Repo-relative, forward-slash form, so one project always has one key in videos.csv."""
+    if not path:
+        return ""
+    rel = os.path.normpath(path)
+    if os.path.isabs(rel):
+        try:
+            rel = os.path.relpath(rel, ROOT_DIR)
+        except ValueError:  # different drive
+            pass
+    return rel.replace("\\", "/")
+
 def load_all_records():
     if not os.path.exists(CSV_PATH):
         return []
@@ -44,6 +56,7 @@ def load_all_records():
     with open(CSV_PATH, "r", encoding="utf-8", newline="") as f:
         reader = csv.DictReader(f)
         for row in reader:
+            row["Project File"] = normalize_project_path(row.get("Project File", ""))
             records.append(row)
     return records
 
@@ -66,6 +79,7 @@ def record_video(
     date_str: str = None,
     description: str = "",
 ):
+    project_file = normalize_project_path(project_file)
     date = date_str or datetime.now().strftime("%Y-%m-%d")
     shorts_link = f"https://www.youtube.com/shorts/{video_id}" if video_id else ""
     watch_link = f"https://youtu.be/{video_id}" if video_id else ""

@@ -1,5 +1,5 @@
 import React from 'react';
-import { interpolate, useCurrentFrame } from 'remotion';
+import { useCurrentFrame } from 'remotion';
 import { ThemeConfig, THEME_CONFIGS } from '../themes';
 
 interface BackgroundProps {
@@ -13,13 +13,8 @@ export const Background: React.FC<BackgroundProps> = ({
 }) => {
   const frame = useCurrentFrame();
 
-  // Subtle floating ambient motion
-  const glowY = interpolate(frame, [0, 300], [0, 40], {
-    extrapolateRight: 'wrap',
-  });
-  const glowX = interpolate(frame, [0, 300], [0, -30], {
-    extrapolateRight: 'wrap',
-  });
+  const glowY = Math.sin(frame / 50) * 90;
+  const glowX = Math.cos(frame / 65) * 90;
 
   return (
     <div
@@ -40,30 +35,24 @@ export const Background: React.FC<BackgroundProps> = ({
 
       {/* Top-Right Thematic Radial Glow */}
       <div
-        className="absolute w-[650px] h-[650px] rounded-full blur-[140px] pointer-events-none opacity-25"
+        className="absolute w-[1300px] h-[1300px] rounded-full pointer-events-none opacity-40"
         style={{
           background: `radial-gradient(circle, ${theme.glowTop} 0%, rgba(0, 0, 0, 0) 70%)`,
-          top: `-100px`,
-          right: `-100px`,
+          top: `-350px`,
+          right: `-350px`,
           transform: `translate(${glowX}px, ${glowY}px)`,
         }}
       />
 
       {/* Bottom-Left Thematic Radial Glow */}
       <div
-        className="absolute w-[650px] h-[650px] rounded-full blur-[150px] pointer-events-none opacity-25"
+        className="absolute w-[1300px] h-[1300px] rounded-full pointer-events-none opacity-40"
         style={{
           background: `radial-gradient(circle, ${theme.glowBottom} 0%, rgba(0, 0, 0, 0) 70%)`,
-          bottom: `-100px`,
-          left: `-100px`,
+          bottom: `-350px`,
+          left: `-350px`,
           transform: `translate(${-glowX}px, ${-glowY}px)`,
         }}
-      />
-
-      {/* Subtle vignette border matching theme */}
-      <div
-        className="absolute inset-0 pointer-events-none border"
-        style={{ borderColor: theme.borderColor }}
       />
     </div>
   );

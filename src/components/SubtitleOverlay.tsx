@@ -1,107 +1,85 @@
 import React from 'react';
-import { interpolate, spring, useCurrentFrame, useVideoConfig } from 'remotion';
-import { WordTimestamp } from '../types';
+import { interpolate, useCurrentFrame, useVideoConfig } from 'remotion';
+import { AspectRatio, WordTimestamp } from '../types';
 
-interface SubtitleOverlayProps {
+const CHAR_WIDTH = 0.68; // average advance of uppercase Inter Black, in em
+
+/** Groups words into captions short enough to stay on a single line. */
+const toCaptions = (words: WordTimestamp[], maxWords: number, maxChars: number) => {
+  const captions: { start: number; words: WordTimestamp[] }[] = [];
+  let chars = 0;
+  words.forEach((w, i) => {
+    const last = captions[captions.length - 1];
+    if (last && last.words.length < maxWords && chars + 1 + w.word.length <= maxChars) {
+      last.words.push(w);
+      chars += 1 + w.word.length;
+    } else {
+      captions.push({ start: i, words: [w] });
+      chars = w.word.length;
+    }
+  });
+  return captions;
+};
+
+export const SubtitleOverlay: React.FC<{
   words?: WordTimestamp[];
-  aspectRatio: '9:16' | '16:9';
-  narrationFallback?: string;
-  accentColor?: string;
-}
-
-export const SubtitleOverlay: React.FC<SubtitleOverlayProps> = ({
-  words,
-  aspectRatio,
-  narrationFallback,
-  accentColor = '#f59e0b',
-}) => {
+  aspectRatio: AspectRatio;
+}> = ({ words, aspectRatio }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
-  const currentSec = frame / fps;
+
+  if (!words || words.length === 0) return null;
 
   const isVertical = aspectRatio === '9:16';
+  const currentSec = frame / fps;
 
-  if (!words || words.length === 0) {
-    if (!narrationFallback) return null;
-    return (
-      <div
-        className={`absolute w-full px-8 flex justify-center text-center pointer-events-none z-30 ${
-          isVertical ? 'bottom-28' : 'bottom-12'
-        }`}
-      >
-        <div className="bg-slate-950/85 backdrop-blur-md px-6 py-3 rounded-2xl border border-slate-700/60 shadow-2xl">
-          <p className="text-white text-xl md:text-2xl font-bold tracking-wide">
-            {narrationFallback}
-          </p>
-        </div>
-      </div>
-    );
-  }
+  // Last word that has started, so the final caption holds through scene padding.
+  let activeIndex = 0;
+  words.forEach((w, i) => {
+    if (w.start <= currentSec) activeIndex = i;
+  });
 
-  // Find active word index
-  let activeIndex = -1;
-  for (let i = 0; i < words.length; i++) {
-    if (currentSec >= words[i].start && currentSec <= words[i].end + 0.12) {
-      activeIndex = i;
-      break;
-    }
-  }
+  const size = isVertical ? 78 : 56;
+  const width = isVertical ? 900 : 1600;
+  const captions = toCaptions(words, isVertical ? 3 : 6, Math.floor(width / (size * CHAR_WIDTH)));
+  const { start: chunkStart, words: chunk } = captions.filter((c) => c.start <= activeIndex).pop()!;
+  const chars = chunk.map((w) => w.word).join(' ').length;
 
-  // Fast-paced 3-word chunks for vertical Shorts (max retention), 6-word for landscape
-  const chunkSize = isVertical ? 3 : 6;
-  const chunkIndex = activeIndex >= 0 ? Math.floor(activeIndex / chunkSize) : 0;
-  const currentChunk = words.slice(chunkIndex * chunkSize, (chunkIndex + 1) * chunkSize);
+  const pop = interpolate(frame - words[activeIndex].start * fps, [0, 4], [1.06, 1], {
+    extrapolateLeft: 'clamp',
+    extrapolateRight: 'clamp',
+  });
 
   return (
     <div
-      className={`absolute w-full px-6 flex justify-center text-center pointer-events-none z-30 ${
-        isVertical ? 'bottom-28' : 'bottom-10'
-      }`}
+      className="absolute inset-x-0 flex items-center whitespace-nowrap justify-center text-center font-black uppercase pointer-events-none z-30"
+      style={{
+        // Vertical offset clears the Shorts title/channel overlay.
+        bottom: isVertical ? 440 : 70,
+        columnGap: '0.4em',
+        fontSize: Math.min(size, width / (chars * CHAR_WIDTH)),
+        lineHeight: 1.15,
+        letterSpacing: '-0.01em',
+        WebkitTextStroke: '14px #000',
+        paintOrder: 'stroke fill',
+        textShadow: '0 8px 24px rgba(0,0,0,0.8)',
+      }}
     >
-      <div className="bg-black/75 backdrop-blur-md px-5 py-2.5 rounded-2xl border border-white/10 shadow-[0_8px_32px_rgba(0,0,0,0.8)] flex flex-wrap items-center justify-center gap-2 max-w-[92%]">
-        {currentChunk.map((w, idx) => {
-          const globalIdx = chunkIndex * chunkSize + idx;
-          const isActive = globalIdx === activeIndex;
-          const isPast = globalIdx < activeIndex;
-
-          const wordStartFrame = Math.round(w.start * fps);
-          const popSpring = spring({
-            frame: frame - wordStartFrame,
-            fps,
-            config: { damping: 10, mass: 0.6, stiffness: 180 },
-          });
-
-          const activeScale = isActive
-            ? interpolate(popSpring, [0, 1], [0.95, 1.14])
-            : 1;
-
-          // Detect metric or high-contrast keywords (numbers, %, GB, MB, ms)
-          const isMetric = /^[0-9]+([.,][0-9]+)?(%|gb|mb|kb|ms|s)?$/i.test(w.word.replace(/[^0-9a-zA-Z%]/g, ''));
-
-          return (
-            <span
-              key={globalIdx}
-              className={`inline-block px-1.5 py-0.5 rounded-lg font-black tracking-wide ${
-                isVertical ? 'text-2xl md:text-3xl' : 'text-xl md:text-2xl'
-              } ${
-                isActive
-                  ? isMetric
-                    ? 'bg-gradient-to-r from-emerald-400 to-cyan-300 text-slate-950 shadow-lg shadow-emerald-500/50'
-                    : 'bg-gradient-to-r from-amber-300 via-yellow-200 to-amber-400 text-slate-950 shadow-lg shadow-yellow-500/40'
-                  : isPast
-                  ? 'text-white drop-shadow-[0_2px_4px_rgba(0,0,0,0.8)]'
-                  : 'text-slate-400/60'
-              }`}
-              style={{
-                transform: `scale(${activeScale})`,
-                transition: 'transform 0.08s ease-out',
-              }}
-            >
-              {w.word}
-            </span>
-          );
-        })}
-      </div>
+      {chunk.map((w, i) => {
+        const isActive = chunkStart + i === activeIndex;
+        return (
+          <span
+            key={chunkStart + i}
+            className="inline-block"
+            style={{
+              color: isActive ? '#fde047' : '#ffffff',
+              transform: isActive ? `scale(${pop})` : undefined,
+            }}
+          >
+            {w.word}
+          </span>
+        );
+      })}
     </div>
   );
 };

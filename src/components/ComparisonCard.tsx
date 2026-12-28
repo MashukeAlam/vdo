@@ -1,80 +1,76 @@
 import React from 'react';
-import { interpolate, spring, useCurrentFrame, useVideoConfig } from 'remotion';
-import { ComparisonCardProps } from '../types';
-import { Check, X, Zap } from 'lucide-react';
+import { AspectRatio, ComparisonCardProps } from '../types';
+import { useBeats } from '../motion';
+import { Headline } from './Headline';
 
 export const ComparisonCard: React.FC<
-  ComparisonCardProps & { aspectRatio: '9:16' | '16:9' }
+  ComparisonCardProps & { aspectRatio: AspectRatio }
 > = ({ title, leftTitle, leftPoints, rightTitle, rightPoints, aspectRatio }) => {
-  const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
-
-  const entrance = spring({
-    frame,
-    fps,
-    config: { damping: 14, mass: 0.9 },
-  });
-
   const isVertical = aspectRatio === '9:16';
+  // One beat per point, left side first, so the right side arrives as the reveal.
+  const beats = useBeats(leftPoints.length + rightPoints.length);
+  const rightStart = leftPoints.length;
+  const onRight = beats.current >= rightStart;
 
-  return (
+  const renderSide = (
+    heading: string,
+    points: string[],
+    firstBeat: number,
+    focused: boolean,
+    color: string
+  ) => (
     <div
-      className="w-full h-full flex flex-col items-center justify-center p-8 relative z-10"
+      className="flex-1 rounded-3xl border-[3px] overflow-hidden"
       style={{
-        transform: `scale(${interpolate(entrance, [0, 1], [0.92, 1])})`,
-        opacity: interpolate(entrance, [0, 1], [0, 1]),
+        borderColor: focused ? color : 'rgba(148,163,184,0.25)',
+        background: 'rgba(15, 23, 42, 0.92)',
+        opacity: focused ? 1 : 0.55,
       }}
     >
-      {/* Title */}
-      <h2
-        className={`font-black tracking-tight text-transparent bg-clip-text bg-gradient-to-r from-amber-300 via-white to-cyan-400 mb-8 text-center drop-shadow-md ${
-          isVertical ? 'text-4xl max-w-xl' : 'text-4xl'
-        }`}
+      <h3
+        className="font-black"
+        style={{
+          fontSize: isVertical ? 48 : 42,
+          lineHeight: 1.1,
+          padding: '20px 32px',
+          background: focused ? color : 'rgba(148,163,184,0.2)',
+          color: focused ? '#080c14' : '#f8fafc',
+        }}
       >
-        {title}
-      </h2>
+        {heading}
+      </h3>
+      <ul className="flex flex-col gap-4" style={{ padding: '26px 32px' }}>
+        {points.map((point, idx) => {
+          const p = beats.progress(firstBeat + idx);
+          return (
+            <li
+              key={idx}
+              className="flex items-start gap-5 font-bold text-white"
+              style={{
+                fontSize: isVertical ? 38 : 32,
+                lineHeight: 1.2,
+                opacity: Math.min(p, 1),
+                transform: `translateX(${(1 - p) * -50}px)`,
+              }}
+            >
+              <span
+                className="shrink-0 rounded-full"
+                style={{ width: 16, height: 16, marginTop: '0.36em', background: color }}
+              />
+              <span>{point}</span>
+            </li>
+          );
+        })}
+      </ul>
+    </div>
+  );
 
-      {/* Columns Container */}
-      <div
-        className={`flex gap-5 w-full ${
-          isVertical ? 'flex-col max-w-[940px] w-[94%]' : 'flex-row max-w-4xl'
-        }`}
-      >
-        {/* Left Column */}
-        <div className={`flex-1 bg-slate-900/80 border border-slate-800 rounded-3xl shadow-xl flex flex-col ${
-          isVertical ? 'p-6' : 'p-6'
-        }`}>
-          <div className="flex items-center gap-2.5 mb-3 pb-3 border-b border-slate-800">
-            <div className="w-3 h-3 rounded-full bg-rose-400" />
-            <h3 className={`font-bold text-slate-200 ${isVertical ? 'text-2xl' : 'text-xl'}`}>{leftTitle}</h3>
-          </div>
-          <ul className="space-y-2.5">
-            {leftPoints.map((point, idx) => (
-              <li key={idx} className={`flex items-start gap-3 text-slate-300 ${isVertical ? 'text-lg' : 'text-sm'}`}>
-                <span className="mt-2 w-2 h-2 rounded-full bg-rose-400 shrink-0" />
-                <span>{point}</span>
-              </li>
-            ))}
-          </ul>
-        </div>
-
-        {/* Right Column (Highlighted) */}
-        <div className={`flex-1 bg-gradient-to-b from-cyan-950/60 to-slate-900/90 border border-cyan-400/50 rounded-3xl shadow-[0_0_40px_rgba(56,189,248,0.25)] flex flex-col ${
-          isVertical ? 'p-6' : 'p-6'
-        }`}>
-          <div className="flex items-center gap-2.5 mb-3 pb-3 border-b border-cyan-900/60">
-            <Zap className="w-6 h-6 text-cyan-400" />
-            <h3 className={`font-bold text-cyan-200 ${isVertical ? 'text-2xl' : 'text-xl'}`}>{rightTitle}</h3>
-          </div>
-          <ul className="space-y-2.5">
-            {rightPoints.map((point, idx) => (
-              <li key={idx} className={`flex items-start gap-3 text-cyan-100 font-medium ${isVertical ? 'text-lg' : 'text-sm'}`}>
-                <Check className="w-5 h-5 text-cyan-400 shrink-0 mt-0.5" />
-                <span>{point}</span>
-              </li>
-            ))}
-          </ul>
-        </div>
+  return (
+    <div className="flex flex-col items-center">
+      <Headline text={title} size={isVertical ? 80 : 72} maxWidth={isVertical ? 900 : 1500} />
+      <div className={`flex w-full mt-12 gap-8 ${isVertical ? 'flex-col' : 'flex-row'}`}>
+        {renderSide(leftTitle, leftPoints, 0, !onRight, '#e2e8f0')}
+        {renderSide(rightTitle, rightPoints, rightStart, onRight, 'var(--accent)')}
       </div>
     </div>
   );

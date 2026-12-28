@@ -1,5 +1,5 @@
 import React from 'react';
-import { interpolate, spring, useCurrentFrame, useVideoConfig } from 'remotion';
+import { useBeats } from '../motion';
 import { StickFigure } from './StickFigure';
 import { ChalkTitle } from './ChalkTitle';
 
@@ -54,31 +54,18 @@ export const TerminalSplit: React.FC<TerminalSplitProps> = ({
   bottomSubtext,
   aspectRatio,
 }) => {
-  const frame = useCurrentFrame();
-  const { fps } = useVideoConfig();
-
   const isVertical = aspectRatio === '9:16';
 
-  const entrance = spring({
-    frame,
-    fps,
-    config: { damping: 14, mass: 0.8 },
-  });
+  const panes = rightPane ? [leftPane, rightPane] : [leftPane];
+  const beats = useBeats(panes.length);
 
   const renderTerminalWindow = (pane: TerminalPane, paneIndex: number) => {
-    const paneSpring = spring({
-      frame: frame - paneIndex * 6,
-      fps,
-      config: { damping: 13 },
-    });
-
-    const translateY = interpolate(paneSpring, [0, 1], [30, 0]);
-    const opacity = interpolate(paneSpring, [0, 1], [0, 1]);
+    const progress = isVertical ? beats.progress(paneIndex) : 1;
 
     return (
       <div
         className="flex-1 flex flex-col bg-[#12161f] border border-slate-700/80 rounded-2xl overflow-hidden shadow-2xl"
-        style={{ transform: `translateY(${translateY}px)`, opacity }}
+        style={{ transform: `translateX(${(1 - progress) * 60}px)` }}
       >
         {/* Terminal Header Bar */}
         <div className="bg-[#1a202c] px-4 py-2.5 flex items-center gap-2 border-b border-slate-700/60">
@@ -144,7 +131,6 @@ export const TerminalSplit: React.FC<TerminalSplitProps> = ({
   return (
     <div
       className="w-full h-full flex flex-col items-center justify-between p-6 relative z-10"
-      style={{ opacity: interpolate(entrance, [0, 1], [0, 1]) }}
     >
       {/* 1. Chalk Title */}
       {title && (
@@ -161,7 +147,7 @@ export const TerminalSplit: React.FC<TerminalSplitProps> = ({
         <div className="w-full max-w-[940px] bg-[#1a1424] border border-pink-500/40 rounded-2xl p-3 mb-4 shadow-lg flex flex-col gap-2">
           <div className="flex items-center justify-between px-2">
             <span className="text-cyan-300 font-mono text-xs font-bold flex items-center gap-1.5 uppercase">
-              <span className="w-2 h-2 rounded-full bg-cyan-400 animate-ping" />
+              <span className="w-2 h-2 rounded-full bg-cyan-400" />
               {cluster.title || 'PROD CLUSTER'}
             </span>
             {cluster.badge && (
@@ -198,38 +184,38 @@ export const TerminalSplit: React.FC<TerminalSplitProps> = ({
       )}
 
       {/* 3. Stick Figures Row (Optional) */}
-      {(leftPane.stickFigure || rightPane?.stickFigure) && (
+      {panes.some((pane) => pane.stickFigure) && (
         <div className="w-full max-w-[940px] flex justify-around items-center px-4 mb-2">
-          {leftPane.stickFigure ? (
-            <StickFigure
-              pose={leftPane.stickFigure.pose}
-              label={leftPane.stickFigure.label}
-              scale={0.9}
-            />
-          ) : (
-            <div className="w-20" />
-          )}
-
-          {rightPane?.stickFigure ? (
-            <StickFigure
-              pose={rightPane.stickFigure.pose}
-              label={rightPane.stickFigure.label}
-              scale={0.9}
-            />
-          ) : (
-            <div className="w-20" />
+          {(isVertical ? [panes[beats.current]] : panes).map((pane, i) =>
+            pane.stickFigure ? (
+              <StickFigure
+                key={i}
+                pose={pane.stickFigure.pose}
+                label={pane.stickFigure.label}
+                scale={0.9}
+              />
+            ) : (
+              <div key={i} className="w-20" />
+            )
           )}
         </div>
       )}
 
-      {/* 4. Terminal Panes Container */}
-      <div
-        className={`w-full max-w-[940px] flex gap-4 my-auto ${
-          isVertical ? 'flex-col' : 'flex-row'
-        }`}
-      >
-        {renderTerminalWindow(leftPane, 0)}
-        {rightPane && renderTerminalWindow(rightPane, 1)}
+      {/* 4. Terminal Panes: side by side in landscape, one after the other in Shorts */}
+      <div className={`w-full max-w-[940px] ${isVertical ? 'grid' : 'flex flex-row gap-4'}`}>
+        {panes.map((pane, i) => (
+          <div
+            key={i}
+            className="flex-1 flex min-w-0"
+            style={
+              isVertical
+                ? { gridArea: '1 / 1', opacity: i === beats.current ? 1 : 0 }
+                : undefined
+            }
+          >
+            {renderTerminalWindow(pane, i)}
+          </div>
+        ))}
       </div>
 
       {/* 5. Bottom Chalk Commentary */}

@@ -1,6 +1,6 @@
 import React from 'react';
 import { Audio, Series, interpolate, staticFile, useCurrentFrame } from 'remotion';
-import { ProjectData, SceneData } from './types';
+import { ProjectData, SceneData, SceneType } from './types';
 import { Background } from './components/Background';
 import { ProgressBar } from './components/ProgressBar';
 import { TitleCard } from './components/TitleCard';
@@ -13,8 +13,16 @@ import { OutroCard } from './components/OutroCard';
 import { TerminalSplit } from './components/TerminalSplit';
 import { ClassifierCard } from './components/ClassifierCard';
 import { ClusterGrid } from './components/ClusterGrid';
+import { SafeArea } from './components/SafeArea';
 import { SubtitleOverlay } from './components/SubtitleOverlay';
 import { resolveTheme } from './themes';
+
+// Scenes authored at desktop text sizes, enlarged to stay readable on a phone.
+const SCENE_ZOOM: Partial<Record<SceneType, number>> = {
+  TerminalSplit: 1.6,
+  ClassifierCard: 1.6,
+  ClusterGrid: 1.6,
+};
 
 const SceneMotionWrapper: React.FC<{
   durationInFrames: number;
@@ -78,7 +86,7 @@ export const VideoComposition: React.FC<{ project: ProjectData }> = ({ project }
   return (
     <div
       className="w-full h-full relative overflow-hidden font-sans select-none"
-      style={{ backgroundColor: themeConfig.baseBg }}
+      style={{ backgroundColor: themeConfig.baseBg, '--accent': themeConfig.accent } as React.CSSProperties}
     >
       {/* 1. Dynamic Thematic Ambient Background */}
       <Background aspectRatio={aspectRatio} theme={themeConfig} />
@@ -109,18 +117,13 @@ export const VideoComposition: React.FC<{ project: ProjectData }> = ({ project }
 
           return (
             <Series.Sequence key={scene.id} durationInFrames={duration}>
-              {/* Scene Visual with Smooth Micro-Scale */}
               <SceneMotionWrapper durationInFrames={duration}>
-                {renderSceneContent(scene)}
+                <SafeArea aspectRatio={aspectRatio} zoom={SCENE_ZOOM[scene.type]}>
+                  {renderSceneContent(scene)}
+                </SafeArea>
               </SceneMotionWrapper>
 
-              {/* High-Retention Kinetic Subtitles */}
-              <SubtitleOverlay
-                words={scene.words}
-                aspectRatio={aspectRatio}
-                narrationFallback={scene.narration}
-                accentColor={themeConfig.accent}
-              />
+              <SubtitleOverlay words={scene.words} aspectRatio={aspectRatio} />
 
               {/* Scene Voiceover Audio */}
               {scene.audioFile && (

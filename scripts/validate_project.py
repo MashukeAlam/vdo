@@ -21,6 +21,8 @@ VALID_SCENE_TYPES = {
     "ClusterGrid",
 }
 
+MAX_HOOK_WORDS = 18  # ~7s at Kokoro pace
+
 def estimate_scene_duration(narration: str, speed: float = 1.05) -> float:
     words = re.findall(r"\S+", narration)
     if not words:
@@ -89,6 +91,11 @@ def validate_project(file_path: str) -> bool:
         if scene_type == "TitleCard":
             if not props.get("title"):
                 errors.append(f"Scene {scene_num} (TitleCard): Missing 'props.title'")
+            if idx == 0 and words > MAX_HOOK_WORDS:
+                warnings.append(
+                    f"Scene {scene_num} (TitleCard): Hook is {words} words (~{est_sec:.0f}s). "
+                    f"Keep it to {MAX_HOOK_WORDS} or fewer so the video moves on before viewers swipe away."
+                )
         elif scene_type == "CodeExplainer":
             if not props.get("code"):
                 errors.append(f"Scene {scene_num} (CodeExplainer): Missing 'props.code'")

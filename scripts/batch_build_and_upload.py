@@ -1,4 +1,5 @@
 import asyncio
+import json
 import os
 import subprocess
 import sys
@@ -10,8 +11,9 @@ if sys.platform == "win32":
 ROOT_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 TARGET_PROJECT_FILE = os.path.join(ROOT_DIR, "src", "defaultProject.json")
 
+import progress
 from generate_audio import process_project
-from tracker import load_all_records, record_video
+from tracker import load_all_records, normalize_project_path, record_video
 
 # Ordered list of all 16 new projects
 BATCH_PROJECTS = [
@@ -35,9 +37,9 @@ BATCH_PROJECTS = [
 
 def is_already_uploaded(project_rel_path: str) -> bool:
     records = load_all_records()
-    norm_p = project_rel_path.replace("\\", "/").lower()
+    norm_p = normalize_project_path(project_rel_path).lower()
     for r in records:
-        r_proj = r.get("Project File", "").replace("\\", "/").lower()
+        r_proj = r.get("Project File", "").lower()
         if r_proj == norm_p and "uploaded" in r.get("Status", "").lower() and r.get("Video ID"):
             return True
     return False
@@ -56,6 +58,10 @@ def process_single_video(project_rel_path: str, upload: bool = True, privacy: st
         print(f"⏭️ Skipping {project_rel_path} — already uploaded to YouTube!")
         return True
 
+    with open(input_file, "r", encoding="utf-8") as f:
+        title = json.load(f).get("title", base_name)
+    progress.start(project_rel_path, title, ["voice", "render"] + (["upload"] if upload else []))
+
     # 1. Voiceover Synthesis & Timestamps
     print("\n🔊 Step 1: Synthesizing voiceover with Kokoro-82M TTS...")
     asyncio.run(process_project(input_file, TARGET_PROJECT_FILE))
@@ -63,15 +69,10 @@ def process_single_video(project_rel_path: str, upload: bool = True, privacy: st
     # 2. Render MP4
     if not os.path.exists(out_path):
         print(f"\n🎥 Step 2: Rendering Shorts MP4 to {out_path}...")
-        os.makedirs(os.path.dirname(out_path), exist_ok=True)
-        cmd = [
-            "npx", "remotion", "render",
-            "Shorts",
-            out_path,
-            "--concurrency=50%",
-        ]
-        res = subprocess.run(cmd, cwd=ROOT_DIR, shell=True)
-        if res.returncode != 0:
+        try:
+            progress.render_video("Shorts", out_path)
+        except subprocess.CalledProcessError as e:
+            progress.fail(e)
             print(f"❌ Remotion render failed for {input_file}")
             return False
         print(f"🎉 Video rendered successfully: {out_path}")
@@ -81,6 +82,7 @@ def process_single_video(project_rel_path: str, upload: bool = True, privacy: st
     # 3. Upload to YouTube
     if upload:
         print("\n🚀 Step 3: Uploading video to YouTube...")
+        progress.update("upload", "Uploading")
         up_cmd = [
             sys.executable,
             os.path.join(ROOT_DIR, "scripts", "youtube_uploader.py"),
@@ -91,6 +93,7 @@ def process_single_video(project_rel_path: str, upload: bool = True, privacy: st
         ]
         res = subprocess.run(up_cmd)
         if res.returncode != 0:
+            progress.fail("Upload failed or quota exceeded")
             print(f"⚠️ Upload failed or quota exceeded for {project_rel_path}. Saved locally at {out_path}.")
             # Mark in tracker as Rendered (Ready to Upload)
             try:
@@ -104,6 +107,7 @@ def process_single_video(project_rel_path: str, upload: bool = True, privacy: st
                 pass
             return False
 
+    progress.finish(os.path.relpath(out_path, ROOT_DIR).replace("\\", "/"))
     return True
 
 def main():

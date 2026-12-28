@@ -28,6 +28,11 @@ Write a new file: `projects/<topic_slug>.json`.
   * Strict duration limit: **< 60 seconds**.
   * Total narration word count: **125 to 145 words** across all scenes combined.
   * Voice: `"am_adam"` (natural conversational male) or `"af_bella"` (female).
+* Write for retention:
+  * **Hook** (`TitleCard`): 18 words or fewer. Open on the stakes, a number or a contradiction, never on background or "In this video".
+  * **On-screen title**: 3 to 6 words. It fills the first frame, and one word is coloured automatically (the first with a digit, else the longest).
+  * **Card text**: items, points and step descriptions appear one at a time across the scene. List them in the order the narration mentions them, ideally under 45 characters each.
+  * **Payoff**: hold the answer to the hook until the last scene before the outro.
 * Maintain visual variety: **Never place the same scene component type consecutively.**
 
 ### 2. Validate Word Count & Schema
@@ -95,6 +100,8 @@ interface SceneData {
 * **`scripts/tracker.py`**: Helper module to record, load, and update video entries in `videos.csv`.
 * **`scripts/post_comment.py`**: CLI tool to post or retry top comments on YouTube videos (`--pending` retries quota-deferred comments).
 * **`scripts/build_video.py`**: Main CLI entrypoint.
+* **`scripts/dashboard.py`**: Local page (http://localhost:4747) showing the live progress of the current build.
+* **`scripts/progress.py`**: Runs the Remotion render and writes build progress to `out/progress.json` for the dashboard.
 * **`scripts/validate_project.py`**: JSON schema and word pacing validator.
 * **`scripts/local_tts.py`**: Kokoro-82M ONNX inference engine (`models/kokoro-v1.0.onnx`).
 * **`scripts/youtube_uploader.py`**: YouTube Data API v3 client with auto-refreshing OAuth token and automatic logging to `videos.csv`.
